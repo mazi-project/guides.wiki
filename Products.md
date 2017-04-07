@@ -1,0 +1,23 @@
+
+### List of suggested (or tried) products
+
+Raspberry Pi 3: https://www.raspberrypi.org/products/raspberry-pi-3-model-b/
+Raspberry Pi Zero : https://www.raspberrypi.org/products/pi-zero/
+Raspberry Pi 2 model B: https://www.raspberrypi.org/products/raspberry-pi-2-model-b/
+
+### SD cards
+Transcend:
+https://www.transcend-info.com/Products/No-320 of any size
+https://www.transcend-info.com/Products/No-423 of any size
+Kingston:
+https://www.kingston.com/en/flash/microsd_cards/sdc10g2 of any size
+
+### USB antennas
+TP-Link TL-WN722N, 802.11b/g/n with detachable antenna: http://www.tp-link.com/us/products/details/cat-5520_TL-WN722N.html
+TP-Link TL-WN8200ND, 802.11b/g/n with 2 detachable antennas: http://www.tp-link.com/ph/products/details/cat-11_TL-WN8200ND.html
+TP-Link TL-WN725N, 802.11b/g/n: http://www.tp-link.com/ca/products/details/cat-11_TL-WN725N.html
+TP-Link TL-WN822N, 802.11b/g/n: http://www.tp-link.com/us/products/details/cat-5520_TL-WN822N.html
+TP Link AC600, 802.11b/g/n/ac: http://www.tp-link.com/us/products/details/cat-5520_Archer-T2U.html
+
+### Portable Wireless Router
+http://www.tp-link.com/sa/products/details/cat-14_TL-MR3020.html
