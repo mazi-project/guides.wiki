@@ -1,6 +1,6 @@
 ### Etherpad tips
 
-**Standard usage: **
+**Standard usage:**
 
 * You can "remove" the special highlight colour of a selected text by clicking on the 
 * "Clear Authorship colours" button (it looks like a "crossed" eye)
@@ -15,4 +15,9 @@ Etherpad works well when there is someone that "cleans" the text from time to ti
 
 
 
-Nextcloud tips
+### Nextcloud tips
+
+**Standard usage:**
+
+Many people get confused by the fact that when you click on the folder icon, this is only "selected" but to "enter" you have to click on the folder name.
+
