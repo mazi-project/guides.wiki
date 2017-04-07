@@ -28,3 +28,10 @@ Etherpad works well when there is someone that "cleans" the text from time to ti
 
 Many people get confused by the fact that when you click on the folder icon, this is only "selected" but to "enter" you have to click on the folder name.
 
+
+**Administrator tips:**
+
+An easy way to introduce your users to the Nextcloud application is to create a shared editable folder and create a direct link to it, as a separate application, that will allow anyone to share easily files without having to enter a username and password. 
+
+It might also help to create separate folder for different types of files (photos, slides, videos) to make it easier to direct people on what type of content is expected and make it easier to browse.
+
