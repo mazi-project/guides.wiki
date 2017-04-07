@@ -1,3 +1,10 @@
+
+In the following we include some additional tips from our experience using the pre-installed applications on the MAZI toolkit image here, which you can try out by yourself here: http://demo.mazizone.eu:4567/index
+
+(detailed documentation for the MAZI Guestbook application is available here: https://github.com/mazi-project/mazi-board/wiki/)
+
+
+
 ### Etherpad tips
 
 **Standard usage:**
