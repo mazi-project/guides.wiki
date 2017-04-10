@@ -2,7 +2,7 @@ This repository includes the code for the detailed guides for installing the MAZ
 
 You can also try an online version of the MAZI Zone:
 * User page: http://demo.mazizone.eu:4567/index
-* Admin page: demo.mazizone.eu:4567/admin/
+* Admin page: http://demo.mazizone.eu:4567/admin/
 
 In addition, in this wiki you can find documentation and guidelines for different parts of the toolkit as follows:
 
