@@ -1,8 +1,8 @@
 This repository includes the code for the detailed guides for installing the MAZI toolkit starting from a Rasbian image made available here: http://nitlab.inf.uth.gr/mazi-guides/
 
 You can also try an online version of the MAZI Zone:
-User page: http://demo.mazizone.eu:4567/index
-Admin page: demo.mazizone.eu:4567/admin/
+* User page: http://demo.mazizone.eu:4567/index
+* Admin page: demo.mazizone.eu:4567/admin/
 
 In addition, in this wiki you can find documentation and guidelines for different parts of the toolkit as follows:
 
