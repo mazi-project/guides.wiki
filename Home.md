@@ -1,10 +1,6 @@
-This repository includes the code for the detailed guides for installing the MAZI toolkit starting from a Rasbian image made available here: http://nitlab.inf.uth.gr/mazi-guides/
+This repository includes the code for the detailed guides for installing the MAZI toolkit starting from a Rasbian image made available online here: http://nitlab.inf.uth.gr/mazi-guides/
 
-You can also try an online version of the MAZI Zone:
-* User page: http://demo.mazizone.eu:4567/index
-* Admin page: http://demo.mazizone.eu:4567/admin/ (with restricted functionality)
-
-In addition, in this wiki you can find documentation and guidelines for different parts of the toolkit as follows:
+In this wiki you can find documentation and guidelines for different parts of the toolkit as follows:
 
 * Quick installation guidelines: https://github.com/mazi-project/guides/wiki/Installation
 
@@ -19,10 +15,13 @@ In addition, in this wiki you can find documentation and guidelines for differen
 * Stories from MAZI toolkit admins from specific deployments: https://github.com/mazi-project/guides/wiki/Stories
 
 
+Note also that you can try an online version of the MAZI Zone:
+* User page: http://demo.mazizone.eu:4567/index
+* Admin page: http://demo.mazizone.eu:4567/admin/ (with restricted functionality)
+
+
 More documentation on other parts of the toolkit is also available in the corresponding repositories:
 
-For the administrator configuration options at the portal: https://github.com/mazi-project/portal/wiki/Administrator-panel
+* For the administrator configuration options at the portal: https://github.com/mazi-project/portal/wiki/Administrator-panel
 
-For the MAZI Guestbook application: https://github.com/mazi-project/guestbook/wiki
-
- 
+* For the MAZI Guestbook application: https://github.com/mazi-project/guestbook/wiki
