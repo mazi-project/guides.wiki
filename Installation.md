@@ -1,5 +1,4 @@
 
-This is a quick summary of the documentation available at: http://mazizone.eu/toolkit_guidelines
 
 It is really easy to install and deploy a MAZI Zone:
 
