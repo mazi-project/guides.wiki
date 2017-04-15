@@ -1,0 +1,1 @@
+Check for the latest MAZI Toolkit version. 
