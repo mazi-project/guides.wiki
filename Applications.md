@@ -17,6 +17,10 @@ In the following we include some additional tips from our experience using the p
 
 **Administrator tips:**
 
+It will make it easier for your MAZI zone users if you create an index pad yourself and make it the "default" etherpad page by changing the URL in the applications area of the admin panel, when you manage to login. People could be invited to create their own pads, and add their link in that index page, which will be also "commentable" and make it easier to navigate the available pads on the server.
+
+For example, http://portal.mazizone.eu/p/unmonastery-index
+
 Etherpad works well when there is someone that "cleans" the text from time to time and if there are suitable "index" pages that organize the different available pads.
 
 
