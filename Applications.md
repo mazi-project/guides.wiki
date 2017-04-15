@@ -9,8 +9,7 @@ In the following we include some additional tips from our experience using the p
 
 **Standard usage:**
 
-* You can "remove" the special highlight colour of a selected text by clicking on the 
-* "Clear Authorship colours" button (it looks like a "crossed" eye)
+* You can "remove" the special highlight colour of a selected text by clicking on the "Clear Authorship colours" button (it looks like a "crossed" eye)
 * You can download locally any file by clicking on the "two arrows" button
 * Old versions of the file are available through the "time" button
 * You can simply change the URL address (and click on it) to create a new file or "pad".
