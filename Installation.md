@@ -8,9 +8,9 @@ It is really easy to install and deploy a MAZI Zone:
 
 3) Put the MicroSD card (and optionally the USB WiFi adaptor) in your Raspberry Pi, plug it, connect with your device to the SSID "mazizone-v1.5", and open a browser
 
-4) Visit the admin page at http://portal.mazizone.eu/admin (username/password: mazi_admin/1234) (available only when are connected to your MAZI Zone) and configure your MAZI Zone as described here: https://github.com/mazi-project/portal/wiki/Administrator-panel
+4) Visit the admin page at http://portal.mazizone.eu/admin (username/password: mazi_admin/1234) (available only when connected to your MAZI Zone) and configure your MAZI Zone as described here: https://github.com/mazi-project/portal/wiki/Administrator-panel
 
-5) Visit http://portal.mazizone.eu to check the local web page to which the people connected to your MAZI Zone will be automatically redirected, when in "offline" mode. In "dual" mode your users will be automatically connected to the Internet and have to type the address of the local network.
+5) Visit http://portal.mazizone.eu to check the local web page to which the people connected to your MAZI Zone will be automatically redirected, when in "offline" mode. In "dual" mode your users will be automatically connected to the Internet and have to type themselves the address of the local network (it would help to put a poster to inform them about the existence of a local network).
  
 You can also try an online version of the MAZI Zone:
 
