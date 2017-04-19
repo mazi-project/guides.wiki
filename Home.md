@@ -25,3 +25,9 @@ More documentation on other parts of the toolkit is also available in the corres
 * For the administrator configuration options at the portal: https://github.com/mazi-project/portal/wiki/Administrator-panel
 
 * For the MAZI Guestbook application: https://github.com/mazi-project/guestbook/wiki
+
+We would really appreciate your feedback on bugs, desired features, and the like, for:
+
+* The MAZI administrator and user portal: https://github.com/mazi-project/portal/issues
+* The MAZI guestbook: https://github.com/mazi-project/guestbook/issues
+* The documentation itself: https://github.com/mazi-project/guides/issues
