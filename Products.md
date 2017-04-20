@@ -7,7 +7,7 @@ Raspberry Pi Zero : https://www.raspberrypi.org/products/pi-zero/
 
 Raspberry Pi 2 model B: https://www.raspberrypi.org/products/raspberry-pi-2-model-b/
 
-### SD cards
+### microSD cards
 
 Transcend:
 
