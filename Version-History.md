@@ -1,7 +1,6 @@
 Check for the latest MAZI Toolkit version. You can find in the following table all the information for each MAZI toolkit release, together with release notes and bug fixes.
 
-MAZI Toolkit Version history
-=============================
+### MAZI Toolkit Version history
 
 
 | Release | Type                         | What's new                                                                               | Notes                            |
