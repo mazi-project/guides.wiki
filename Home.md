@@ -10,6 +10,7 @@ In this wiki you can find documentation and guidelines for the different parts o
 * Different ways to customize and present your MAZI Zone: https://github.com/mazi-project/guides/wiki/Framings
 * Stories from MAZI toolkit admins from specific deployments: https://github.com/mazi-project/guides/wiki/Stories
 
+### Online version
 
 Note also that you can try an online version of the MAZI Zone:
 * User page: http://demo.mazizone.eu:4567/index
