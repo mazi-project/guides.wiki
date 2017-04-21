@@ -16,11 +16,14 @@ Note also that you can try an online version of the MAZI Zone:
 * User page: http://demo.mazizone.eu:4567/index
 * Admin page: http://demo.mazizone.eu:4567/admin/ (with restricted functionality)
 
+### Other MAZI Repositories
 
 More documentation on other parts of the toolkit is also available in the corresponding repositories:
 
 * For the administrator configuration options at the portal: https://github.com/mazi-project/portal/wiki/Administrator-panel
 * For the MAZI Guestbook application: https://github.com/mazi-project/guestbook/wiki
+
+### Feedback
 
 We would really appreciate your feedback on bugs, desired features, and the like, for:
 
