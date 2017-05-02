@@ -37,4 +37,4 @@ http://www.tp-link.com/sa/products/details/cat-14_TL-MR3020.html
 
 ### External Battery
 
-PowerCore 10000mAh Portable Charger: https://www.anker.com/products/A1263011
+Anker PowerCore 10000mAh Portable Charger: https://www.anker.com/products/A1263011
