@@ -33,7 +33,7 @@ TP Link AC600, 802.11b/g/n/ac: http://www.tp-link.com/us/products/details/cat-55
 
 ### Portable Wireless Router
 
-http://www.tp-link.com/sa/products/details/cat-14_TL-MR3020.html
+TP Link TL-MR3020: http://www.tp-link.com/sa/products/details/cat-14_TL-MR3020.html
 
 ### External Battery
 
