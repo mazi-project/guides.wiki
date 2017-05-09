@@ -5,7 +5,7 @@ Check for the latest MAZI Toolkit version. You can find in the following table a
 
 | Release | Type                         | What's new                                                                                                                               | Notes                            |
 |---------|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------|
-| 1.6.5   | New features                 | Statistics menu (CPU, RAM, Storage etc.)                                                                                                 | Expected soon                    |
+| 1.6.5   | New features                 | Statistics menu (CPU, RAM, Storage etc.), time/date in user portal                                                                                                 | Expected soon                    |
 | 1.6.4   | Bug fixes                    | Bug fixes in update functionality                                                                                                        | Expected soon                    |
 | 1.6.3   | New features                 | New one-click update functionality for the MAZI Portal                                                                                   | Expected soon                    |
 | 1.6.2   | Visual fixes                 |                                                                                                                                          | Minor update                     |
