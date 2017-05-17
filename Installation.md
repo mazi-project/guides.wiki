@@ -2,7 +2,7 @@
 
 It is really easy to install and deploy a MAZI Zone:
 
-1) Buy a Raspberry Pi 3, MicroSD card (over 8GB, over class 10 speed), and optionally a USB adapter with external antenna (it will allow you to use the "dual" mode, offering both offline applications and Internet access through your Raspberry Pi). See: https://github.com/mazi-project/guides/wiki/Products
+1) Buy a Raspberry Pi 3, MicroSD card (over 8GB, over class 10 speed), and optionally a *compatible* USB adapter with external antenna (it will allow you to use the "dual" mode, offering both offline applications and Internet access through your Raspberry Pi). See: https://github.com/mazi-project/guides/wiki/Products
 
 2) Download the latest MAZI toolkit image: http://nitlab.inf.uth.gr/mazi-img/mazizone-latest.zip, and copy it to your MicroSD card as described here: http://nitlab.inf.uth.gr/mazi-guides/writingSD.html. You can check the Version History of the MAZI toolkit here: https://github.com/mazi-project/guides/wiki/Version-History
 
