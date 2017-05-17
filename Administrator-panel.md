@@ -1,0 +1,74 @@
+
+### Introduction
+
+The Mazizone Administration Panel allows the initiator of a MAZI Zone to customize the appearance of the portal that a user sees when connecting to the MAZI Zone but also important networking parameters, such as the network name, or SSID.
+
+The best way to get an idea of the functionality offered is to visit the corresponding demo page: http://demo.mazizone.eu:4567/admin_documentation noting that many of the administrative actions are restricted in the demo version.
+
+If you have any questions or feedback please add a new issue here: https://github.com/mazi-project/portal/issues
+
+### First tasks
+
+When you connect for the first time to your MAZI Zone, and open a browser, you will redirected to perform a few important administration tasks: 
+* Set the administrator password
+* Set the correct date/time
+* Set the network name (SSID) of your MAZI zone
+
+Note that your MAZI Zone is initially configured at the offline mode. So, if you have already plugged in your Raspberry Pi an additional USB WiFi adaptor, you will need to go to the "Networking" menu and change the mode to "dual" (meaning both offline and Internet access) as described in more detail below.
+
+
+### Dashboard
+
+This the administrator's home, where one can take a quick look at a few important configuration parameters and system status.
+
+More specifically, networking parameters (the number of online users, and the current SSID), the number of applications installed, the usage statistics, the number of notifications, and the current Time/Date.
+
+Since the Raspberry Pi cannot synchronize its clock when offline, it is important to check the Time/Date and update it if it is not correct by pressing at the "settings" icon on the right.
+
+Clicking on the same icon in the other tabs leads to the corresponding configuration pages, available also in the left menu, described in detail below.
+
+### Applications
+
+The MAZI toolkit comes with a set of pre-installed applications running by default, some inside the Apache server (e.g. Wordpress), and some as separate processes (e.g. Etherpad).
+
+Since the administrator might wish to present a single application in different ways on the main portal page, e.g. a direct link to a Nextcloud folder for photo sharing vs. a different direct link to another Nextcloud shared folder for document sharing, running applications can have multiple "instances".
+
+An instance is characterized by the type of the application (Nextcloud, Etherpad, etc), which will determine the corresponding colour and icon, a URL, and a custom name. These can be edited by clicking on the edit icon on the last column of each entry, and a new instance can be added by clicking on the "+" icon.
+
+Instances can be easily activated/deactivated or removed, that has an immediate effect on the main portal page. It will be very easy to understand if you experiment adding and removing instances while checking at the same time the portal page!
+
+If you don't wish to have an application consuming unnecessarily resources you can stop it completely by pressing "stop" and start it again by pressing "play". Applications that are embedded on the Apache server cannot be stopped.
+
+
+### Networking
+
+The administrator can easily edit the settings of the access network, namely its name, or SSID, the channel and the password (if any) by clicking on the button "Edit".
+
+Additionally, can decide on the network mode:
+
+**offline** means that the Raspberry Pi does not offer Internet access. Only the MAZI portal is accessible and users will be automatically redirected to this page no matter which web site they try to access.
+
+**dual** means that the local MAZI portal is available as always (http://portal.mazizone.eu), but at the same time users have also normal access to the Internet. For this mode to work properly the Raspberry Pi should be connected to the Internet either through an Internet cable or through a USB WiFi adaptor. In the latter case a "Connect to WiFi Network" option will be made visible through which one can choose the corresponding Internet access point. Note that in this mode, users will not be redirected to the portal page and for this it is important to communicate its existence either on the SSID itself or through posters and other physical elements.
+
+**restricted**: this option is similar to the dual one, but provides access to the Internet under conditions explained in a splash page, similarly to captive portals in airports, cafes, etc. (not yet available)
+
+
+### Appearance
+
+In this tab you can customize the appearance of the MAZI Zone portal, including colours, text, and background photo.
+
+Most of the functionality is easy to understand and since it will be further improved in next versions we will let you try it out by yourselves and give us feedback on its usability and usefulness.
+
+Please take the time to customize the text and photo for the specific environment where your MAZI Zone will be deployed because this can make a big difference.
+
+
+### Import/Export
+
+Since you might use your MAZI Zone in different situations the administrator panel allows you to export and import a specific configuration and make it easy to shift between different contexts but also share configurations with other people.
+
+Such configuration templates are the best way to describe specific framings (like the ones described here), and provide the background of MAZI Zone stories.
+
+
+### Notifications
+
+As administrator of a MAZI Zone you have the option to send notifications to all connected people. You can even create templates of different types of notifications and activate/deactivate them.
