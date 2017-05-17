@@ -21,7 +21,7 @@ https://www.kingston.com/en/flash/microsd_cards/sdc10g2 of any size
 
 ### USB antennas
 
-TP-Link TL-WN722N, 802.11b/g/n with detachable antenna: http://www.tp-link.com/us/products/details/cat-5520_TL-WN722N.html
+TP-Link TL-WN722N, 802.11b/g/n with detachable antenna, ***v1 not v2*** : http://www.tp-link.com/us/products/details/cat-5520_TL-WN722N.html
 
 TP-Link TL-WN8200ND, 802.11b/g/n with 2 detachable antennas: http://www.tp-link.com/ph/products/details/cat-11_TL-WN8200ND.html
 
