@@ -3,6 +3,7 @@ This repository includes the code for the detailed technical guides for installi
 In this wiki you can find documentation and guidelines for the different parts of the toolkit as follows:
 
 * Quick installation guidelines: https://github.com/mazi-project/guides/wiki/Installation
+* Administrator panel: https://github.com/mazi-project/guides/wiki/Administrator-panel
 * Version history: https://github.com/mazi-project/guides/wiki/Version-History
 * List of suggested (or tried) products: https://github.com/mazi-project/guides/wiki/Products
 * General deployment tips: https://github.com/mazi-project/guides/wiki/Deployment-tips
