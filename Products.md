@@ -29,7 +29,7 @@ TP-Link TL-WN725N, 802.11a/b/g/n: http://www.tp-link.com/ca/products/details/cat
 
 TP-Link TL-WN822N, 802.11a/b/g/n: http://www.tp-link.com/us/products/details/cat-5520_TL-WN822N.html
 
-TP Link AC600, 802.11ba/g/n/ac: http://www.tp-link.com/us/products/details/cat-5520_Archer-T2U.html
+TP Link AC600, 802.11ba/g/n/ac (unstable): http://www.tp-link.com/us/products/details/cat-5520_Archer-T2U.html
 
 Edimax AC600 EW-7811UTC, 802.11a/b/g/n/ac: http://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/au/wireless_adapters_ac600_dual-band/ew-7811utc
 
