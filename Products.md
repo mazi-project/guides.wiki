@@ -11,13 +11,15 @@ Raspberry Pi 2 model B: https://www.raspberrypi.org/products/raspberry-pi-2-mode
 
 Transcend:
 
-https://www.transcend-info.com/Products/No-320 of any size
+https://www.transcend-info.com/Products/No-320 of any size *
 
-https://www.transcend-info.com/Products/No-423 of any size
+https://www.transcend-info.com/Products/No-423 of any size *
 
 Kingston:
 
-https://www.kingston.com/en/flash/microsd_cards/sdc10g2 of any size
+https://www.kingston.com/en/flash/microsd_cards/sdc10g2 of any size *
+
+* currently the size of MAZI toolkit images is 8GB but in some cases it does not fit a 8GB microSD card, so it is advisable to get a card of 16GB or larger.
 
 ### USB antennas
 
