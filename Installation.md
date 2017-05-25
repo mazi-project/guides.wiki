@@ -6,7 +6,7 @@ It is really easy to install and deploy a MAZI Zone:
 
 2) Download the latest MAZI toolkit image: http://nitlab.inf.uth.gr/mazi-img/mazizone-latest.zip, and copy it to your MicroSD card as described here: http://nitlab.inf.uth.gr/mazi-guides/writingSD.html. You can check the Version History of the MAZI toolkit here: https://github.com/mazi-project/guides/wiki/Version-History
 
-3) Put the MicroSD card (and optionally the USB WiFi adaptor) in your Raspberry Pi, plug it, connect with your device to the SSID "mazizone", and open a browser
+3) Put the MicroSD card (and optionally the USB WiFi adaptor) in your Raspberry Pi, plug it, connect with your device to the network name or SSID, **"mazizone"**, and open any browser.
 
 4) Visit the admin page at http://portal.mazizone.eu/admin and configure your MAZI Zone as described here: https://github.com/mazi-project/guides/wiki/Administrator-panel
 
