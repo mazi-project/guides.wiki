@@ -40,3 +40,8 @@ TP Link TL-MR3020: http://www.tp-link.com/sa/products/details/cat-14_TL-MR3020.h
 ### External Battery
 
 Anker PowerCore 10000mAh Portable Charger: https://www.anker.com/products/A1263011
+
+### Sensors
+
+Sense Hat: https://www.raspberrypi.org/products/sense-hat/
+Sensirion SHT11: https://www.sensirion.com/en/environmental-sensors/humidity-sensors/digital-humidity-sensors-for-accurate-measurements/
