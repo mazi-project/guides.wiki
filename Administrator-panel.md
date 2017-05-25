@@ -37,7 +37,7 @@ An instance is characterized by the type of the application (Nextcloud, Etherpad
 
 Instances can be easily activated/deactivated or removed, that has an immediate effect on the main portal page. It will be very easy to understand if you experiment adding and removing instances while checking at the same time the portal page!
 
-If you don't wish to have an application consuming unnecessarily resources you can stop it completely by pressing "stop" and start it again by pressing "play". Applications that are embedded on the Apache server cannot be stopped.
+If you don't wish to have an application consuming unnecessarily resources you can stop it completely by pressing "stop" and start it again by pressing "play". Applications that are embedded on the Apache server (e.g., Wordpress, NextCloud) cannot be stopped.
 
 
 ### Networking
