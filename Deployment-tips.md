@@ -1,8 +1,66 @@
 
-* When a MAZI Zone is deployed in public spaces to be accessed by strangers, make sure that you prepare beforehand a printed sign with the details on how to join your MAZI Zone (i.e., the network name, SSID, and the local URL). A bigger poster explaining the whole concept would be also helpful to engage people. Templates of such signs and posters will be made soon available and feel free to share also yours!
+The successful deployment of a MAZI Zone can be more challenging than one can imagine, for many reasons.
 
-* The selection of an appropriate SSID is also critical of you want to attract strangers to your MAZI Zone. Ideally, it must be informative of what your MAZI Zone is about and generate both curiosity and trust. It should also remind, or even include, the local URL.
+In this space we invite you to co-develop guidelines on how to address some of the most common challenges, based on real life experiences from deploying MAZI zones in different locations and among different communities. 
 
-* The attractiveness and clarity of the portal's main page will determine the success of your MAZI Zone. For this, it is highly recommended to take the time and adjust the various pieces of text to the certain situation and replace the names of the applications (Etherpad, NextCloud, etc) with the specific function that they are supposed to serve (e.g., Notes, photo sharing, etc). For inspiration, you can take a look at shared templated of MAZI Zone configurations here, and, again, don't hesitate to share yours as well.
+Until now we have identified the following five important requirements for a MAZI Zone to succeed in engaging its target audience (those in proximity with it):
+- Connectivity
+- Visibility
+- Trust
+- Engagement
+- Moderation
 
-* Before inviting strangers to join your MAZI Zone, make sure that you have tried it out  with a few friends at home, or even better in the same environment where it will be deployed. But even then, if there is the option approach "friendly" people and show them step by step on their screen how to join the MAZI Zone and use the different available applications.
+### Connectivity
+
+The most important step for a successful MAZI zone deployment is the clear understanding of the underlying concept. Why is this MAZI Zone useful and how its functionality will be communicated to the potential users?
+
+An important element for the appropriate definition of the concept is the relationship of a MAZI Zone with the public Internet. For example, if in the place where it will be deployed there is already Internet connectivity of good quality, one is faced with the decision whether the MAZI Zone should allow those connected to it to stay online (through the local Internet connection). This is the first important decision of a MAZI Zone's admin: Offline or dual mode? 
+
+**Offline mode** has the advantage that it does not require from users to type any URL in their browsers and it makes also highlights the power of the MAZI Zone to operate independently from the Internet. On the other hand, many people need to stay online and being disconnected when joining the MAZI Zone can be a strong disincentive to engage (and could feel "deceived" if this situation was not well communicated beforehand).
+
+**Dual mode** has the advantage that it poses no restrictions and sometimes could offer even easier access to the Internet (no or easier password than the original one and better connectivity in locations that are far from the Internet source, in which case the MAZI Zone acts also as a "repeater"). Local application are offered as a complement, almost one click-away from the normal Internet services. However, this means that a suitable URL should be communicated in order for people to connect voluntary to the MAZI Zone.
+
+
+### Visibility
+
+When a MAZI Zone is deployed in public spaces to be accessed by strangers, make sure that you **prepare beforehand a printed sign with the details on how to join your MAZI Zone** (i.e., the network name, SSID, and the local URL if needed). Here are some draft examples of the first deployments in different contexts:
+
+![MAZI Zone installed during a full-day event in Zurich](http://nethood.org/photos/mazi/toolkit-posters/bio-internet.jpg)
+
+Figure 1: A MAZI Zone called "Bio-internet", which was installed during a full-day event organized by the NeNa1 cooperative housing project in Zurich. See [here](http://nethood.org/mazi/zones/bio-internet/) for more details.
+
+![](http://nethood.org/photos/mazi/toolkit-posters/interview-archive-berlin.jpg)
+
+Figure 2: The sign for a MAZI Zone installed at the Berlin's Prinzessinnengarten.
+
+We will be preparing templates for such signs (and bigger posters), which will be made soon available soon (both online and inside the default toolkit installation) and feel free to share also yours!
+
+In addition to the visual elements, it is also important the selection of an appropriate SSID, especially if there is not a common space where everybody is present. Ideally, it must be informative of what your MAZI Zone is about and generate both curiosity and trust. It should also remind, or even include, the local URL.
+
+If possible, a projection of the online activity that takes place in the MAZI Zone can play a key role. See for example, this hybrid poster including the projection of a shared NextCloud folder with "live" images from the event uploaded by all participants.
+
+![](http://nethood.org/photos/mazi/toolkit-posters/luzern_poster_mazi_ileana.jpg)
+
+### Trust
+
+Before inviting strangers to join your MAZI Zone, make sure that you have tried it out  with a few friends at home, or even better in the same environment where it will be deployed. But even then, if there is the option approach "friendly" people and show them step by step on their screen how to join the MAZI Zone and use the different available applications.
+
+It is very important that you are confident on how your MAZI Zone works and known issues with certain devices. 
+
+
+### Engagement
+
+After the basic initiation process is successful and people do join your MAZI Zone, what will they do? How will they interact between them? 
+
+For this, the attractiveness and clarity of the portal's main page will determine the success of your MAZI Zone. For this, it is highly recommended to take the time and adjust the various pieces of text to the certain situation and replace the names of the applications (Etherpad, NextCloud, etc) with the specific function that they are supposed to serve (e.g., Notes, photo sharing, etc). For inspiration, you can take a look at shared templates of MAZI Zone configurations here [coming soon], and, again, don't hesitate to share yours as well.
+
+
+### Moderation
+
+People like to participate in online platforms that something is already happening. So, make sure that you have inserted already some content in the different applications that you make available in the user's portal to bootstrap the process. 
+
+Also don't forget to keep an eye on what's going on and facilitate the interactions, especially in applications like Etherpad that can become quickly messy.
+
+
+
+**More examples of signs, posters, SSIDs, etc (feel free to add yours)**
