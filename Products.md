@@ -44,4 +44,5 @@ Anker PowerCore 10000mAh Portable Charger: https://www.anker.com/products/A12630
 ### Sensors
 
 Sense Hat: https://www.raspberrypi.org/products/sense-hat/
+
 Sensirion SHT11: https://www.sensirion.com/en/environmental-sensors/humidity-sensors/digital-humidity-sensors-for-accurate-measurements/
