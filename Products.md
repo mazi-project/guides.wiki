@@ -1,6 +1,10 @@
 
 ### List of suggested (or tried) products
 
+
+![A typical shopping list for your first MAZI Zone](http://nethood.org/photos/mazi/toolkit-guidelines/toolkit-shopping-list.jpg)
+
+
 Raspberry Pi 3: https://www.raspberrypi.org/products/raspberry-pi-3-model-b/
 
 Raspberry Pi Zero : https://www.raspberrypi.org/products/pi-zero/
@@ -35,9 +39,6 @@ TP Link AC600, 802.11ba/g/n/ac (**unstable**): http://www.tp-link.com/us/product
 
 Edimax AC600 EW-7811UTC, 802.11a/b/g/n/ac: http://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/au/wireless_adapters_ac600_dual-band/ew-7811utc
 
-
-
-![A typical shopping list for your first MAZI Zone](http://nethood.org/photos/mazi/toolkit-guidelines/toolkit-shopping-list.jpg)
 
 
 ### Portable Wireless Router
