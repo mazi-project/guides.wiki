@@ -4,7 +4,7 @@
 
 ![A typical shopping list for your first MAZI Zone](http://nethood.org/photos/mazi/toolkit-guidelines/toolkit-shopping-list.jpg)
 
-Figure 1: A typical shopping list for your first MAZI Zone
+_Figure 1: A typical shopping list for your first MAZI Zone_
 
 ### Raspberry Pi
 
