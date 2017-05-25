@@ -45,14 +45,17 @@ If possible, a projection of the online activity that takes place in the MAZI Zo
 
 Before inviting strangers to join your MAZI Zone, make sure that you have tried it out  with a few friends at home, or even better in the same environment where it will be deployed. But even then, if there is the option approach "friendly" people and show them step by step on their screen how to join the MAZI Zone and use the different available applications.
 
-It is very important that you are confident on how your MAZI Zone works and known issues with certain devices. 
+It is very important that you are confident on how your MAZI Zone works and known issues with certain devices. For this, it can be very helpful if you install and use the MAZI toolkit at home or at work for things that can be really helpful, like sharing files, quick notes, etc.
 
 
 ### Engagement
 
 After the basic initiation process is successful and people do join your MAZI Zone, what will they do? How will they interact between them? 
 
-For this, the attractiveness and clarity of the portal's main page will determine the success of your MAZI Zone. For this, it is highly recommended to take the time and adjust the various pieces of text to the certain situation and replace the names of the applications (Etherpad, NextCloud, etc) with the specific function that they are supposed to serve (e.g., Notes, photo sharing, etc). For inspiration, you can take a look at shared templates of MAZI Zone configurations here [coming soon], and, again, don't hesitate to share yours as well.
+For this, the attractiveness and clarity of the portal's main page will determine the success of your MAZI Zone. For this, it is highly recommended to take the time and adjust the various pieces of text to the certain situation and replace the names of the applications (Etherpad, NextCloud, etc) with the specific function that they are supposed to serve (e.g., Notes, photo sharing, etc).
+
+As the MAZI toolkit is including more and more applications and more experience is gained in different environments we will develop a set of [framings](https://github.com/mazi-project/guides/wiki/Framings/) describing concrete scenarios and including the corresponding "snapshot" that you can easily import in your MAZI zone and thus use as a starting point for the customization process the framing that is closer to your scenario.
+
 
 
 ### Moderation
