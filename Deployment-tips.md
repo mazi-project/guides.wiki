@@ -1,5 +1,5 @@
 
-* When a MAZI Zone is deployed in public spaces to be accessed by strangers, make sure that you prepare beforehand a printed sign with the details on how to join your MAZI Zone (i.e., the network name, SSID, and the local URL). A bigger poster explaining the whole concept would be also helpful to engage people. Templates of such signs and posters are available here and feel free to share also yours!
+* When a MAZI Zone is deployed in public spaces to be accessed by strangers, make sure that you prepare beforehand a printed sign with the details on how to join your MAZI Zone (i.e., the network name, SSID, and the local URL). A bigger poster explaining the whole concept would be also helpful to engage people. Templates of such signs and posters will be made soon available and feel free to share also yours!
 
 * The selection of an appropriate SSID is also critical of you want to attract strangers to your MAZI Zone. Ideally, it must be informative of what your MAZI Zone is about and generate both curiosity and trust. It should also remind, or even include, the local URL.
 
