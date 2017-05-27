@@ -38,7 +38,7 @@ For iPhone users, there is often a problem with uploading photos, which are all 
 
 An easy way to introduce your users to the Nextcloud application is to create a shared editable folder and create a direct link to it, as a separate application. This will allow anyone to share easily files without having to enter a username and password. 
 
-More specifically, after you login as admin in Nextcloud, you click on the "sharing" panel of the folder and check the box "Share link", and then "Allow upload and editing" (see Figure below). The link that appears between these two checkboxes can now be pasted at the URL of a new application at the Administrator panel.
+More specifically, after you login as admin in Nextcloud, you click on the "sharing" panel of the folder and check the box "Share link", and then "Allow upload and editing" (see Figure below). The link that appears between these two checkboxes can now be pasted at the URL of a new application at the [Administrator panel](https://github.com/mazi-project/guides/wiki/Administrator-panel).
 
 ![creating an editable shared file in Nextcloud](http://nethood.org/photos/mazi/toolkit-screenshots/toolkit-guidelines-nextcloud-shared-folder.png)
 
