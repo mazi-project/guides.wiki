@@ -10,16 +10,16 @@ In the following we include some additional tips from our experience using the p
 **Standard usage:**
 
 * You can "remove" the special highlight colour of a selected text by clicking on the "Clear Authorship colours" button (it looks like a "crossed" eye)
-* You can download locally any file by clicking on the "two arrows" button
-* Old versions of the file are available through the "time" button
-* You can simply change the URL address (and click on it) to create a new file or "pad".
+* You can download locally any file (or **pad**) by clicking on the "two arrows" button
+* Old versions of the current pad are available through the "time" button
+* You can simply change the URL address (and click on it) to create a new pad.
 * Feel free to explore the menu items :-)
 
 **Administrator tips:**
 
 It will make it easier for your MAZI zone users if you create an index pad yourself and make it the "default" etherpad page by changing the URL in the applications area of the admin panel, when you manage to login. People could be invited to create their own pads, and add their link in that index page, which will be also "commentable" and make it easier to navigate the available pads on the server.
 
-For example, http://portal.mazizone.eu/p/unmonastery-index
+For example, http://portal.mazizone.eu/p/portal-index
 
 Etherpad works well when there is someone that "cleans" the text from time to time and if there are suitable "index" pages that organize the different available pads.
 
@@ -29,7 +29,8 @@ Etherpad works well when there is someone that "cleans" the text from time to ti
 
 **Standard usage:**
 
-Many people get confused by the fact that when you click on the folder icon, this is only "selected" but to "enter" you have to click on the folder name.
+Many people get confused by the fact that when you click on the folder icon, this is only "selected" but to "enter" you have to click on the folder name (as it works with Dropbox).
+
 
 
 **Administrator tips:**
@@ -37,4 +38,8 @@ Many people get confused by the fact that when you click on the folder icon, thi
 An easy way to introduce your users to the Nextcloud application is to create a shared editable folder and create a direct link to it, as a separate application, that will allow anyone to share easily files without having to enter a username and password. 
 
 It might also help to create separate folder for different types of files (photos, slides, videos) to make it easier to direct people on what type of content is expected and make it easier to browse.
+
+If you need to use the content uploaded to your shared nextcloud folder in other applications, the files are accessible through the following path: /var/www/html/nextcloud/data/$user$/files/
+
+So, for example, for the user "mazi" and the folder audio/ the path would be: /var/www/html/nextcloud/data/mazi/files/audio/
 
