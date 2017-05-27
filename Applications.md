@@ -9,11 +9,15 @@ In the following we include some additional tips from our experience using the p
 
 **Standard usage:**
 
+The menu items of etherpad are not very self-explanatory. These are three important functions (whose corresponding menu items are depicted in the Figure below):
 * You can "remove" the special highlight colour of a selected text by clicking on the "Clear Authorship colours" button (it looks like a "crossed" eye)
 * You can download locally any file (or **pad**) by clicking on the "two arrows" button
-* Old versions of the current pad are available through the "time" button
-* You can simply change the URL address (and click on it) to create a new pad.
-* Feel free to explore the menu items :-)
+
+![etherpad menu items](http://nethood.org/photos/mazi/toolkit-screenshots/mazi-toolkit-guidelines-etherpad-menu.png)
+
+Feel free to explore the other menu items :-)
+
+Etherpad transforms immediately URLs to clickable links and thus makes it very easy to **create new pads by editing a URL address and clicking on it**. You can do the same directly on your browser's address bar.
 
 **Administrator tips:**
 
