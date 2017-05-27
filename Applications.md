@@ -31,6 +31,7 @@ Etherpad works well when there is someone that "cleans" the text from time to ti
 
 Many people get confused by the fact that when you click on the folder icon, this is only "selected" but to "enter" you have to click on the folder name (as it works with Dropbox).
 
+For iPhone users, there is often a problem with uploading photos, which are all named image.jpg. So, if one uploads more than one photo, there is a pop-up window which asks whether it should replace or not the previous photo, and in some iPhone models this pop-up window is not fully visible and the user cannot make a choice. In this case, the solution is to upload photos one be one, and rename them everytime on nextcloud.
 
 
 **Administrator tips:**
