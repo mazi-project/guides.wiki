@@ -52,7 +52,7 @@ TP Link TL-MR3020: http://www.tp-link.com/sa/products/details/cat-14_TL-MR3020.h
 
 Anker PowerCore 10000mAh Portable Charger: https://www.anker.com/products/A1263011
 
-EasyAcc 20000mAh Powerbank: https://www.easyacc.com/en/644-easyacc-20000mah-power-bank.html (huge capacity 20000mAh power bank with 2 input ports and 4 USB ports, but heavy if you don't need the power)
+EasyAcc 20000mAh Power Bank: https://www.easyacc.com/en/644-easyacc-20000mah-power-bank.html (huge capacity 20000mAh power bank with 2 input ports and 4 USB ports, but heavy if you don't need the power)
 
 ### Sensors
 
