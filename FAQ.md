@@ -1,4 +1,6 @@
 
+**Why do we need local networks if we have the Internet?**
+
 **Is it legal?**
 
 **Who is behind MAZI?**
@@ -12,6 +14,7 @@
 **What happens if people misuse my MAZI Zone?**
 
 **Who owns the data generated in a MAZI Zone?**
+
 
 
 
