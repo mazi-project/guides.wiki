@@ -21,7 +21,6 @@ Note also that you can try an online version of the MAZI Zone:
 
 More documentation on other parts of the toolkit is also available in the corresponding repositories:
 
-* For the administrator configuration options at the portal: https://github.com/mazi-project/portal/wiki/Administrator-panel
 * For the MAZI Guestbook application: https://github.com/mazi-project/guestbook/wiki
 
 ### Feedback
