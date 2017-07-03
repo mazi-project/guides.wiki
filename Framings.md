@@ -1,9 +1,9 @@
-Different ways to conceptualize and present your MAZI Zone (feel free to share your own ideas by creating a new "Issue" at this repository: 
+Different ways to conceptualize and present your MAZI Zone (feel free to share your own ideas by creating a new "Issue" at this repository): 
 
 
 ### Collaborative work
 
-In a conference or a workshop, people that would select the appropriately chosen SSID would be immediately part of a hybrid community whose members are de facto in the same place. Using applications such as NextCloud and Etherpad carry out collaborative tasks with high speeds and easy access.        
+In a conference or a workshop, people that would select an appropriately chosen SSID of the local MAZI Zone would be immediately part of a hybrid community whose members are de facto in the same place. Using applications such as NextCloud and Etherpad they can carry out collaborative tasks with high speeds and easy access.        
 
 Note that Internet-based platforms, like Dropbox, have certain “objective” drawbacks for this scenario. First, everyone should have registered, or register ad-hoc, to the selected service, which excludes those that do not wish to do so; certain platforms have undesirable privacy, copyright or pricing policies for some, and others are reluctant to create yet another account on their colleague's favorite platform just to share a few files. Such people might need to be unnecessarily excluded or forced to subscribe to a service they do not approve. Moreover, the network connectivity offered by a local WiFi network is always faster in both directions (download and upload) and more        
 private than the corresponding Internet connection, which might be a rather important feature for large, and/or private, files.        
