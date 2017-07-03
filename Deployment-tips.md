@@ -33,7 +33,7 @@ Figure 1: A MAZI Zone called "Bio-internet", which was installed during a full-d
 
 Figure 2: The sign for a MAZI Zone installed at the Berlin's Prinzessinnengarten.
 
-We will be preparing templates for such signs (and bigger posters), which will be made soon available soon (both online and inside the default toolkit installation) and feel free to share also yours!
+We will be preparing templates for such signs (and bigger posters), which will be made available soon (both online and inside the default toolkit installation) and feel free to share also yours!
 
 In addition to the visual elements, it is also important the selection of an appropriate SSID, especially if there is not a common space where everybody is present. Ideally, it must be informative of what your MAZI Zone is about and generate both curiosity and trust. It should also remind, or even include, the local URL.
 
@@ -43,18 +43,18 @@ If possible, a projection of the online activity that takes place in the MAZI Zo
 
 ### Trust
 
-Before inviting strangers to join your MAZI Zone, make sure that you have tried it out  with a few friends at home, or even better in the same environment where it will be deployed. But even then, if there is the option approach "friendly" people and show them step by step on their screen how to join the MAZI Zone and use the different available applications.
+Before inviting strangers to join your MAZI Zone, make sure that you have tried it out yourself with a few friends at home, or even better in the same environment where it will be deployed. But even then, if there is the option, do approach "friendly" people and show them step by step on their screen how to join the MAZI Zone and use the different available applications.
 
-It is very important that you are confident on how your MAZI Zone works and known issues with certain devices. For this, it can be very helpful if you install and use the MAZI toolkit at home or at work for things that can be really helpful, like sharing files, quick notes, etc.
+It is very important that you are confident on how your MAZI Zone works and known issues with certain devices. For this, it can be very helpful if you install and use regularly the MAZI toolkit at home or at work for things that can be really helpful, like sharing files, quick notes, etc.
 
 
 ### Engagement
 
-After the basic initiation process is successful and people do join your MAZI Zone, what will they do? How will they interact between them? 
+When the basic initiation process is successful and people do join your MAZI Zone, what will they do? How will they interact between them? 
 
 For this, the attractiveness and clarity of the portal's main page will determine the success of your MAZI Zone. For this, it is highly recommended to take the time and adjust the various pieces of text to the certain situation and replace the names of the applications (Etherpad, NextCloud, etc) with the specific function that they are supposed to serve (e.g., Notes, photo sharing, etc).
 
-As the MAZI toolkit is including more and more applications and more experience is gained in different environments we will develop a set of [framings](https://github.com/mazi-project/guides/wiki/Framings/) describing concrete scenarios and including the corresponding "snapshot" that you can easily import in your MAZI zone and thus use as a starting point for the customization process the framing that is closer to your scenario.
+As the MAZI toolkit is including more and more applications and more experience is gained in different environments we will develop a set of [framings](https://github.com/mazi-project/guides/wiki/Framings/) describing concrete scenarios and including the corresponding "snapshots" that you can easily import in your MAZI zone and thus use as a starting point for the customization process the framing that is closer to your scenario.
 
 
 
@@ -66,4 +66,4 @@ Also don't forget to keep an eye on what's going on and facilitate the interacti
 
 
 
-**More examples of signs, posters, SSIDs, etc (feel free to add yours)**
+**More examples of signs, posters, SSIDs, etc will be made available soon (feel free to add yours)**
