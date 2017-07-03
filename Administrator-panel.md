@@ -14,7 +14,7 @@ When you connect for the first time to your MAZI Zone, and open a browser, you w
 * Set the correct date/time
 * Set the network name (SSID) of your MAZI zone
 
-Note that your MAZI Zone is initially configured at the offline mode. So, if you have already plugged in your Raspberry Pi an additional USB WiFi adaptor, you will need to go to the "Networking" menu and change the mode to "dual" (meaning both offline and Internet access) as described in more detail below.
+Note that your MAZI Zone is initially configured at the offline mode. So, if there is **Internet access available** and you have already plugged in your Raspberry Pi an additional USB WiFi adaptor or an ethernet cable, you will need to go to the "Networking" menu and change the mode to "dual" (meaning both offline and Internet access) as described in more detail below.
 
 
 ### Dashboard
@@ -48,7 +48,7 @@ Additionally, can decide on the network mode:
 
 **offline** means that the Raspberry Pi does not offer Internet access. Only the MAZI portal is accessible and users will be automatically redirected to this page no matter which web site they try to access.
 
-**dual** means that the local MAZI portal is available as always (http://portal.mazizone.eu), but at the same time users have also normal access to the Internet. For this mode to work properly the Raspberry Pi should be connected to the Internet either through an Internet cable or through a USB WiFi adaptor. In the latter case a "Connect to WiFi Network" option will be made visible through which one can choose the corresponding Internet access point. Note that in this mode, users will not be redirected to the portal page and for this it is important to communicate its existence either on the SSID itself or through posters and other physical elements.
+**dual** means that the local MAZI portal is available as always (http://portal.mazizone.eu), but at the same time users have also normal access to the Internet. For this mode to work properly the Raspberry Pi should be connected to the Internet either through an Internet cable or through a USB WiFi adaptor. In the latter case a "**Connect to WiFi Network**" option will be made visible through which one can choose the corresponding Internet access point. Note that in this mode, users will not be redirected to the portal page and for this it is important to communicate its existence either on the SSID itself or through posters and other physical elements.
 
 **restricted**: this option is similar to the dual one, but provides access to the Internet under conditions explained in a splash page, similarly to captive portals in airports, cafes, etc. (not yet available)
 
@@ -59,7 +59,7 @@ In this tab you can customize the appearance of the MAZI Zone portal, including 
 
 Most of the functionality is easy to understand and since it will be further improved in next versions we will let you try it out by yourselves and give us feedback on its usability and usefulness.
 
-Please take the time to customize the text and photo for the specific environment where your MAZI Zone will be deployed because this can make a big difference.
+Please take the time to customize the text and photo for the specific environment where your MAZI Zone will be deployed because this can make a big difference. See also https://github.com/mazi-project/guides/wiki/Deployment-tips
 
 
 ### Import/Export
