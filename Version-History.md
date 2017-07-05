@@ -3,9 +3,12 @@ Check for the latest MAZI Toolkit version. You can find in the following table a
 ### MAZI Toolkit Version history
 
 
-| Release | Type                         | What's new                                                                                                                               | Notes                            |
-|---------|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------|
-| 1.7.1   | New Features, Bug Fixes      | New Devices tab (sensors, camera), bug fixes, new log file, warning message in init page,                                                | Update                           |
+| Release | Type                         | What's new                                                                                                                                          | Notes                            |
+|---------|------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------|
+| 1.8.5   | New Features, Bug fixes      | Configure MAZI domain, new External Router functionality, update User Documentation, export Guestbook content, calendar in sensors, other bug fixes | Recommended for all new installs |
+| 1.8     | New Features                 | Integration of camera functionality (devices tab), bug fixes                                                                                        | Major Update                     |
+| 1.7.1   | New Features, Bug Fixes      | New Devices tab for sensors, bug fixes, new log file, warning message in init page,                                                                 | Update                           |
+| 1.7     | New Features                 | Reboot button, shutdown functionality, support for more USB WiFi antennas                                                                           | Major update                     |
 | [1.7](http://nitlab.inf.uth.gr/mazi-img/mazizone-v1.7.zip)     | New Features                 | Reboot button, shutdown button, support for more USB WiFi antennas                                                                | Recommended for all new installs |
 | 1.6.7   | New Features                 | Delete snapshot functionality, connect to hidden network, connect to passwordless network, edit admin username                           | Update                           |
 | 1.6.6   | New Features, Bug fixes      | New Interview export functionality, bug fixes                                                                                            | Update |
