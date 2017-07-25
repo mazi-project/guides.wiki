@@ -10,7 +10,7 @@ If you have any questions or feedback please add a new issue here: https://githu
 ### First tasks
 
 When you connect for the first time to your MAZI Zone, and open a browser, you will redirected to perform a few important administration tasks: 
-* Set the administrator password
+* Set the administrator password ("current password" is "1234")
 * Set the correct date/time
 * Set the network name (SSID) of your MAZI zone
 
