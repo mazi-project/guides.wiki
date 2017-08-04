@@ -1,9 +1,21 @@
 
 In the following we include some additional tips from our experience using the pre-installed applications on the MAZI toolkit image, whose online demo version you can also try out by yourself here: http://demo.mazizone.eu:4567/index
 
-(detailed documentation for the MAZI Guestbook application is available here: https://github.com/mazi-project/guestbook/wiki/)
+
+### Interview archive
+
+You can download the MAZI recorder app for Android from this link:
+https://github.com/lutzer/MaziRecorderAndroid/raw/master/MaziRecorder.apk
+(you will need to allow the installation of apps from third parties)
+
+The app for iPhone and more detailed communication coming soon ...
 
 
+### Guestbook
+
+Detailed documentation for the MAZI Guestbook application is available here: https://github.com/mazi-project/guestbook/wiki/
+
+###
 
 ### Etherpad tips
 
