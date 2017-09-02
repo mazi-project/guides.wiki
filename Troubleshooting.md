@@ -7,3 +7,9 @@ Check if your USB WiFi adaptor is in the list of tested adaptors: https://github
 
 Card might be damaged, try with a new card.
 
+
+**Note: **When you report bugs please make sure to include the basic set-up (MAZI toolkit version, offline or dual mode, and Raspberry Pi, SD card, & USB antenna models) and other useful information to make it easier for us to trace the problem.
+
+
+
+
