@@ -1,7 +1,3 @@
-Writing an image to the microSD card
-======================================
-
-In this section you can find information on how to write an image to your microSD card. 
 
 
 **For OS X**
