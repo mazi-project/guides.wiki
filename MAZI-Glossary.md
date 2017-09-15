@@ -6,25 +6,27 @@ MAZI Zone
 ==========
 The physical and the virtual space around a deployed MAZI node.
 
-
 MAZI Portal
 ===========
-The MAZI Portal comprises of the User page and the Administration Panel
+The MAZI Portal is the software interface of the MAZI toolkit and comprises of the User page and the Administration Panel
 - User page (portal.mazizone.eu)
 ----------------------------------
-The user page is where the user of the MAZI Zone can access the available applications, as well as useful statistics
+Through the User Page the user of the MAZI Zone is able to access the available applications, as well as useful statistics
 - Administration Panel (portal.mazizone.eu/admin)
 ----------------------------------------
 Through the Administration Panel the admin of the MAZI Zone is able to make all the configurations 
 
 MAZI backend
+=============
 
 USB Antenna
+=============
 
 MAZI toolkit image
+=============
 
 Offline mode
-
+=============
 Dual mode
 
 Managed mode
