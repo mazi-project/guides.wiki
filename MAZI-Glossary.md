@@ -1,8 +1,13 @@
 MAZI Zone
+==========
 
 MAZI Portal
+===========
+
 - User page
+-----------
 - Admin page
+------------
 
 MAZI backend
 
