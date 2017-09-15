@@ -10,7 +10,7 @@ MAZI Portal
 ===========
 The MAZI Portal is the software interface of the MAZI toolkit and comprises of the User page and the Administration Panel
 - User page (portal.mazizone.eu)
-----------------------------------
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 Through the User Page the user of the MAZI Zone is able to access the available applications, as well as useful statistics
 - Administration Panel (portal.mazizone.eu/admin)
 ----------------------------------------
