@@ -16,6 +16,8 @@ Raspberry Pi 2 model B: https://www.raspberrypi.org/products/raspberry-pi-2-mode
 
 ### microSD cards
 
+It would be preferable to buy a class 10 card, or higher, for better experience with the MAZI toolkit.
+
 Transcend:
 
 https://www.transcend-info.com/Products/No-320 of any size
