@@ -14,21 +14,27 @@ The MAZI Portal is the software interface of the MAZI toolkit and comprises of t
 Through the User Page the user of the MAZI Zone is able to access the available applications, as well as useful statistics
 - Administration Panel (portal.mazizone.eu/admin)
 ----------------------------------------
-Through the Administration Panel the admin of the MAZI Zone is able to make all the configurations 
+Through the Administration Panel the admin of the MAZI Zone is able to make all the configurations of the MAZI node
 
 MAZI backend
 =============
+The back-end scripts between the Portal and the hardware. A lower level interface intended for developers.
 
-USB Antenna
-=============
+USB Wi-Fi Antenna
+=================
+An extra hardware that can be plugged in the Raspberry in order to connect the Raspberry to the Internet and (optionally) offer Internet to users.
 
 MAZI toolkit image
-=============
+===================
 
 Offline mode
 =============
-Dual mode
+
+Online mode
+=============
 
 Managed mode
+=============
 
 Online demo version
+===================
