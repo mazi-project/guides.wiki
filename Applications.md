@@ -1,4 +1,3 @@
-
 In the following we include some additional tips from our experience using the pre-installed applications on the MAZI toolkit image, whose online demo version you can also try out by yourself here: http://demo.mazizone.eu:4567/index
 
 
@@ -64,3 +63,4 @@ It might also help to create separate folder for different types of files (photo
 
 If you need to use the content uploaded to your shared nextcloud folder in other applications, the files are accessible through the following path: **/var/www/html/nextcloud/data/$user$/files/**. So, for example, for the user "mazi" and the folder audio/ the path would be: /var/www/html/nextcloud/data/mazi/files/audio/
 
+In order to create new users in Nextcloud, you have to be connected to the Internet or manually synchronize the time and date between the Raspberry and the Nextcloud application.
