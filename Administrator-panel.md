@@ -3,7 +3,7 @@
 
 The Mazizone Administration Panel allows the initiator of a MAZI Zone to customize the appearance of the portal that a user sees when connecting to the MAZI Zone but also important networking parameters, such as the network name, or SSID.
 
-The best way to get an idea of the functionality offered is to visit the corresponding demo page: http://demo.mazizone.eu:4567/admin_documentation noting that many of the administrative actions are restricted in the demo version.
+The best way to get an idea of the functionality offered is to visit the corresponding demo page: http://demo.mazizone.eu:4567/admin noting that many of the administrative actions are restricted in the demo version.
 
 If you have any questions or feedback please add a new issue here: https://github.com/mazi-project/portal/issues
 
