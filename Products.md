@@ -2,7 +2,7 @@
 ### List of suggested (or tried) products
 
 
-![A typical shopping list for your first MAZI Zone](http://nethood.org/photos/mazi/toolkit-guidelines/toolkit-shopping-list.jpg)
+![The standard setup for your first MAZI Zone](http://www.mazizone.eu/wp-content/uploads/2017/10/raspberry-pi-main-setup_1.jpg)
 
 _Figure 1: A typical shopping list for your first MAZI Zone_
 
