@@ -7,7 +7,7 @@ You can download the MAZI recorder app for Android from this link:
 https://github.com/lutzer/MaziRecorderAndroid/raw/master/MaziRecorder.apk
 (you will need to allow the installation of apps from third parties)
 
-The app for iPhone and more detailed communication coming soon ...
+The app for iPhone and more detailed documentation coming soon ...
 
 
 ### Guestbook
