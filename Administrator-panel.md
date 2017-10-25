@@ -50,7 +50,7 @@ Additionally, can decide on the network mode:
 
 **dual** means that the local MAZI portal is available as always (http://portal.mazizone.eu), but at the same time users have also normal access to the Internet. For this mode to work properly the Raspberry Pi should be connected to the Internet either through an Internet cable or through a USB WiFi adaptor. In the latter case a "**Connect to WiFi Network**" option will be made visible through which one can choose the corresponding Internet access point. Note that in this mode, users will not be redirected to the portal page and for this it is important to communicate its existence either on the SSID itself or through posters and other physical elements.
 
-**restricted**: this option is similar to the dual one, but provides access to the Internet under conditions explained in a splash page, similarly to captive portals in airports, cafes, etc. (not yet available)
+**restricted** (not yet available): this option is similar to the dual one, but provides access to the Internet under conditions explained in a splash page, similarly to captive portals in airports, cafes, etc. 
 
 
 ### Appearance
