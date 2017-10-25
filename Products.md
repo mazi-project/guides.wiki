@@ -40,7 +40,13 @@ Kingston:
 
 https://www.kingston.com/en/flash/microsd_cards/sdc10g2 of 16GB or higher
 
-***** **Note:** Currently the size of MAZI toolkit images is 8GB but in some cases it does not fit a 8GB microSD card, so it is advisable to get a card of 16GB or larger (especially if not one of the above). But if you have already 8GB cards you can use them.
+SanDisc:
+
+https://www.sandisk.com/home/memory-cards/microsd-cards/ultra-microsd-400gb of 16GB or higher
+
+***** **Note 1:** Currently the size of MAZI toolkit images is 8GB but in some cases it does not fit a 8GB microSD card, so it is advisable to get a card of 16GB or larger (especially if not one of the above). But if you have already 8GB cards you can use them.
+
+***** **Note 2:** Micro SDcards are sensitive, and it is worth to buy a good one and take care while operating it (e.g., properly shutting down your MAZI Zone before unplugging the Raspberry Pi).
 
 ### USB WiFi adaptors (antennas)
 
