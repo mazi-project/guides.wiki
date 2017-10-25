@@ -12,6 +12,9 @@ It is really easy to install and deploy a MAZI Zone:
 
 5) Visit http://portal.mazizone.eu to check the local web page to which the people connected to your MAZI Zone will be automatically redirected, when in **"offline"** mode. In **"dual"** mode your users will be automatically connected to the Internet and have to type themselves the address of the local network (it would help to put a poster to inform them about the existence of a local network).
 
+More detailed guidelines of the installation and configuration process are available also here: 
+http://www.mazizone.eu/toolkit_guidelines/
+
 ### Online version
 
 You can also try an online version of the MAZI Zone:
