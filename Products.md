@@ -50,6 +50,8 @@ Edimax AC600 EW-7811UTC, 802.11a/b/g/n/ac: http://www.edimax.com/edimax/merchand
 
 TP Link TL-MR3020: http://www.tp-link.com/sa/products/details/cat-14_TL-MR3020.html
 
+(Any router with [OpenWRT](https://wiki.openwrt.org/toh/start) installed should work. Please add models that you have tried successfully in this list)
+
 ### External Battery
 
 Anker PowerCore 10000mAh Portable Charger: https://www.anker.com/products/A1263011
