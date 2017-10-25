@@ -14,7 +14,7 @@ Check if your USB WiFi adaptor is in the list of tested adaptors: https://github
 
 Card might be damaged, try with a new card.
 
-**I forgot the administrator password and/or the WiFi password
+**I forgot the administrator password and/or the WiFi password**
 
 You have to login to your Raspberry through ssh to be able to reset your web admin password with these commands: 
 `sudo su`
@@ -23,7 +23,7 @@ You have to login to your Raspberry through ssh to be able to reset your web adm
 
 (your ssh password can change also through the command "passwd" but you should be very careful not to forget it!)
 
-**I forgot the ssh password
+**I forgot the ssh password**
 
 This is the most important password and you shouldn't forget it otherwise you will not be able to login to your Raspberry Pi through ssh and reset the other passwords. 
 
