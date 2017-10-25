@@ -30,7 +30,7 @@ https://www.kingston.com/en/flash/microsd_cards/sdc10g2 of any size
 
 **Note:** Currently the size of MAZI toolkit images is 8GB but in some cases it does not fit a 8GB microSD card, so it is advisable to get a card of 16GB or larger (especially if not one of the above).
 
-### USB antennas
+### USB WiFi adaptors (antennas)
 
 TP-Link TL-WN722N, 802.11b/g/n with detachable antenna: http://www.tp-link.com/us/products/details/cat-5520_TL-WN722N.html
 
