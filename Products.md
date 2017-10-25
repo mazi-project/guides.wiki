@@ -20,7 +20,7 @@ It would be preferable to buy a class 10 card, or higher, for better experience 
 
 Transcend:
 
-https://www.transcend-info.com/Products/No-320 of 16GB or higher*
+https://www.transcend-info.com/Products/No-320 of 16GB or higher *****
 
 https://www.transcend-info.com/Products/No-423 of 16GB or higher
 
@@ -28,7 +28,7 @@ Kingston:
 
 https://www.kingston.com/en/flash/microsd_cards/sdc10g2 of 16GB or higher
 
-**Note:** Currently the size of MAZI toolkit images is 8GB but in some cases it does not fit a 8GB microSD card, so it is advisable to get a card of 16GB or larger (especially if not one of the above). But if you have already 8GB cards you can use them.
+***** **Note:** Currently the size of MAZI toolkit images is 8GB but in some cases it does not fit a 8GB microSD card, so it is advisable to get a card of 16GB or larger (especially if not one of the above). But if you have already 8GB cards you can use them.
 
 ### USB WiFi adaptors (antennas)
 
