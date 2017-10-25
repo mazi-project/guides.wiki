@@ -22,7 +22,7 @@ MAZI has designed also a case that includes space for a [specific USB battery](h
 
 ![MAZI 3D case for Raspberry Pi 3 and battery](http://www.mazizone.eu/wp-content/uploads/2017/10/MAZI-toolkit-3D-case-w-battery.png)
 
-You can 3D print this case by yourself! It is available in [http://www.mazizone.eu/wp-content/uploads/2017/10/3D-Mazicase.zip](various 3D print formats).
+You can 3D print this case by yourself! It is available in [various 3D print formats](http://www.mazizone.eu/wp-content/uploads/2017/10/3D-Mazicase.zip).
  
 
 
