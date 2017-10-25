@@ -14,6 +14,16 @@ Raspberry Pi Zero : https://www.raspberrypi.org/products/pi-zero/
 
 Raspberry Pi 2 model B: https://www.raspberrypi.org/products/raspberry-pi-2-model-b/
 
+### Raspberry Pi cases
+
+There are many options for Raspberry Pi cases. Be careful only not to buy a case only Raspberry Pi B if you have a Raspberry Pi 3.
+
+MAZI has designed also a case that includes space for a [specific USB battery](https://www.anker.com/products/A1263011). 
+
+You can 3D print this case by yourself, since it is available in Cura stl, Solidworks, and STP formats.
+ 
+
+
 ### microSD cards
 
 It would be preferable to buy a class 10 card, or higher, for better experience with the MAZI toolkit.
