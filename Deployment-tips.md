@@ -10,6 +10,8 @@ Until now we have identified the following five important requirements for a MAZ
 - Engagement
 - Moderation
 
+[Download a set of useful posters for introducing your MAZI Zone](http://www.mazizone.eu/wp-content/uploads/2017/10/Posters080717_print.pdf)
+
 ### Connectivity
 
 The most important step for a successful MAZI zone deployment is the clear understanding of the underlying concept. Why is this MAZI Zone useful and how its functionality will be communicated to the potential users?
