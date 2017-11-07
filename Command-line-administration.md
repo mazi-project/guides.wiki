@@ -17,6 +17,7 @@ Certain administration actions can take place only through a terminal using the 
 **Resetting the default URL**
 
 `cd /root/back-end`
+
 `sh mazi-domain.sh -d portal.mazizone.eu`
 
 **Adding external storage space**
