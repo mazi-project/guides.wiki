@@ -23,3 +23,7 @@ Certain administration actions can take place only through a terminal using the 
 **Adding external storage space**
 
 TBD
+
+**Enabling the GUI**
+
+TBD
