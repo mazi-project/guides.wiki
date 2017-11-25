@@ -1,5 +1,26 @@
-Since v.2 it is very easy to connect your MAZI Zone to an external router running OpenWRT.
+Since v.2 it is very easy to connect your MAZI Zone to an external router running OpenWRT. This will allow you to increase the performance of your access network, and also expand its coverage.
 
-This will allow you to increase the performance of your access network, and also expand its coverage.
+For this you will need this backup file, which will transform an OpenWRT Router (this is tried fow now with the TP-link mr-3020) to an Access Point(AP) for a raspberry pi board.
 
-More details coming soon ... 
+Bellow, you will find a guide in order to upload the backup file on Router mr-3020.
+!!Attention !! You should have OpenWrt firmware on Router mr-3020.
+
+**Backup Guide**
+
+1) Connect the router to his power supply and plug it to your computer by ethernet
+2) Go to 192.168.1.1 with your browser (in the URL tab).
+3) Click System in the menu bar, and then select Backup/Flash Firmware from the list of the results. 
+
+In Backup/Restore section select the OpenWrt-mr3020.tar file and then click the upload archive...
+
+Your Router is ready. Now you can use that as an AP.
+
+To connect the raspberry pi to the router, connect the router to the power through the USB port of raspberry pi. Then plug it with raspberry pi by ethernet cable.
+
+Browse the Admin Panel of the mazizone toolkit (local.mazizone.eu/admin), go to Networking in the left menu,  
+and then you will be able to see the choice Toggle Device, through which you can start an AP in a router device.
+When you choose the Toggle Device option the router activates an AP with ssid: mazizone-OpenWrt. 
+You should connect to that network in order to have access to portal page of the mazizone toolkit.
+
+Unfortunately, every time you want to change device of AP between raspberry pi and router, you should reconfigure the WIFI AP settings. BUT, for MAZI toolkit images after v.2,  that configurations are automatically being transfered between two devices. So when you change device the WIFI AP settings remain the same.
+
