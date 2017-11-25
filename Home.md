@@ -9,7 +9,7 @@ In this wiki you can find documentation and guidelines for the different parts o
 * General deployment tips: https://github.com/mazi-project/guides/wiki/Deployment-tips
 * Tips for pre-installed applications: https://github.com/mazi-project/guides/wiki/Applications
 * Different ways to customize and present your MAZI Zone: https://github.com/mazi-project/guides/wiki/Framings
-* Stories from MAZI toolkit admins from specific deployments: https://github.com/mazi-project/guides/wiki/Stories
+* Stories from specific MAZI Zone deployments by MAZI toolkit admins: https://github.com/mazi-project/guides/wiki/Stories
 
 ### Online version
 
