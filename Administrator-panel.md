@@ -68,6 +68,11 @@ Since you might use your MAZI Zone in different situations the administrator pan
 
 Such configuration templates are the best way to describe specific framings (like the ones described here), and provide the background of MAZI Zone stories.
 
+### Monitoring
+
+This is a new feature of the MAZI toolkit (v.2) which enables you to store data (hardware statistics, application statistics) either locally or on a remote server (e.g. http://demo.mazizone.eu). 
+
+For the moment you can start collecting and storing your data and at the next versions a user interface will be added, through which you will be able to visualize them. 
 
 ### Notifications
 
