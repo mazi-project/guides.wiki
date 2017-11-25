@@ -70,6 +70,8 @@ TP Link TL-MR3020: http://www.tp-link.com/sa/products/details/cat-14_TL-MR3020.h
 
 (Any router with [OpenWRT](https://wiki.openwrt.org/toh/start) installed should work. Please add models that you have tried successfully in this list)
 
+(see [here](https://github.com/mazi-project/guides/wiki/External-OpenWRT-router) on how to connect an external wireless router to your Raspberry Pi and use it as the Access Point of your MAZI zone)
+
 ### External Battery
 
 Anker PowerCore 10000mAh Portable Charger: https://www.anker.com/products/A1263011
