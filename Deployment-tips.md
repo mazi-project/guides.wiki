@@ -14,18 +14,22 @@ Until now we have identified the following five important requirements for a MAZ
 
 ### Connectivity
 
-The most important step for a successful MAZI zone deployment is the clear understanding of the underlying concept. Why is this MAZI Zone useful and how its functionality will be communicated to the potential users?
+The most important step for a successful MAZI zone deployment is the clear understanding of the underlying networking concept and how its functionality will be communicated to the potential users. 
 
-An important element for the appropriate definition of the concept is the relationship of a MAZI Zone with the public Internet. For example, if in the place where it will be deployed there is already Internet connectivity of good quality, one is faced with the decision whether the MAZI Zone should allow those connected to it to stay online (through the local Internet connection). This is the first important decision of a MAZI Zone's admin: Offline or dual mode? 
+For example, a typical question is "**Why is this MAZI Zone useful if Internet access is already available?**"
+
+So, if in the place where it will be deployed there is already Internet connectivity of good quality, one is faced with the decision whether the MAZI Zone should allow those connected to it to stay online (through the local Internet connection) or get them "off" the Internet when connected to the local network. 
+
+This is one of the first important decision of a MAZI Zone's admin: **Offline or dual mode**? 
 
 **Offline mode** has the advantage that it does not require from users to type any URL in their browsers and it also highlights the power of the MAZI Zone to operate independently from the Internet. On the other hand, many people need to stay online and being disconnected when joining the MAZI Zone can be a strong disincentive to engage (and could feel "deceived" if this situation was not well communicated beforehand).
 
-**Dual mode** has the advantage that it poses no restrictions and sometimes could offer even easier access to the Internet (e.g., without or with an easier password than the original one and better connectivity in locations that are far from the Internet source, in which case the MAZI Zone acts also as a "repeater"). Local applications are offered then as a complement, almost one click-away from the normal Internet services. However, this means that a suitable URL should be communicated in order for people to connect voluntary to the MAZI Zone.
+**Dual mode** has the advantage that it poses no restrictions and sometimes could offer even easier access to the Internet (e.g., without or with an easier password than the original one and better connectivity in locations that are far from the Internet source, in which case the MAZI Zone acts also as a "repeater"). Local applications are offered then as a complement, almost one click-away from the normal Internet services. However, this means that a suitable URL should be communicated in order for people to connect voluntary to the MAZI Zone. In this case, it helps if this URL is a non-typical Internet URL, ideally one that resonates with the interests of the target audience.
 
 
 ### Visibility
 
-When a MAZI Zone is deployed in public spaces to be accessed by strangers, make sure that you **prepare beforehand a printed sign with the details on how to join your MAZI Zone** (i.e., the network name, SSID, and the local URL if needed). Here are some draft examples of the first deployments in different contexts:
+When a MAZI Zone is deployed in public spaces, available to be accessed by strangers, make sure that you **prepare beforehand a printed sign with the details on how to join your MAZI Zone** (i.e., the network name, SSID, and the local URL if needed). Here are some draft examples of the first deployments in different contexts:
 
 ![MAZI Zone installed during a full-day event in Zurich](http://nethood.org/photos/mazi/toolkit-posters/bio-internet.jpg)
 
@@ -37,7 +41,9 @@ Figure 2: The sign for a MAZI Zone installed at the Berlin's Prinzessinnengarten
 
 We will be preparing templates for such signs (and bigger posters), which will be made available soon (both online and inside the default toolkit installation) and feel free to share also yours!
 
-In addition to the visual elements, it is also important the selection of an appropriate SSID, especially if there is not a common space where everybody is present. Ideally, it must be informative of what your MAZI Zone is about and generate both curiosity and trust. It should also remind, or even include, the local URL.
+In addition to the visual elements, it is also important the selection of an appropriate SSID, especially if there is not a common space where everybody is present. Ideally, it must be informative of what your MAZI Zone is about and generate both curiosity and trust. It should also remind, or even include, the local URL to make it easier for people to type it.
+
+A QR code provides also an easy way for people to visit the local URL.
 
 If possible, a projection of the online activity that takes place in the MAZI Zone can play a key role. See for example, this hybrid poster including the projection of a shared NextCloud folder with "live" images from the event uploaded by all participants.
 
@@ -47,14 +53,16 @@ If possible, a projection of the online activity that takes place in the MAZI Zo
 
 Before inviting strangers to join your MAZI Zone, make sure that you have tried it out yourself with a few friends at home, or even better in the same environment where it will be deployed. But even then, if there is the option, do approach "friendly" people and show them step by step on their screen how to join the MAZI Zone and use the different available applications.
 
-It is very important that you are confident on how your MAZI Zone works and known issues with certain devices. For this, it can be very helpful if you install and use regularly the MAZI toolkit at home or at work for things that can be really helpful, like sharing files, quick notes, etc.
+It is very important that you are confident on how your MAZI Zone works and known issues with certain devices. For this, it can be very helpful if you install and use regularly the MAZI toolkit at home or at work for things that can be actually really useful, like sharing files, quick notes, etc.
 
 
 ### Engagement
 
 When the basic initiation process is successful and people do join your MAZI Zone, what will they do? How will they interact between them? 
 
-For this, the attractiveness and clarity of the portal's main page will determine the success of your MAZI Zone. For this, it is highly recommended to take the time and adjust the various pieces of text to the certain situation and replace the names of the applications (Etherpad, NextCloud, etc) with the specific function that they are supposed to serve (e.g., Notes, photo sharing, etc).
+Clearly, the attractiveness and clarity of the portal's main page will determine the success of your MAZI Zone. For this, it is highly recommended to take the time and adjust the various pieces of text to the certain situation and replace the names of the applications (Etherpad, NextCloud, etc) with the specific function that they are supposed to serve (e.g., Notes, photo sharing, etc).
+
+**Since version 2.0**, you have the option to replace the default MAZI portal page with one that you will design yourself using **Wordpress**. This is a very powerful options that practically poses no limits on how the entry page of your MAZI Zone will look like. 
 
 As the MAZI toolkit is including more and more applications and more experience is gained in different environments we will develop a set of [framings](https://github.com/mazi-project/guides/wiki/Framings/) describing concrete scenarios and including the corresponding "snapshots" that you can easily import in your MAZI zone and thus use as a starting point for the customization process the framing that is closer to your scenario.
 
