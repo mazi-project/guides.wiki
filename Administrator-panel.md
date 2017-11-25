@@ -23,7 +23,7 @@ This the administrator's home, where one can take a quick look at a few importan
 
 More specifically, networking parameters (the number of online users, and the current SSID), the number of applications installed, the usage statistics, the number of notifications, and the current Time/Date.
 
-Since the Raspberry Pi cannot synchronize its clock when offline, it is important to check the Time/Date and update it if it is not correct by pressing at the "settings" icon on the right.
+Since the Raspberry Pi cannot synchronize its clock when offline, it is important to **check the Time/Date** and update it if it is not correct by pressing at the "settings" icon on the right.
 
 Clicking on the same icon in the other tabs leads to the corresponding configuration pages, available also in the left menu, described in detail below.
 
