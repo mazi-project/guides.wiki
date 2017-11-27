@@ -16,18 +16,21 @@ Card might be damaged, try with a new card.
 
 **I forgot the administrator password and/or the WiFi password**
 
-You have to login to your Raspberry through ssh to be able to reset your web admin password with these commands: 
+You have to login to your Raspberry through ssh to be able to reset your web **mazi_admin** password with these commands: 
+
 `sudo su`
+
 `cd /root/back-end`
+
 `sh mazi-resetpswd.sh`
 
-(your ssh password can change also through the command "passwd" but you should be very careful not to forget it!)
+(the default ssh password of the user *pi* should also change through the command "passwd", and you should be very careful not to forget this one because it cannot be reset!)
 
 **I forgot the ssh password**
 
 This is the most important password and you shouldn't forget it otherwise you will not be able to login to your Raspberry Pi through ssh and reset the other passwords. 
 
-If you do forget your ssh password, it is advisable to make a back-up of your MAZI zone and reflash your SDcard, which will reset your ssh password to the default one (don't forget to change it to a new password that you will remember!)
+If you do forget your ssh password, it is advisable to make a back-up of your MAZI zone through the web admin interface and reflash your SDcard, which will reset your ssh password to the default one (don't forget to change it to a new password that you will remember!). Then you can upload your configuration and content back to the newly installed image.
 
 
 
