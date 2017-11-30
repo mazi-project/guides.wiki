@@ -26,6 +26,8 @@ You have to login to your Raspberry through ssh to be able to reset your web **m
 
 (the default ssh password of the user *pi* should also change through the command "passwd", and you should be very careful not to forget this one because it cannot be reset!)
 
+(if your MAZI Zone is of version before v.2 you might want to check also the solution to this issue: https://github.com/mazi-project/portal/issues/59)
+
 **I forgot the ssh password**
 
 This is the most important password and you shouldn't forget it otherwise you will not be able to login to your Raspberry Pi through ssh and reset the other passwords. 
