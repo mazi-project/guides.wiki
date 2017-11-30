@@ -20,15 +20,17 @@ Certain administration actions can take place only through a terminal using the 
 
 `sh mazi-domain.sh -d portal.mazizone.eu`
 
-** Update to newest version **
+**Update to newest version**
+
+(needs access to the Internet)
 
 `cd /root/back-end`
 
-`git pull'
+`git pull`
 
 `cd /root/portal`
 
-`git pull'
+`git pull`
 
 **Adding external storage space**
 
