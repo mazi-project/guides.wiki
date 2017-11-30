@@ -40,7 +40,7 @@ This is the most important password and you shouldn't forget it otherwise you wi
 If you do forget your ssh password, it is advisable to make a back-up of your MAZI zone through the web admin interface and reflash your SDcard, which will reset your ssh password to the default one (don't forget to change it to a new password that you will remember!). Then you can upload your configuration and content back to the newly installed image.
 
 
-**My MAZI Zone stop working properly after an update**
+**My MAZI Zone stopped working properly after an update**
 
 First, make sure that you wait enough time for the update to finish before you reboot your Raspberry Pi. 
 
