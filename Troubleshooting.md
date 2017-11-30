@@ -12,7 +12,7 @@ Check if your USB WiFi adaptor is in the list of tested adaptors: https://github
 
 **The MAZI toolkit image is not properly copied to the microSD card**
 
-Card might be damaged, try with a new card.
+The SD card might be damaged, try with a new card and make sure you follow correctly the guidelines for copying the image here: https://github.com/mazi-project/guides/wiki/Copy-image-to-SD-card
 
 **I forgot the administrator password and/or the WiFi password**
 
