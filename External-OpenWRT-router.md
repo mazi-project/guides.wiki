@@ -18,9 +18,8 @@ Your Router is ready. Now you can use that as an AP.
 
 To connect the raspberry pi to the router, connect the router to the power through the USB port of raspberry pi. Then plug it with raspberry pi by ethernet cable.
 
-Browse the Admin Panel of the mazizone toolkit (local.mazizone.eu/admin), go to Networking in the left menu,  
-and then you will be able to see the choice Toggle Device, through which you can start an AP in a router device.
-When you choose the Toggle Device option the router activates an AP with ssid: mazizone-OpenWrt. 
+Browse the Admin Panel of the mazizone toolkit (local.mazizone.eu/admin), go to Networking in the left menu, and then you will be able to see the choice Toggle Device, through which you can start an AP in a router device.
+When you choose the Toggle Device option the router activates an AP with ssid: **mazizone-OpenWrt**. 
 You should connect to that network in order to have access to portal page of the mazizone toolkit.
 
 Unfortunately, every time you want to change device of AP between raspberry pi and router, you should reconfigure the WIFI AP settings. BUT, for MAZI toolkit images after v.2,  that configurations are automatically being transfered between two devices. So when you change device the WIFI AP settings remain the same.
