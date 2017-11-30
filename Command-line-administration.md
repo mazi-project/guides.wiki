@@ -5,7 +5,7 @@ For this you either need a display and keyboard attached to your Raspberry Pi or
 
 `ssh pi@10.0.0.1 `
 
-The default password of the default user "pi" is "mazizone" but you should make sure to change it!
+The default password of the default user "pi" is "mazizone" but you should make sure to change it, as described below.
 
 Before any of the commands above make sure to login as "root" with the following command:
 
