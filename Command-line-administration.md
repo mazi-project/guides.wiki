@@ -1,7 +1,7 @@
 
 Certain administration actions can take place only through a terminal using the command-line. 
 
-For this you either need a display and keyboard attached to your Raspberry Pi or when connected to it through WiFi, to use a terminal (in Linux and MacOS the terminal application is called "**Terminal**" while in Windows you need to do the following: [How to SSH from Windows 10](https://www.simplehelp.net/2016/03/13/how-to-ssh-from-windows-10/)) where you should run the following command:
+For this you either need a display and keyboard attached to your Raspberry Pi or when connected to it through WiFi, to use a terminal (in Linux and MacOS the terminal application is called "**Terminal**" while in Windows you can use [Putty](https://mediatemple.net/community/products/dv/204404604/using-ssh-in-putty-) or [OpenSSH for Windows 10](https://www.simplehelp.net/2016/03/13/how-to-ssh-from-windows-10/)) where you should run the following command:
 
 `ssh pi@10.0.0.1 `
 
