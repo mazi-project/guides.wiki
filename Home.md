@@ -2,7 +2,7 @@ This repository includes the code for the detailed technical guides for installi
 
 Find below the main documentation and guidelines for different parts of the toolkit (and more are available on the menu on the right):
 
-Latest update: 29 November, 2017 ([v2.1](https://github.com/mazi-project/guides/wiki/Version-History))
+_Latest update: 29 November, 2017 ([v2.1](https://github.com/mazi-project/guides/wiki/Version-History))_
 
 * Quick installation guidelines: https://github.com/mazi-project/guides/wiki/Installation
 * Administrator panel: https://github.com/mazi-project/guides/wiki/Administrator-panel
