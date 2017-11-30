@@ -30,7 +30,7 @@ Before any of the commands above make sure to login as "root" with the following
 
 `cd /root/back-end`
 
-sh mazi-resetpswd.sh
+`sh mazi-resetpswd.sh`
 
 **Update to newest version**
 
