@@ -1,10 +1,10 @@
 Since v.2 it is very easy to connect your MAZI Zone to an external router running OpenWRT. This will allow you to increase the performance of your access network, and also expand its coverage.
 
-For this you will need [this OpenWRT backup file](http://www.mazizone.eu/wp-content/uploads/2017/11/OpenWrt-mr3020.tar.gz), which will transform an OpenWRT Router (this is tried fow now with the TP-link mr-3020) to an Access Point(AP) for a raspberry pi board.
+For this you will need [this OpenWRT backup file](http://www.mazizone.eu/wp-content/uploads/2017/11/OpenWrt-mr3020.tar.gz), which will transform an OpenWRT Router (this is tried fow now with the TP-link mr-3020) to an Access Point (AP) for a raspberry pi board.
 
-Bellow, you will find a guide in order to upload the backup file on Router mr-3020.
+Below you will find a guide in order to upload the backup file on Router mr-3020.
 
-!!Attention !! You should have OpenWrt firmware on Router mr-3020.
+!!Attention !! You should have OpenWrt firmware on Router mr-3020 (guidelines on how to do this will be made available soon).
 
 **Backup Guide**
 
