@@ -14,7 +14,7 @@ Check if your USB WiFi adaptor is in the list of tested adaptors: https://github
 
 The SD card might be damaged, try with a new card and make sure you follow correctly the guidelines for copying the image here: https://github.com/mazi-project/guides/wiki/Copy-image-to-SD-card
 
-**I forgot the administrator password and/or the WiFi password**
+**I forgot the administrator "mazi_admin" password**
 
 You have to login to your Raspberry through ssh to be able to reset your web **mazi_admin** password with these commands: 
 
@@ -27,6 +27,11 @@ You have to login to your Raspberry through ssh to be able to reset your web **m
 (the default ssh password of the user *pi* should also change through the command "passwd", and you should be very careful not to forget this one because it cannot be reset!)
 
 (if your MAZI Zone is of version before v.2 you might want to check also the solution to this issue: https://github.com/mazi-project/portal/issues/59)
+
+**I forgot the WiFi password**
+
+There are different ways to recover your WiFi password depending on the operating system, which are easy to find online.
+
 
 **I forgot the ssh password**
 
