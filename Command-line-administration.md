@@ -5,6 +5,9 @@ Certain administration actions can take place only through a terminal using the 
 
 (the default password is made available in the Documentation section of your MAZI Zone but you should make sure to change it)
 
+Before any of the commands above make sure to login as "root" with the following command:
+
+`sudo su`
 
 **Changing root password**
 
@@ -19,6 +22,13 @@ Certain administration actions can take place only through a terminal using the 
 `cd /root/back-end`
 
 `sh mazi-domain.sh -d portal.mazizone.eu`
+
+
+**Resetting the mazi_admin password**
+
+`cd /root/back-end`
+
+sh mazi-resetpswd.sh
 
 **Update to newest version**
 
