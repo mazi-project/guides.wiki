@@ -6,7 +6,7 @@
 
 It is not very rare that SD cards fail and for this it is very important to always properly shutdown your Raspberry Pi before you unplug it. It is also recommended to buy an SDcard of better than average quality.
 
-**Internet connection is not working**
+**Internet connection with USB WiFi adaptor is not working**
 
 Check if your USB WiFi adaptor is in the list of tested adaptors: https://github.com/mazi-project/guides/wiki/Products and if it is properly connected to a local WiFi with Internet access. You might want to check this connection first connecting directly to this access point with your laptop.
 
