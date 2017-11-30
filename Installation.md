@@ -6,11 +6,11 @@ It is really easy to install and deploy a MAZI Zone:
 
 2) Download the latest MAZI toolkit image: http://nitlab.inf.uth.gr/mazi-img/mazizone-latest.zip, and copy it to your MicroSD card as described here: https://github.com/mazi-project/guides/wiki/Copy-image-to-SD-card. You can check the Version History of the MAZI toolkit here: https://github.com/mazi-project/guides/wiki/Version-History
 
-3) Put the MicroSD card (and optionally the USB WiFi adaptor) in your Raspberry Pi, plug it, connect with your device to the network name or SSID, **"mazizone"**, and open any browser.
+3) Put the MicroSD card (and optionally the USB WiFi adaptor) in your Raspberry Pi, plug it, connect with your device to the network name or SSID, **"mazizone"**, open any browser, and follow the initialization steps (setting of the administrator's, mazi_admin, password; the WiFi name, SSID; and correct time.
 
 4) Visit the admin page at http://portal.mazizone.eu/admin and configure your MAZI Zone as described here: https://github.com/mazi-project/guides/wiki/Administrator-panel
 
-5) Visit http://portal.mazizone.eu to check the local web page to which the people connected to your MAZI Zone will be automatically redirected, when in **"offline"** mode. In **"dual"** mode your users will be automatically connected to the Internet and have to type themselves the address of the local network (it would help to put a poster to inform them about the existence of a local network).
+5) Visit http://portal.mazizone.eu to check the local web page to which the people connected to your MAZI Zone will be automatically redirected, when in **"offline"** mode. In **"dual"** mode your users will be automatically connected to the Internet and have to type themselves the address, URL, of the local network (it would help to put a poster to inform them about the existence of a local network). The default URL is "portal.mazizone.eu", but you can change this in the "Networking" page of the admin panel.
 
 6) Perform two important administration actions (i.e., change of password and memory expansion) through a terminal or direct access to the Raspberry Pi as described here: https://github.com/mazi-project/guides/wiki/Command-line-administration
 
