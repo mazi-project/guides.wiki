@@ -3,7 +3,7 @@ Certain administration actions can take place only through a terminal using the 
 
 `ssh pi@10.0.0.1 `
 
-(the default password is made available in the Documentation section of your MAZI Zone but you should make sure to change it)
+(the default password is "mazizone" but you should make sure to change it)
 
 Before any of the commands above make sure to login as "root" with the following command:
 
