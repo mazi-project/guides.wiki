@@ -30,7 +30,7 @@ You have to login to your Raspberry through ssh to be able to reset your web **m
 
 **I forgot the WiFi password**
 
-There are different ways to recover your WiFi password depending on the operating system, which are easy to find online.
+There are different ways to recover your WiFi password depending on the operating system, which are easy to find online, but this is not always easy. If you cannot recover your password this way, and you are not connected to your MAZI Zone already, you can edit directly the file "/etc/hostapd/hostapd.conf" on your raspberry Pi. More detailed guidelines on how to do this without ssh access will be made available soon.
 
 
 **I forgot the ssh password**
