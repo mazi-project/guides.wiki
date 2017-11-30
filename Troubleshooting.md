@@ -4,7 +4,7 @@
 
 **MAZI Zone suddenly stopped working**
 
-It is not very rare that SD cards fail and for this it is very important to always properly shutdown your Raspberry Pi before you unplug it.
+It is not very rare that SD cards fail and for this it is very important to always properly shutdown your Raspberry Pi before you unplug it. It is also recommended to buy an SDcard of better than average quality.
 
 **Internet connection is not working**
 
