@@ -29,9 +29,9 @@ Successes
 
 Failures
 
-Link to photos
-_(examples of interesting photos include the physical MAZI Zone._
-_photo of the location, people interacting with it,_
-_Screenshot of the online activity, the poster, if available)_
+Link to photos *
 
 Other comments
+
+* Please provided external links to your photos, which you could also upload at the following 
+NextCloud folder on our demo server: http://demo.mazizone.eu/nextcloud/index.php/s/urDdPLQb63rVtKi. Examples of interesting photos include the physical MAZI Zone, the location, people interacting with it, screenshots of the online activity, the poster (if available).
