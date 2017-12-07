@@ -4,21 +4,34 @@ We are collecting stories from different deployments of MAZI Zones around the wo
 ### Proposed structure of a personal story 
 
 Title
+
 Initiator(s)
+
 Location
+
 Date
+
 Duration
+
 Demographics
+
 Framing/Objective
+
 Selected configuration/template
-SSID
-URL
+
+SSID - URL
+
 Participation
+
 Outcomes
+
 Successes
+
 Failures
+
 Link to photos
 _(examples of interesting photos include the physical MAZI Zone._
 _photo of the location, people interacting with it,_
 _Screenshot of the online activity, the poster, if available)_
+
 Other comments
