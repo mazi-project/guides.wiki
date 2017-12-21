@@ -1,8 +1,8 @@
 # Menu
 * [Home][home]
 * Installation
-** [Copy image to SD card][copy]
-** [Quick Installation Guide][install]
+  * [Copy image to SD card][copy]
+  * [Quick Installation Guide][install]
 * [Admin Panel][adminpanel]
 * [Applications][apps]
 * [Version History][version]
