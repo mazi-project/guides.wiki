@@ -1,11 +1,11 @@
 # Menu
 * [Home][home]
 * Installation
-** [Copy image to SD card] [copy]
-** [Quick Installation Guide] [install]
+** [Copy image to SD card][copy]
+** [Quick Installation Guide][install]
 * [Admin Panel][adminpanel]
 * [Applications][apps]
-* [Version History] [version]
+* [Version History][version]
 
 [home]: https://github.com/mazi-project/guides/wiki/
 [adminpanel]: https://github.com/mazi-project/guides/wiki/Administrator-panel
