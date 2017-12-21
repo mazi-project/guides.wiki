@@ -3,9 +3,23 @@
 * Installation
   * [Copy image to SD card][copy]
   * [Quick Installation Guide][install]
-* [Admin Panel][adminpanel]
+* Deployment
+  * [Deployment Tips][deployment]
+  * [Stories][stories]
+  * [Framings][framings]
+* Configuration
+  * [Admin Panel][adminpanel]
+  * [Command Line Administration][cmd_line]
 * [Applications][apps]
+* Hardware
+  * [Suggested Products][products]
+  * [External OpenWRT Router][openwrt]
 * [Version History][version]
+* [Troubleshooting][trouble]
+* [MAZI Glossary][glossary]
+* [Processes][processes]
+* [Funding][funding]
+* [FAQ][faq]
 
 [home]: https://github.com/mazi-project/guides/wiki/
 [adminpanel]: https://github.com/mazi-project/guides/wiki/Administrator-panel
@@ -13,3 +27,14 @@
 [install]: https://github.com/mazi-project/guides/wiki/Installation
 [version]: https://github.com/mazi-project/guides/wiki/Version-History
 [copy]: https://github.com/mazi-project/guides/wiki/Copy-image-to-SD-card
+[cmd_line]: https://github.com/mazi-project/guides/wiki/Command-line-administration
+[funding]: https://github.com/mazi-project/guides/wiki/Funding
+[glossary]: https://github.com/mazi-project/guides/wiki/MAZI-Glossary
+[processes]: https://github.com/mazi-project/guides/wiki/Processes
+[products]: https://github.com/mazi-project/guides/wiki/Products
+[stories]: https://github.com/mazi-project/guides/wiki/Stories
+[trouble]: https://github.com/mazi-project/guides/wiki/Troubleshooting
+[framings]: https://github.com/mazi-project/guides/wiki/Framings
+[faq]: https://github.com/mazi-project/guides/wiki/FAQ
+[openwrt]: https://github.com/mazi-project/guides/wiki/External-OpenWRT-router
+[deployment]: https://github.com/mazi-project/guides/wiki/Deployment-tips
