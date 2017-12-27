@@ -64,3 +64,10 @@ It might also help to create separate folder for different types of files (photo
 If you need to use the content uploaded to your shared nextcloud folder in other applications, the files are accessible through the following path: **/var/www/html/nextcloud/data/$user$/files/**. So, for example, for the user "mazi" and the folder audio/ the path would be: /var/www/html/nextcloud/data/mazi/files/audio/
 
 In order to **create new users** in Nextcloud, you have to be connected to the Internet or manually synchronize the time and date between the Raspberry and the Nextcloud application.
+
+### Framadate
+
+Framadate, https://framadate.org/, is an open-source alternative to Doodle from Framasoft: https://framasoft.org/, and it is very straightforward to use.
+
+
+
