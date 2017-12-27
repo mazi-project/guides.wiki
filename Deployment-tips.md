@@ -62,15 +62,15 @@ When the basic initiation process is successful and people do join your MAZI Zon
 
 Clearly, the attractiveness and clarity of the portal's main page will determine the success of your MAZI Zone. For this, it is highly recommended to take the time and adjust the various pieces of text to the certain situation and replace the names of the applications (Etherpad, NextCloud, etc) with the specific function that they are supposed to serve (e.g., Notes, photo sharing, etc).
 
-**Since version 2.0**, you have the option to replace the default MAZI portal page with one that you will design yourself using **Wordpress**. This is a very powerful options that practically poses no limits on how the entry page of your MAZI Zone will look like. 
+**Since version 2.0**, you have the option to replace the default MAZI portal page with one that you will design yourself using **Wordpress**. This is a very powerful option that practically poses no limits on how the entry page of your MAZI Zone will look like. 
 
-As the MAZI toolkit is including more and more applications and more experience is gained in different environments we will develop a set of [framings](https://github.com/mazi-project/guides/wiki/Framings/) describing concrete scenarios and including the corresponding "snapshots" that you can easily import in your MAZI zone and thus use as a starting point for the customization process the framing that is closer to your scenario.
+As the MAZI toolkit is including more and more applications and more experience is gained in different environments we will further develop our initial set of [framings](https://github.com/mazi-project/guides/wiki/Framings/) describing concrete scenarios and including the corresponding "snapshots" that you can easily import in your MAZI zone. These could serve as a starting point for the customization process of the framing that is closer to your scenario.
 
 
 
 ### Moderation
 
-People like to participate in online platforms that something is already happening. So, make sure that you have inserted already some content in the different applications that you make available in the user's portal to bootstrap the process. 
+People like to participate in online platforms where something is already happening. So, make sure that you have inserted already some content in the different applications that you make available in the user's portal to bootstrap the process. 
 
 Also don't forget to keep an eye on what's going on and facilitate the interactions, especially in applications like Etherpad that can become quickly messy.
 
