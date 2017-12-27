@@ -16,6 +16,7 @@
   * [External OpenWRT Router][openwrt]
 * [Version History][version]
 * [Troubleshooting][trouble]
+* [Contributing][contributing]
 * [MAZI Glossary][glossary]
 * [Processes][processes]
 * [Funding][funding]
@@ -38,3 +39,4 @@
 [faq]: https://github.com/mazi-project/guides/wiki/FAQ
 [openwrt]: https://github.com/mazi-project/guides/wiki/External-OpenWRT-router
 [deployment]: https://github.com/mazi-project/guides/wiki/Deployment-tips
+[contributing]: https://github.com/mazi-project/guides/wiki/Contributing
