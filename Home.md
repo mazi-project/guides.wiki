@@ -7,11 +7,11 @@ _Latest update: 29 November, 2017 ([v2.1](https://github.com/mazi-project/guides
 * [Quick installation guidelines](https://github.com/mazi-project/guides/wiki/Installation)
 * [Administrator panel](https://github.com/mazi-project/guides/wiki/Administrator-panel)
 * [Version History](https://github.com/mazi-project/guides/wiki/Version-History)
-* List of suggested (or tried) products: [List of suggested (or tried) products](https://github.com/mazi-project/guides/wiki/Products)
-* General deployment tips: https://github.com/mazi-project/guides/wiki/Deployment-tips
-* Tips for pre-installed applications: https://github.com/mazi-project/guides/wiki/Applications
-* Different ways to customize and present your MAZI Zone: https://github.com/mazi-project/guides/wiki/Framings
-* Stories from specific MAZI Zone deployments by MAZI toolkit admins: https://github.com/mazi-project/guides/wiki/Stories
+* [List of suggested (or tried) products](https://github.com/mazi-project/guides/wiki/Products)
+* [General deployment tips](https://github.com/mazi-project/guides/wiki/Deployment-tips)
+* [Tips for pre-installed applications](https://github.com/mazi-project/guides/wiki/Applications)
+* [Different ways to customize and present your MAZI Zone](https://github.com/mazi-project/guides/wiki/Framings)
+* [Stories from specific MAZI Zone deployments by MAZI toolkit admins](https://github.com/mazi-project/guides/wiki/Stories)
 
 ### Online version
 
