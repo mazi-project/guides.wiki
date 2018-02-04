@@ -4,11 +4,11 @@ It is really easy to install and deploy a MAZI Zone:
 
 1) Buy a Raspberry Pi 3, MicroSD card (16GBGB or higher, class 10 speed or higher), and optionally a **compatible** USB adapter with external antenna (it will allow you to use the "dual" mode, offering both offline applications and Internet access through your Raspberry Pi). See: https://github.com/mazi-project/guides/wiki/Products
 
-2) Download the latest MAZI toolkit image: **http://nitlab.inf.uth.gr/mazi-img/mazizone-latest.zip**, and copy it to your MicroSD card as described here: https://github.com/mazi-project/guides/wiki/Copy-image-to-SD-card. You can check the Version History of the MAZI toolkit here: https://github.com/mazi-project/guides/wiki/Version-History
+2) **[Download](http://nitlab.inf.uth.gr/mazi-img/mazizone-latest.zip)** the latest MAZI toolkit image, and [copy it to your MicroSD card](https://github.com/mazi-project/guides/wiki/Copy-image-to-SD-card). Check the [Version History of the MAZI toolkit](https://github.com/mazi-project/guides/wiki/Version-History). 
 
 3) Put the MicroSD card (and optionally the USB WiFi adaptor) in your Raspberry Pi, plug it, connect with your device to the network name or SSID, **"mazizone"**, open any browser, and follow the initialization steps (setting of the administrator's, mazi_admin, password; the WiFi name, SSID; and correct time.
 
-4) Visit the admin page at http://portal.mazizone.eu/admin and configure your MAZI Zone as described here: https://github.com/mazi-project/guides/wiki/Administrator-panel
+4) Visit the admin page at **http://portal.mazizone.eu/admin** and configure your MAZI Zone as described here: https://github.com/mazi-project/guides/wiki/Administrator-panel
 
 5) Visit http://portal.mazizone.eu to check the local web page to which the people connected to your MAZI Zone will be automatically redirected, when in **"offline"** mode. In **"dual"** mode your users will be automatically connected to the Internet and have to type themselves the address, URL, of the local network (it would help to put a poster to inform them about the existence of a local network). The default URL is "portal.mazizone.eu", but you can change this in the "Networking" page of the admin panel.
 
