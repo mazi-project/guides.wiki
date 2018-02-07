@@ -12,7 +12,7 @@ Keep only in mind that this is a research project with limited resources and tha
 
 The documentation for experts in this repository is built using the Sphinx tool. So if you want to build locally the documentation, you should first clone the repo, then install sphinx in your machine and finally execute the following inside the guides folder:
 
-sphinx-build -b html tech/source/ /your_output_folder/
+> sphinx-build -b html tech/source/ /your_output_folder/
 
 Then you will be able to see the html files in your output folder.
 
