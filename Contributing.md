@@ -10,9 +10,7 @@ Keep only in mind that this is a research project with limited resources and tha
 
 **Github issues**
 
-Our goal is to transform the "Issues" feature of github to a lively forum where both users and developers can share ideas, propose improvements and features, and get in touch with each other.
-
-For this, certain communication rules and structures should be put in place. In the following we present (and open for discussion) some important elements of this collaboration environment:
+Our goal is to transform the "Issues" feature of github to a lively forum where both users and developers can share ideas, propose improvements and features, and get in touch with each other. For this, certain communication rules and structures should be put in place. In the following we present (and open for discussion) some important elements of this collaboration environment.
 
 _Labels_
 
