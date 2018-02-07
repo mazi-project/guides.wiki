@@ -25,6 +25,11 @@ _Milestones_
 Milestones provide feedback on behalf of the development team, signalling the priority given to a certain issue and the expected time for addressing it.
 
 
+_Code of conduct_
+
+The MAZI toolkit is free software supported partly by the EU research project MAZI, http://mazizone.eu. The main development team operates in a university environment and is not a commercial software development company. 
+
+So, please consider your feature requests only as suggestions and not literally "requests", and try to communicate in a polite, non-violent, way. One of the big advantages of free software is that it can be forked and different variations could co-exist. If you feel that your vision about the future of this platform is not adequately taken into account and you are not patient to argue about it in this forum, please consider forking as a viable option.
 
 
 **Documentation**
