@@ -32,9 +32,9 @@ The MAZI toolkit is free software supported partly by the EU research project MA
 So, please consider your feature requests only as suggestions and not literally "requests", and try to communicate in a polite, non-violent, way. One of the big advantages of free software is that it can be forked and different variations could co-exist. If you feel that your vision about the future of this platform is not adequately taken into account and you are not patient to argue about it in this forum, please consider forking as a viable option.
 
 
-**Documentation**
+**Documentation for experts**
 
-The documentation for experts in this repository is built using the Sphinx tool. So if you want to build locally the documentation, you should first clone the repo, then install sphinx in your machine and finally execute the following inside the guides folder:
+The documentation for experts (see Code in this repository) is built using the Sphinx tool. So if you want to build locally the documentation, you should first clone the repo, then install sphinx in your machine and finally execute the following inside the guides folder:
 
 `sphinx-build -b html tech/source/ /your_output_folder/ `
 
