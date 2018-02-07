@@ -8,6 +8,27 @@ Either as a user or developer that wants to contribute to the evolution of the M
 
 Keep only in mind that this is a research project with limited resources and that online discussions need extra care to avoid insulting people.
 
+**Github issues**
+
+Our goal is to transform the "Issues" feature of github to a lively forum where both users and developers can share ideas, propose improvements and features, and get in touch with each other.
+
+For this, certain communication rules and structures should be put in place. In the following we present (and open for discussion) some important elements of this collaboration environment:
+
+_Labels_
+
+Every issue will be labelled according to its scope in order to facilitate contributors to find existing issues before creating new ones, and directed quickly to issues that they can contribute.
+
+For now, the "default" github labels are used, but we are in the process of updating them.
+
+
+
+_Milestones_
+
+Milestones provide feedback on behalf of the development team, signalling the priority given to a certain issue and the expected time for addressing it.
+
+
+
+
 **Documentation**
 
 The documentation for experts in this repository is built using the Sphinx tool. So if you want to build locally the documentation, you should first clone the repo, then install sphinx in your machine and finally execute the following inside the guides folder:
