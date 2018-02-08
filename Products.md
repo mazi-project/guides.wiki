@@ -62,6 +62,7 @@ TP Link AC600, 802.11ba/g/n/ac (**unstable**): http://www.tp-link.com/us/product
 
 Edimax AC600 EW-7811UTC, 802.11a/b/g/n/ac: http://www.edimax.com/edimax/merchandise/merchandise_detail/data/edimax/au/wireless_adapters_ac600_dual-band/ew-7811utc
 
+Wi-Pi, 802.11b/g/n: https://www.element14.com/community/docs/DOC-69361/l/wlan-usb-module-for-the-raspberry-pi-for-connecting-wi-fi-local-area-network
 
 
 ### Portable Wireless Router
