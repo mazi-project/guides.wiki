@@ -64,6 +64,8 @@ Edimax AC600 EW-7811UTC, 802.11a/b/g/n/ac: http://www.edimax.com/edimax/merchand
 
 Wi-Pi, 802.11b/g/n: https://www.element14.com/community/docs/DOC-69361/l/wlan-usb-module-for-the-raspberry-pi-for-connecting-wi-fi-local-area-network
 
+D-Link DWA-171 802.11a/b/g/n/ac: http://www.dlink.com/uk/en/products/dwa-171-wireless-ac-dual-band-usb-adapter
+
 
 ### Portable Wireless Router
 
