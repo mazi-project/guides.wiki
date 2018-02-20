@@ -84,67 +84,105 @@ DIY networking (D3.2; D3.11)
 **Further proposals**
 
 **C:** 
+
 Captive Portal 
+
 Command Line 
+
 Community Needs 
+
 Contact 
+
 Customization 
 
 **D:** 
+
 Data 
+
 Data ownership 
+
 Design 
+
 Digital identity 
+
 Digital sovereignty
 
 **F:** 
+
 Facilitation 
+
 Filtering 
+
 Functionality
 
 **H:** 
+
 Hybrid identity 
+
 Hybrid space 
+
 Human Computer Interaction (HCI)
 
 **I:** 
+
 Intranet 
+
 Interaction Design 
+
 Interface Design 
 
 **M:** 
+
 Moderation
 
 **N:** 
+
 Networks
 
 **O:** 
+
 Offline 
+
 Offline / independent networking
 
 **P:** 
+
 Power Bank 
+
 Pre-tech modelling (pretotyping) 
+
 Privacy 
+
 Processor 
 
 **R:** 
+
 Raspberry Pi 
+
 Reboot/Booting 
+
 Requirements 
+
 Router
 
 **S:** 
+
 SD Card “Etching” 
+
 siga siga (slowly slowly) 
+
 Splash Page 
+
 SSH
 
 **T:** 
+
 Toolkit
 
 **U:** 
+
 Usability
 
 **W:** 
+
 Web server
