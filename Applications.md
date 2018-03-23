@@ -70,4 +70,18 @@ In order to **create new users** in Nextcloud, you have to be connected to the I
 Framadate, https://framadate.org/, is an open-source alternative to Doodle from Framasoft: https://framasoft.org/, and it is very straightforward to use.
 
 
+### Admin access to applications
+
+Etherpad 
+user: admin password: mazizone
+
+NextCloud 
+user: admin password: mazizone
+
+Guestbook 
+user: admin password: mazizone
+
+Interview Archive 
+user: admin password: mazizone
+
 
