@@ -72,16 +72,16 @@ Framadate, https://framadate.org/, is an open-source alternative to Doodle from 
 
 ### Admin access to applications
 
-Etherpad 
+Etherpad: http://local.mazizone.eu:9001/admin/
 user: admin password: mazizone
 
-NextCloud 
+NextCloud: http://local.mazizone.eu/nextcloud/index.php/login
 user: admin password: mazizone
 
-Guestbook 
+Guestbook: http://local.mazizone.eu:8081/#admin
 user: admin password: mazizone
 
-Interview Archive 
+Interview Archive: http://local.mazizone.eu:9091/admin/ 
 user: admin password: mazizone
 
 
