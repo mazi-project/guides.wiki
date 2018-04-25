@@ -44,12 +44,6 @@ Before any of the commands above make sure to login as "root" with the following
 
 `git pull`
 
-**Changing the maximum upload/post size**
-
-`nano /etc/php5/cli/php.ini`
- 
-and edit the values of "post_max_size" and "upload_max_size" to the desired ones
-
 **Adding external storage space**
 
 TBD
