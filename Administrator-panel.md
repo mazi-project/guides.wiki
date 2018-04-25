@@ -17,6 +17,14 @@ When you connect for the first time to your MAZI Zone, and open a browser, you w
 Note that your MAZI Zone is initially configured at the offline mode. So, if there is **Internet access available** and you have already plugged in your Raspberry Pi an additional USB WiFi adaptor or an ethernet cable, you will need to go to the "Networking" menu and change the mode to "dual" (meaning both offline and Internet access) as described in more detail below.
 
 
+### Admin menu
+
+* **Username & Password**: change the basic account settings for the admin user
+* **Settings**: change the time, the SQL password, and also the maximum upload size which is initially set to 2MB
+* **Reboot & Shutdown**: it is safer to shutdown your MAZI Zone before unplugging it (similar to safely ejecting USB drives from your computer)
+* **Check for updates**: keep your MAZI Zone up-to-date with the newest software release
+
+
 ### Dashboard
 
 This the administrator's home, where one can take a quick look at a few important configuration parameters and system status.
