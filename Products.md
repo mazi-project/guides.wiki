@@ -25,6 +25,11 @@ MAZI has designed also a case that includes space for a [specific USB battery](h
 You can 3D print this case by yourself! It is available in [various 3D print formats](http://www.mazizone.eu/wp-content/uploads/2017/10/3D-Mazicase.zip).
  
 
+### displays
+
+https://www.raspberrypi.org/products/raspberry-pi-touch-display/
+
+See also: https://www.element14.com/community/docs/DOC-78156/l/raspberry-pi-7-touchscreen-display
 
 ### microSD cards
 
