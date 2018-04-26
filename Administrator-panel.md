@@ -41,11 +41,13 @@ The MAZI toolkit comes with a set of pre-installed applications running by defau
 
 Since the administrator might wish to present a single application in different ways on the main portal page, e.g. a direct link to a Nextcloud folder for photo sharing vs. a different direct link to another Nextcloud shared folder for document sharing, running applications can have multiple "instances".
 
-An instance is characterized by the type of the application (Nextcloud, Etherpad, etc), which will determine the corresponding colour and icon, a URL, and a custom name. These can be edited by clicking on the edit icon on the last column of each entry, and a new instance can be added by clicking on the "+" icon.
+An instance is characterized by the type of the application (Nextcloud, Etherpad, etc), which will determine the corresponding colour and icon, a URL, and a custom name. These can be edited by clicking on the edit icon on the last column of each entry, and **a new instance can be added by clicking on the "+" icon**.
 
 Instances can be easily activated/deactivated or removed, that has an immediate effect on the main portal page. It will be very easy to understand if you experiment adding and removing instances while checking at the same time the portal page!
 
 If you don't wish to have an application consuming unnecessarily resources you can stop it completely by pressing "stop" and start it again by pressing "play". Applications that are embedded on the Apache server (e.g., Wordpress, NextCloud) cannot be stopped.
+
+Since version 2.3, you have the option to **use one of the applications as the main "splash page"**. For example, if you activate Wordpress you can replace the default MAZI splash page with your own custom web site, providing links to the existing applications exactly the way you want.
 
 
 ### Networking
