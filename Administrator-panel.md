@@ -91,3 +91,4 @@ For the moment you can start collecting and storing your data and at the next ve
 ### Notifications
 
 As administrator of a MAZI Zone you have the option to send notifications to all connected people. You can even create templates of different types of notifications and activate/deactivate them.
+
