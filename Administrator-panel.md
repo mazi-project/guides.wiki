@@ -29,8 +29,6 @@ When you connect for the first time to your MAZI Zone, and open a browser, you w
 
 ### Admin menu
 
-![](http://www.mazizone.eu/wp-content/uploads/2018/06/admin-menu-1024x979.jpg)
-
 * **Username & Password**: change the basic account settings for the admin user
 * **Settings**: change the time, the SQL password, and also the maximum upload size which is initially set to 2MB
 * **Reboot & Shutdown**: it is safer to shutdown your MAZI Zone before unplugging it (similar to safely ejecting USB drives from your computer)
