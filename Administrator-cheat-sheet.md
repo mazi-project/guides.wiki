@@ -12,10 +12,23 @@ This is some important information that an admin of a MAZI Zone needs to keep in
 * Admin portal username/password: mazi_admin/mazizone
 * ssh password for "pi" user: mazizone
 * wifi password: (no password by default)
+* etherpad: admin/mazizone
 * nextcloud: admin/mazizone
 * wordpress: (set by the administrator during set-up)
 * guestbook: admin/mazizone
 * interview archive: admin/mazizone
 
-### Key concepts
+### Networking
+
+With the MAZI toolkit you can trasnform a Raspberry Pi to a wireless access router with an integrated local web server. The following figure depicts the different URLs and system access interfaces in a visual form, for a better understanding of the system architecture and most important components.
+
+[Figure]
+
+
+
+
+
+
+
+
 
