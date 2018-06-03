@@ -15,10 +15,16 @@ When you connect for the first time to your MAZI Zone, and open a browser, you w
 * Set the network name (SSID) of your MAZI zone
 
 
-
 ### First tasks
 
-Note that your MAZI Zone is initially configured at the offline mode. So, if there is **Internet access available** and you have already plugged in your Raspberry Pi an additional USB WiFi adaptor or an ethernet cable, you will need to go to the "Networking" menu and change the mode to "dual" (meaning both offline and Internet access) as described in more detail below.
+* **Passwords**: All of the default passwords of your MAZI zone are public. So, anyone that knows that you run a MAZI Zone can login as administrator and have full control of it. It is highly recommended that you change all passwords if you deploy your MAZI Zone in public.
+
+* **Storage**: It is highly recommended to expand the storage of your MAZI Zone to match the size of your SD card. For this, you need to click the option "Expand Storage" at the admin dashboard
+
+* **Max upload size**: Your web server allows a maximum size of files to be uploaded, e.g., photos in wordpress blogs. You might need to increase the default size (2M) to fit your needs and available storage capacity.
+
+* **Internet Access**: Note that your MAZI Zone is initially configured at the offline mode. So, if there is **Internet access available** and you have already plugged in your Raspberry Pi an additional USB WiFi adaptor or an ethernet cable, you will need to go to the "Networking" menu and change the mode to "dual" (meaning both offline and Internet access) as described in more detail below.
+
 
 
 ### Admin menu
