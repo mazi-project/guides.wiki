@@ -2,7 +2,7 @@ This is some important information that an admin of a MAZI Zone needs to keep in
 
 ## URLs
 * default portal URL: http://portal.mazizone.eu
-* default admin panel URL: http://portal.mazizone.eu/admin or http://local.mazizone.eu:4687/admin
+* default admin panel URL: http://portal.mazizone.eu/admin or http://local.mazizone.eu:4567/admin
 * guestbook admin
 * interview archive admin
 
