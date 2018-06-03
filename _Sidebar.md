@@ -10,6 +10,7 @@
 * Configuration
   * [Admin Panel][adminpanel]
   * [Command Line Administration][cmd_line]
+  * [Cheat Sheet][cheat_sheet]
 * [Applications][apps]
 * Hardware
   * [Suggested Products][products]
@@ -40,3 +41,4 @@
 [openwrt]: https://github.com/mazi-project/guides/wiki/External-OpenWRT-router
 [deployment]: https://github.com/mazi-project/guides/wiki/Deployment-tips
 [contributing]: https://github.com/mazi-project/guides/wiki/Contributing
+[cheat_sheet]: https://github.com/mazi-project/guides/wiki/Administrator-cheat-sheet
