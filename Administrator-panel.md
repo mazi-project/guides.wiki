@@ -37,7 +37,9 @@ When you connect for the first time to your MAZI Zone, and open a browser, you w
 
 ### Dashboard
 
-This the administrator's home, where one can take a quick look at a few important configuration parameters and system status.
+![](http://www.mazizone.eu/wp-content/uploads/2018/06/admin-dashboard-1024x589.jpg)
+
+This the administrator's home, where one can take a quick look at a few important configuration parameters and the overall system's status.
 
 More specifically, networking parameters (the number of online users, and the current SSID), the number of applications installed, the usage statistics, the number of notifications, and the current Time/Date.
 
@@ -46,6 +48,8 @@ Since the Raspberry Pi cannot synchronize its clock when offline, it is importan
 Clicking on the same icon in the other tabs leads to the corresponding configuration pages, available also in the left menu, described in detail below.
 
 ### Applications
+
+![](http://www.mazizone.eu/wp-content/uploads/2018/06/admin-applications-instances-1024x575.jpg)
 
 The MAZI toolkit comes with a set of pre-installed applications running by default, some inside the Apache server (e.g. Wordpress), and some as separate processes (e.g. Etherpad).
 
@@ -79,20 +83,23 @@ In this tab you can customize the appearance of the MAZI Zone portal, including 
 
 Most of the functionality is easy to understand and since it will be further improved in next versions we will let you try it out by yourselves and give us feedback on its usability and usefulness.
 
-Please take the time to customize the text and photo for the specific environment where your MAZI Zone will be deployed because this can make a big difference. See also https://github.com/mazi-project/guides/wiki/Deployment-tips
+Please take the time to customize the text and photo for the specific environment where your MAZI Zone will be deployed because this can make a big difference. See also https://github.com/mazi-project/guides/wiki/Deployment-tips.
+
+Alternatively, you could use Wordpress as the main editor for your splash page, as described above (see Applications).
 
 
 ### Import/Export
 
-Since you might use your MAZI Zone in different situations the administrator panel allows you to export and import a specific configuration and make it easy to shift between different contexts but also share configurations with other people.
+Since you might use your MAZI Zone in different situations, the administrator panel allows you to export and import a specific configuration and make it easy to shift between different contexts but also share configurations with other people.
 
 Such configuration templates are the best way to describe specific framings (like the ones described here), and provide the background of MAZI Zone stories.
 
 ### Monitoring
 
-This is a new feature of the MAZI toolkit (v.2) which enables you to store data (hardware statistics, application statistics) either locally or on a remote server (e.g. http://demo.mazizone.eu). 
+This is a new feature of the MAZI toolkit (v.2) which enables you to store data (hardware statistics, application statistics) either locally or on a remote server of your choice (e.g. http://demo.mazizone.eu). 
 
 For the moment you can start collecting and storing your data and at the next versions a user interface will be added, through which you will be able to visualize them. 
+
 
 ### Notifications
 
