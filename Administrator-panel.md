@@ -29,6 +29,8 @@ When you connect for the first time to your MAZI Zone, and open a browser, you w
 
 ### Admin menu
 
+![](http://www.mazizone.eu/wp-content/uploads/2018/06/admin-menu-1024x979.jpg)
+
 * **Username & Password**: change the basic account settings for the admin user
 * **Settings**: change the time, the SQL password, and also the maximum upload size which is initially set to 2MB
 * **Reboot & Shutdown**: it is safer to shutdown your MAZI Zone before unplugging it (similar to safely ejecting USB drives from your computer)
@@ -59,12 +61,18 @@ An instance is characterized by the type of the application (Nextcloud, Etherpad
 
 Instances can be easily activated/deactivated or removed, that has an immediate effect on the main portal page. It will be very easy to understand if you experiment adding and removing instances while checking at the same time the portal page!
 
-If you don't wish to have an application consuming unnecessarily resources you can stop it completely by pressing "stop" and start it again by pressing "play". Applications that are embedded on the Apache server (e.g., Wordpress, NextCloud) cannot be stopped.
-
 Since version 2.3, you have the option to **use one of the applications as the main "splash page"**. For example, if you activate Wordpress you can replace the default MAZI splash page with your own custom web site, providing links to the existing applications exactly the way you want.
+
+To be able to add an application "instance" at the default splash page, the corresponding application needs to be installed. Below the instances you can see the already installed applications, and add a custom applications that you have installed manually
+
+![](http://www.mazizone.eu/wp-content/uploads/2018/06/admin-applications-installed-1024x575.jpg)
+
+If you don't wish to have an application consuming unnecessarily resources you can stop it completely by pressing "stop" and start it again by pressing "play". Applications that are embedded on the Apache server (e.g., Wordpress, NextCloud) cannot be stopped.
 
 
 ### Networking
+
+![](http://www.mazizone.eu/wp-content/uploads/2018/06/admin-networking-offline-dual-1024x575.jpg)
 
 The administrator can easily edit the settings of the access network, namely its name, or SSID, the channel and the password (if any) by clicking on the button "Edit".
 
@@ -79,6 +87,8 @@ Additionally, can decide on the network mode:
 
 ### Appearance
 
+![](http://www.mazizone.eu/wp-content/uploads/2018/06/admin-appearance-1024x747.jpg)
+
 In this tab you can customize the appearance of the MAZI Zone portal, including colours, text, and background photo.
 
 Most of the functionality is easy to understand and since it will be further improved in next versions we will let you try it out by yourselves and give us feedback on its usability and usefulness.
@@ -89,6 +99,8 @@ Alternatively, you could use Wordpress as the main editor for your splash page, 
 
 
 ### Import/Export
+
+![](http://www.mazizone.eu/wp-content/uploads/2018/06/admin-snapshots-1024x694.jpg)
 
 Since you might use your MAZI Zone in different situations, the administrator panel allows you to export and import a specific configuration and make it easy to shift between different contexts but also share configurations with other people.
 
