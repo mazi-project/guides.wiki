@@ -31,7 +31,7 @@ Internet access: one can connect the Raspberry Pi, as any computer, to the Inter
 
 Operating system: The MAZI toolkit image contains the main operating system of the Raspberry Pi, which is a special version of linux. When connected through WiFi you can have access remotely through a "terminal" using the command "ssh pi@localmazizone.eu" which gives you access to the system as the user "pi".
 
-Web server: The MAZI toolit image includes a running web server with a set of pre-installed applications.
+Web server: The MAZI toolit image includes a running web server with a set of pre-installed applications. You can add manually new applications by connecting to the Raspberry Pi through ssh and placing a new web site in the folder /var/www/html or follow the individual installation instructions of more complex applications.
 
 
 
