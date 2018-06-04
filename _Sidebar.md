@@ -3,14 +3,14 @@
 * Installation
   * [Copy image to SD card][copy]
   * [Quick Installation Guide][install]
+* Administration
+  * [Admin Panel][adminpanel]
+  * [Command Line Administration][cmd_line]
+  * [Cheat Sheet][cheat_sheet]
 * Deployment
   * [Deployment Tips][deployment]
   * [Stories][stories]
   * [Framings][framings]
-* Configuration
-  * [Admin Panel][adminpanel]
-  * [Command Line Administration][cmd_line]
-  * [Cheat Sheet][cheat_sheet]
 * [Applications][apps]
 * Hardware
   * [Suggested Products][products]
