@@ -6,7 +6,7 @@
 * Administration
   * [Admin Panel][adminpanel]
   * [Command Line Administration][cmd_line]
-  * [Cheat Sheet][cheat_sheet]
+  * [Fact Sheet][fact_sheet]
 * Deployment
   * [Deployment Tips][deployment]
   * [Stories][stories]
@@ -41,4 +41,4 @@
 [openwrt]: https://github.com/mazi-project/guides/wiki/External-OpenWRT-router
 [deployment]: https://github.com/mazi-project/guides/wiki/Deployment-tips
 [contributing]: https://github.com/mazi-project/guides/wiki/Contributing
-[cheat_sheet]: https://github.com/mazi-project/guides/wiki/Administrator-cheat-sheet
+[fact_sheet]: https://github.com/mazi-project/guides/wiki/Administrator-cheat-sheet
