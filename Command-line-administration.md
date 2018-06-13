@@ -44,6 +44,15 @@ Before any of the commands above make sure to login as "root" with the following
 
 `git pull`
 
+**Copying a file to a specific folder**
+
+From a terminal on your computer type:
+`scp <filename> pi@10.0.0.1:/home/pi'
+
+From the terminal connected to the Raspberry Pi:
+`cp /home/pi/<filename> <destination-folder>'
+
+
 **Adding external storage space**
 
 TBD
