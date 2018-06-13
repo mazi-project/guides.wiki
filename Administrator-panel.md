@@ -5,7 +5,7 @@ The Mazizone Administration Panel allows the initiator of a MAZI Zone to customi
 
 The best way to get an idea of the functionality offered is to visit the corresponding demo page: http://demo.mazizone.eu:4567/admin noting that many of the administrative actions are restricted in the demo version.
 
-If you have any questions or feedback please add [create a new issue](https://github.com/mazi-project/portal/issues).
+If you have any questions or feedback please [create a new issue](https://github.com/mazi-project/portal/issues).
 
 ### Initial set-up
 
