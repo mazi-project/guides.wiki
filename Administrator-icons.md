@@ -2,7 +2,9 @@ You can edit the icon of each application in the admin interface, by clicking th
 
 ![](http://demo.mazizone.eu/images/edit-icon.jpg)
 
-You can leave the Icon field of an Application Instance empty and it will assume you want to use the already assigned icon of the parent Application. If you want to change the icon of the parent Application, you should choose the new icon from the online [Font Awesome](https://fontawesome.com/icons?d=gallery) repository and use the exactly same format.
+You can leave the Icon field of an Application Instance empty and it will assume you want to use the already assigned icon of the parent Application. 
+
+If you want to change the icon of the parent Application, you should choose the new icon from the online [Font Awesome](https://fontawesome.com/icons?d=gallery) repository and use the exactly same format.
 
 e.g. for the [Ambulance](https://fontawesome.com/icons/ambulance?style=solid) icon you should insert 
 `fas fa-ambulance`
