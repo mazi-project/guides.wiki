@@ -7,6 +7,7 @@
   * [Admin Panel][adminpanel]
   * [Command Line Administration][cmd_line]
   * [Fact Sheet][fact_sheet]
+  * [Application Icons][admin_icons]
 * Deployment
   * [Deployment Tips][deployment]
   * [Stories][stories]
@@ -42,3 +43,4 @@
 [deployment]: https://github.com/mazi-project/guides/wiki/Deployment-tips
 [contributing]: https://github.com/mazi-project/guides/wiki/Contributing
 [fact_sheet]: https://github.com/mazi-project/guides/wiki/Administrator-cheat-sheet
+[admin_icons]: https://github.com/mazi-project/guides/wiki/Administrator-icons
