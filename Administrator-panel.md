@@ -39,11 +39,13 @@ When you connect for the first time to your MAZI Zone, and open a browser, you w
 
 ![](http://www.mazizone.eu/wp-content/uploads/2018/06/admin-dashboard-1024x589.jpg)
 
-This the administrator's home, where one can take a quick look at a few important configuration parameters and the overall system's status.
+This the administrator's home, where you can take a quick look at a few important configuration parameters and the overall system's status.
 
 More specifically, networking parameters (the number of online users, and the current SSID), the number of applications installed, the usage statistics, the number of notifications, and the current Time/Date.
 
 Since the Raspberry Pi cannot synchronize its clock when offline, it is important to **check the Time/Date** and update it if it is not correct by pressing at the "settings" icon on the right.
+
+The initial configuration of a MAZIzone only uses 8Gb of the SD Card, and you can't access the rest of the space on the card. [Follow these instructions https://github.com/mazi-project/guides/wiki/Expanding-storage-to-use-the-whole-SD-Card] to make use of all of your card.
 
 Clicking on the same icon in the other tabs leads to the corresponding configuration pages, available also in the left menu, described in detail below.
 
