@@ -45,7 +45,7 @@ More specifically, networking parameters (the number of online users, and the cu
 
 Since the Raspberry Pi cannot synchronize its clock when offline, it is important to **check the Time/Date** and update it if it is not correct by pressing at the "settings" icon on the right.
 
-The initial configuration of a MAZIzone only uses 8Gb of the SD Card, and you can't access the rest of the space on the card. [Follow these instructions https://github.com/mazi-project/guides/wiki/Expanding-storage-to-use-the-whole-SD-Card] to make use of all of your card.
+The initial configuration of a MAZIzone only uses 8Gb of the SD Card, and you can't access the rest of the space on the card. [Follow these instructions](https://github.com/mazi-project/guides/wiki/Expanding-storage-to-use-the-whole-SD-Card)  to make use of all of your card.
 
 Clicking on the same icon in the other tabs leads to the corresponding configuration pages, available also in the left menu, described in detail below.
 
