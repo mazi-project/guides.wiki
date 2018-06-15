@@ -11,4 +11,4 @@ To replace the current icon with a Font Awesome icon, type in the name , with th
 
 ![](http://demo.mazizone.eu/images/fontawesome.jpg)
 
-Once you've typed in 'fas fa-ambulance' and clicked on Save, you'll see your application will now use this cusom icon. Awesome! 
+Once you've typed in 'fas fa-ambulance' and clicked on Save, you'll see your application will now use this custom icon. Awesome! 
