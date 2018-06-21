@@ -43,6 +43,6 @@
 [openwrt]: https://github.com/mazi-project/guides/wiki/External-OpenWRT-router
 [deployment]: https://github.com/mazi-project/guides/wiki/Deployment-tips
 [contributing]: https://github.com/mazi-project/guides/wiki/Contributing
-[fact_sheet]: https://github.com/mazi-project/guides/wiki/Administrator-cheat-sheet
+[fact_sheet]: https://github.com/mazi-project/guides/wiki/Administrator-fact-sheet
 [admin_icons]: https://github.com/mazi-project/guides/wiki/Administrator-icons
 [splash_page]: https://github.com/mazi-project/guides/wiki/Administrator-splash-page
