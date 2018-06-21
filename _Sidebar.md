@@ -8,6 +8,7 @@
   * [Command Line Administration][cmd_line]
   * [Fact Sheet][fact_sheet]
   * [Application Icons][admin_icons]
+  * [Splash Page][splash_page]
 * Deployment
   * [Deployment Tips][deployment]
   * [Stories][stories]
@@ -44,3 +45,4 @@
 [contributing]: https://github.com/mazi-project/guides/wiki/Contributing
 [fact_sheet]: https://github.com/mazi-project/guides/wiki/Administrator-cheat-sheet
 [admin_icons]: https://github.com/mazi-project/guides/wiki/Administrator-icons
+[splash_page]: https://github.com/mazi-project/guides/wiki/Administrator-splash-page
