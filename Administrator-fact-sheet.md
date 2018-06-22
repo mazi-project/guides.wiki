@@ -29,7 +29,7 @@ With the MAZI toolkit you can trasnform a Raspberry Pi to a wireless access rout
 
 **Internet access**: one can connect the Raspberry Pi, as any computer, to the Internet through an ethernet cable or through WiFi, but since the integrated antenna is already used for allowing external devices to connect to the MAZI Zone, a second wireless antenna is required.
 
-**Operating system**: The MAZI toolkit image contains the main operating system of the Raspberry Pi, which is a special version of linux. When connected through WiFi you can have access remotely through a "terminal" using the command "ssh pi@localmazizone.eu" which gives you access to the system as the user "pi".
+**Operating system**: The MAZI toolkit image contains the main operating system of the Raspberry Pi, which is a special version of linux. When connected through WiFi you can have access remotely through a "terminal" using the command "ssh pi@local.mazizone.eu" which gives you access to the system as the user "pi".
 
 **Local web server**: The MAZI toolit image includes a running web server with a set of pre-installed applications which all run on the raspberry Pi (yes, inside this small SD card!) and this is why there is no need for Internet connection. Note that since v2.4.6 you can add manually new applications by connecting to the Raspberry Pi through ssh and placing a new web site in the folder /var/www/html or follow the individual installation instructions of more complex applications.
 
