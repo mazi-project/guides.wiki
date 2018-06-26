@@ -7,4 +7,4 @@ While we are preparing a page that will allow administrators to customize this s
 
 And any photos to be included in the splash page should be placed in 
 
-`/etc/nodogsplash/htdocs/images/'
+`/etc/nodogsplash/htdocs/images/`
