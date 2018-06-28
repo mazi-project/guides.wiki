@@ -14,7 +14,7 @@ Until now we have identified the following five important requirements for a MAZ
 
 ### Connectivity
 
-The most important step for a successful MAZI zone deployment is the clear understanding of the underlying networking concept and how its functionality will be communicated to the potential users. 
+The most important step for a successful MAZI zone deployment is the clear understanding of the underlying networking concept and how the value of its functionality will be communicated to the potential users. 
 
 For example, a typical question is "**Why is this MAZI Zone useful if Internet access is already available?**"
 
