@@ -11,5 +11,5 @@ Any photos or images to be included in the splash page should be placed in
 
 `/etc/nodogsplash/htdocs/images/`
 
-* Exceptions where some devices don't pick up the splash page:
-(put the details here)
+_* Exceptions where some devices don't pick up the splash page:_
+_(put the details here)_
