@@ -1,5 +1,5 @@
 
-Since version 2.5.3 an automatic splash page appears when someone connects to a MAZI zone both in offline and dual mode (with some exceptions for some devices). 
+Since version 2.5.3 an automatic splash page appears when someone connects to a MAZI zone both in offline and dual mode (with some exceptions for some devices). This uses the open source package [nodogsplash](https://openwrt.org/docs/guide-user/services/captive-portal/wireless.hotspot.nodogsplash).
 
 We are preparing a page that will allow administrators to customize this splash page.
 
