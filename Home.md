@@ -2,7 +2,7 @@ In this wiki, you can find the main documentation and guidelines for different p
 
 The github repository also includes the code for the detailed technical guides for installing the MAZI toolkit from scratch, starting from a Raspbian image. The **guide for experts** is available online here: http://nitlab.inf.uth.gr/mazi-guides/
 
-_Latest update: 29 November, 2017 ([v2.1](https://github.com/mazi-project/guides/wiki/Version-History))_
+_Latest version of MAZI toolkit: [v2.5.3](https://github.com/mazi-project/guides/wiki/Version-History)_
 
 * [Quick installation guidelines](https://github.com/mazi-project/guides/wiki/Installation)
 * [Administrator panel](https://github.com/mazi-project/guides/wiki/Administrator-panel)
