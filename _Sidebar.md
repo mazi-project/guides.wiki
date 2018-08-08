@@ -17,7 +17,7 @@
 * Hardware
   * [Suggested Products][products]
   * [External OpenWRT Router][openwrt]
-* Updating
+* Software updates
   * [Version History][version]
   * [Update Path][path]
 * [Troubleshooting][trouble]
