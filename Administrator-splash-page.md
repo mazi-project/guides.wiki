@@ -21,5 +21,5 @@ The command to copy the splash.html file from/to your computer to/from the Raspb
 `scp ./splash.html pi@10.0.0.1:/etc/nodogsplash/htdocs/`
 
 _* Exceptions where some devices don't pick up the splash page:_
-*in MAC laptops the splash page appears in a limited browser that needs to be closed
-*when offline, some android phones do not pick up automatically the splash page
+- in MAC laptops the splash page appears in a limited browser that needs to be closed. See https://github.com/mazi-project/portal/issues/90
+- when offline, some android phones do not pick up automatically the splash page
