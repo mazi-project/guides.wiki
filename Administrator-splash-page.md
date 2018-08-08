@@ -7,6 +7,14 @@ If you have the technical skills, and are comfortable with [command-line adminis
 
 `/etc/nodogsplash/htdocs/splash.html`
 
+The command to copy the splash.html file from/to your computer to/from the Raspberry Pi is the following:
+- from the Raspberry Pi to your computer: 
+
+`scp pi@10.0.0.1:/etc/nodogsplash/htdocs/splash.html ./`
+
+- from your computer back to the Raspberry Pi (when in the folder where the file is located):
+
+`scp ./splash.html pi@10.0.0.1:/etc/nodogsplash/htdocs/`
 Any photos or images to be included in the splash page should be placed in 
 
 `/etc/nodogsplash/htdocs/images/`
