@@ -7,6 +7,10 @@ If you have the technical skills, and are comfortable with [command-line adminis
 
 `/etc/nodogsplash/htdocs/splash.html`
 
+Any photos or images to be included in the splash page should be placed in 
+
+`/etc/nodogsplash/htdocs/images/`
+
 The command to copy the splash.html file from/to your computer to/from the Raspberry Pi is the following:
 - from the Raspberry Pi to your computer: 
 
@@ -15,9 +19,7 @@ The command to copy the splash.html file from/to your computer to/from the Raspb
 - from your computer back to the Raspberry Pi (when in the folder where the file is located):
 
 `scp ./splash.html pi@10.0.0.1:/etc/nodogsplash/htdocs/`
-Any photos or images to be included in the splash page should be placed in 
-
-`/etc/nodogsplash/htdocs/images/`
 
 _* Exceptions where some devices don't pick up the splash page:_
-_(put the details here)_
+*in MAC laptops the splash page appears in a limited browser that needs to be closed
+*when offline, some android phones do not pick up automatically the splash page
