@@ -18,7 +18,9 @@ The command to copy the splash.html file from/to your computer to/from the Raspb
 
 - from your computer back to the Raspberry Pi (when in the folder where the file is located):
 
-`scp ./splash.html pi@10.0.0.1:/etc/nodogsplash/htdocs/`
+`scp ./splash.html pi@10.0.0.1:/home/pi/`
+
+(you can copy files only to the /home/pi directory and then you should connect with ssh to move it to the right directory with root permissions)
 
 _* Exceptions where some devices don't pick up the splash page:_
 - in MAC laptops the splash page appears in a limited browser that needs to be closed. See https://github.com/mazi-project/portal/issues/90
