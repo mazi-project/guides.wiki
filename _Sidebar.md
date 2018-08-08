@@ -17,7 +17,9 @@
 * Hardware
   * [Suggested Products][products]
   * [External OpenWRT Router][openwrt]
-* [Version History][version]
+* Updating
+  * [Version History][version]
+  * [Update Path][path]
 * [Troubleshooting][trouble]
 * [Contributing][contributing]
 * [MAZI Glossary][glossary]
@@ -46,3 +48,4 @@
 [fact_sheet]: https://github.com/mazi-project/guides/wiki/Administrator-fact-sheet
 [admin_icons]: https://github.com/mazi-project/guides/wiki/Administrator-icons
 [splash_page]: https://github.com/mazi-project/guides/wiki/Administrator-splash-page
+[path]: https://github.com/mazi-project/guides/wiki/Administrator-update-path
