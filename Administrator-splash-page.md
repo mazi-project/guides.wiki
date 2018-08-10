@@ -1,7 +1,7 @@
 
-Since MAZI version 2.5.3, an automatic splash page will appear when someone first connects to a MAZI zone. This will happen if the MAZI zone is in either offline or dual mode (with some exceptions for some devices*). The splash page uses the open source package [nodogsplash](https://openwrt.org/docs/guide-user/services/captive-portal/wireless.hotspot.nodogsplash).
+Since MAZI version 2.5.3, an automatic splash page will appear when someone first connects to a MAZI zone. This will happen if the MAZI zone is in either **offline** or **dual** mode (with some exceptions for some devices*). The splash page uses the open source package [nodogsplash](https://openwrt.org/docs/guide-user/services/captive-portal/wireless.hotspot.nodogsplash).
 
-We are preparing a page that will allow administrators to customize this splash page, and you can follow the link above to the nodogsplash project for further information.
+## Command line guide
 
 If you have the technical skills, and are comfortable with [command-line administration](https://github.com/mazi-project/guides/wiki/Command-line-administration), the splash page is located at:
 
@@ -21,6 +21,10 @@ The command to copy the splash.html file from/to your computer to/from the Raspb
 `scp ./splash.html pi@10.0.0.1:/home/pi/`
 
 (you can copy files only to the /home/pi directory and then you should connect with ssh to move it to the right directory with root permissions)
+
+## Web based guide
+
+We are preparing a page that will allow administrators to customize this splash page, and you can follow the link above to the nodogsplash project for further information.
 
 _* Exceptions where some devices don't pick up the splash page:_
 - in MAC laptops the splash page appears in a limited browser that needs to be closed. See https://github.com/mazi-project/portal/issues/90
