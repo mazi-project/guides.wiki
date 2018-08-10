@@ -26,6 +26,6 @@ The command to copy the splash.html file from/to your computer to/from the Raspb
 
 We are preparing a page that will allow administrators to customize this splash page, and you can follow the link above to the nodogsplash project for further information.
 
-_* Exceptions where some devices don't pick up the splash page:_
+## * Exceptions where some devices don't pick up the splash page
 - in MAC laptops the splash page appears in a limited browser that needs to be closed. See https://github.com/mazi-project/portal/issues/90
 - when offline, some android phones do not pick up automatically the splash page
