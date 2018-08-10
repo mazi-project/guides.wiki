@@ -26,7 +26,7 @@ The command to copy the splash.html file from/to your computer to/from the Raspb
 
 `scp ./splash.html pi@10.0.0.1:/home/pi/`
 
-(you can only copy files to the /home/pi directory, not to the final destination. Once you have copied over the files to the /home/pi directory, you should connect with ssh and move files, with root permissions, to the right directory.
+You can only copy files to the /home/pi directory, not to the final destination. Once you have copied over the files to the /home/pi directory, you should connect with ssh and move files, with root permissions, to the right directory.
 
 ## Web based guide
 
