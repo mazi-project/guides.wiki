@@ -3,11 +3,15 @@ Since MAZI version 2.5.3, an automatic splash page will appear when someone firs
 
 ## Command line guide
 
-If you have the technical skills, and are comfortable with [command-line administration](https://github.com/mazi-project/guides/wiki/Command-line-administration), the splash page is located at:
+If you have the technical skills, and are comfortable with [command-line administration](https://github.com/mazi-project/guides/wiki/Command-line-administration), you can edit the splash page as follows.
+
+First, remote login to your MAZIzone.
+
+ The splash page is located at:
 
 `/etc/nodogsplash/htdocs/splash.html`
 
-Any photos or images to be included in the splash page should be placed in 
+Any photos or images to be included in the splash page should be placed in: 
 
 `/etc/nodogsplash/htdocs/images/`
 
@@ -20,7 +24,7 @@ The command to copy the splash.html file from/to your computer to/from the Raspb
 
 `scp ./splash.html pi@10.0.0.1:/home/pi/`
 
-(you can copy files only to the /home/pi directory and then you should connect with ssh to move it to the right directory with root permissions)
+(you can ONLY copy files only to the /home/pi directory and then you should connect with ssh to move it to the right directory with root permissions)
 
 ## Web based guide
 
