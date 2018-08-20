@@ -30,6 +30,8 @@ The command to copy the splash.html file from/to your computer to/from the Raspb
 
 **Note:** You can only copy files to the /home/pi directory, not to the final destination. Once you have copied over the files to the /home/pi directory, you should connect with ssh and move files, with root permissions, to the right directory.
 
+**Note:** When you update your MAZI Zone, the splash.html is replaced by the default one, so make sure to have a local copy before the update.
+
 ## Web based guide
 
 We are preparing a page that will allow administrators to customize this splash page, and you can follow the link above to the nodogsplash project for further information.
