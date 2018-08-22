@@ -57,7 +57,11 @@ From the terminal connected to the Raspberry Pi:
 **Changing the max. number of clients and the timeout**
 
 To change the max. number of clients that can connect in a certain duration you can change the
-/etc/dnsmasq.conf file line 15. After saving the file you should do: service dnsmasq restart
+/etc/dnsmasq.conf file line 15: dhcp-range=10.0.0.10,10.0.0.200,255.255.255.0,12h
+
+In the example above, 190 (200-10) max. clients can connect in a duration of 12h.
+
+After saving the file you should do: service dnsmasq restart
 
 
 **Adding external storage space**
