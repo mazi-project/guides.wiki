@@ -5,7 +5,7 @@
   * [Quick Installation Guide][install]
 * Administration
   * [Admin Panel][adminpanel]
-  * [Changing numbers of users][Changing-number-of-users-that-can-connect-to-a-MAZIzone]
+  * [Changing numbers of users][change_users]
   * [Command Line Administration][cmd_line]
   * [Fact Sheet][fact_sheet]
   * [Application Icons][admin_icons]
@@ -33,6 +33,7 @@
 [apps]: https://github.com/mazi-project/guides/wiki/Applications
 [install]: https://github.com/mazi-project/guides/wiki/Installation
 [version]: https://github.com/mazi-project/guides/wiki/Version-History
+[change_users]: https://github.com/mazi-project/guides/wiki/Changing-number-of-users-that-can-connect-to-a-MAZIzone
 [copy]: https://github.com/mazi-project/guides/wiki/Copy-image-to-SD-card
 [cmd_line]: https://github.com/mazi-project/guides/wiki/Command-line-administration
 [funding]: https://github.com/mazi-project/guides/wiki/Funding
