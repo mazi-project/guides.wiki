@@ -2,8 +2,8 @@ By default, 190 users can be enabled to connect to the MAZIzone: DHCP issues thi
 
 There are two ways to overcome this problem
 
-(1) Extend number of leases so more people can connect: you can extend the number to 240
-(2) Reduce the time period of the leases so some are released and can be reused (e.g. to 2 hours)
+1. Extend number of leases so more people can connect: you can extend the number to 240
+1. Reduce the time period of the leases so some are released and can be reused (e.g. to 2 hours)
 
 To make these changes, you need to SSH into the command line of the MAZIzone using a program like putty. 
 Default settings: login in to 10.0.0.1, username pi, password mazizone
