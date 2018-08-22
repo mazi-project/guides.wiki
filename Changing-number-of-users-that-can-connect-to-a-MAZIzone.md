@@ -15,6 +15,7 @@ Open the configuration file (dnsmasq.conf) and make the changes
 sudo nano dnsmasq.conf
 
 Line 15 notes: dhcp-range=10.0.0.10,10.0.0.200,255.255.255.0,12h
+
 (1) To change number of leases: currently these are from 10.0.0.10 to 10.0.0.200. You can change .200 to .250 to make 250-10 = 240 leases. Change this number, and save the file (Ctrl O to write the change, Ctrl X to exit the file).
 
 (2) To change the lease time length, in Line 15, change "12h" (12 hours) to the number of hours you wish the leases to be held for. If you think people will only engage with the MAZIzone for a short period of time, you could change this to "2h" for example. Change this number, and save the file (Ctrl O to write the change, Ctrl X to exit the file).
