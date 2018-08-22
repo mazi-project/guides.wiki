@@ -54,6 +54,11 @@ From the terminal connected to the Raspberry Pi:
 
 `cp /home/pi/<filename> <destination-folder>'
 
+**Changing the max. number of clients and the timeout**
+
+To change the max. number of clients that can connect in a certain duration you can change the
+/etc/dnsmasq.conf file line 15. After saving the file you should do: service dnsmasq restart
+
 
 **Adding external storage space**
 
