@@ -71,11 +71,3 @@ After saving the file you should do:
 `service dnsmasq restart`
 
 
-**Adding external storage space**
-
-TBD
-
-**Enabling the GUI**
-
-TBD
-
