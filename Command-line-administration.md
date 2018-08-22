@@ -66,7 +66,9 @@ Check line 15:
 
 In the example above, 190 (200-10) max. clients can connect in a duration of 12h.
 
-After saving the file you should do: service dnsmasq restart
+After saving the file you should do: 
+
+`service dnsmasq restart`
 
 
 **Adding external storage space**
