@@ -5,6 +5,7 @@
   * [Quick Installation Guide][install]
 * Administration
   * [Admin Panel][adminpanel]
+  * [Changing numbers of users][Changing-number-of-users-that-can-connect-to-a-MAZIzone]
   * [Command Line Administration][cmd_line]
   * [Fact Sheet][fact_sheet]
   * [Application Icons][admin_icons]
