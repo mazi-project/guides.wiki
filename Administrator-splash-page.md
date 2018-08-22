@@ -5,6 +5,8 @@ We recommend you customise the splash page to make it more relevant to your loca
 
 **Note:** For now, customization of the splash page can happen only manually (as described below) but we are working hard to add a user-friendly customization interface in the MAZI admin panel.
 
+**Note:** The splash page is always available at the following URL: http://l200.digital:4567/splash
+
 ## Command line guide
 
 If you have the technical skills, and are comfortable with [command-line administration](https://github.com/mazi-project/guides/wiki/Command-line-administration), you can edit the splash page as follows.
