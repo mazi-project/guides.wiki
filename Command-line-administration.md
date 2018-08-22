@@ -48,11 +48,11 @@ Before any of the commands above make sure to login as "root" with the following
 
 From a terminal on your computer type:
 
-`scp <filename> pi@10.0.0.1:/home/pi'
+`scp <filename> pi@10.0.0.1:/home/pi`
 
 From the terminal connected to the Raspberry Pi:
 
-`cp /home/pi/<filename> <destination-folder>'
+`cp /home/pi/<filename> <destination-folder>`
 
 Note: From your computer, you can only copy files to the "/home/pi" directory. Afterwards you can ssh to the Raspberry Pi and become the root user to copy the file to the right system directory.
 
