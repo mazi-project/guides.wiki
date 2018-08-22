@@ -54,6 +54,8 @@ From the terminal connected to the Raspberry Pi:
 
 `cp /home/pi/<filename> <destination-folder>'
 
+Note: From your computer, you can only copy files to the "/home/pi" directory. Afterwards you can ssh to the Raspberry Pi and become the root user to copy the file to the right system directory.
+
 **Changing the max. number of clients and the timeout**
 
 To change the max. number of clients that can connect in a certain duration you can change the
