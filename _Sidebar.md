@@ -16,11 +16,11 @@
   * [Framings][framings]
 * [Applications][apps]
 * Hardware
-  * [Suggested Products][products]
   * [External OpenWRT Router][openwrt]
+  * [Suggested Products][products]
 * Software updates
-  * [Version History][version]
   * [Updating a MAZIzone][path]
+  * [Version History][version]
 * [Troubleshooting][trouble]
 * [Contributing][contributing]
 * [MAZI Glossary][glossary]
