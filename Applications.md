@@ -1,4 +1,4 @@
-In the following we include some additional tips from our experience using the pre-installed applications on the MAZI toolkit image, whose online demo version you can also try out by yourself here: http://demo.mazizone.eu:4567/index
+In the following we include some additional tips from our experience using the pre-installed applications on the MAZI toolkit image. You can try these on our online demo version here: http://demo.mazizone.eu:4567/index
 
 
 ## Interview archive
