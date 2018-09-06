@@ -14,7 +14,7 @@
   * [Deployment Tips][deployment]
   * [Stories][stories]
   * [Framings][framings]
-* [Applications][apps]
+* [The MAZI Applications][apps]
 * Hardware
   * [External OpenWRT Router][openwrt]
   * [Suggested Products][products]
