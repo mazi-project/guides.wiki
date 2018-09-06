@@ -20,7 +20,7 @@
   * [External OpenWRT Router][openwrt]
 * Software updates
   * [Version History][version]
-  * [Update Path][path]
+  * [Updatin a MAZIzone][path]
 * [Troubleshooting][trouble]
 * [Contributing][contributing]
 * [MAZI Glossary][glossary]
