@@ -15,6 +15,10 @@
   * [Stories][stories]
   * [Framings][framings]
 * [The MAZI Applications][apps]
+  * NextCloud [nextcloud]
+  * Etherpad [etherpad]
+  * Guestbook [guestbook]
+  * Interview tool [interview]
 * Hardware
   * [External OpenWRT Router][openwrt]
   * [Suggested Products][products]
@@ -27,6 +31,7 @@
 * [Processes][processes]
 * [Funding][funding]
 * [FAQ][faq]
+* [Material][material]
 
 [home]: https://github.com/mazi-project/guides/wiki/
 [adminpanel]: https://github.com/mazi-project/guides/wiki/Administrator-panel
@@ -51,3 +56,9 @@
 [admin_icons]: https://github.com/mazi-project/guides/wiki/Administrator-icons
 [splash_page]: https://github.com/mazi-project/guides/wiki/Administrator-splash-page
 [path]: https://github.com/mazi-project/guides/wiki/Administrator-update-path
+[material]: https://github.com/mazi-project/guides/wiki/material-to-print
+[nextcloud]: https://github.com/mazi-project/guides/wiki/nextcloud
+[etherpad]: https://github.com/mazi-project/guides/wiki/etherpad
+[guestbook]: https://github.com/mazi-project/guides/wiki/guestbook
+[interview]: https://github.com/mazi-project/guides/wiki/interview
+
