@@ -8,7 +8,7 @@
   * [Changing numbers of users][change_users]
   * [Command Line Administration][cmd_line]
   * [Fact Sheet][fact_sheet]
-  * [Application Icons][admin_icons]
+  * [Changing App Icons][admin_icons]
   * [Splash Page][splash_page]
 * Deployment
   * [Deployment Tips][deployment]
