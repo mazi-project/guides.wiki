@@ -14,9 +14,10 @@ The app for iPhone and more detailed documentation coming soon ...
 
 Detailed documentation for the MAZI Guestbook application is available here: https://github.com/mazi-project/guestbook/wiki/
 
-###
+### Etherpad
 
-### Etherpad tips
+Etherpad is a collaborative writing tool. Several MAZI users can log in to the same document (either individually, or at the same time) and write into the same document (known as a 'pad'). The basic installed etherpad comes with a number of formatting tools like many word processors. You can add further functionality by downloading additional plug-ins.
+## Etherpad tips
 
 **Standard usage:**
 
