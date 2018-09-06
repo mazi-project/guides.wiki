@@ -1,7 +1,7 @@
 In the following we include some additional tips from our experience using the pre-installed applications on the MAZI toolkit image, whose online demo version you can also try out by yourself here: http://demo.mazizone.eu:4567/index
 
 
-### Interview archive
+## Interview archive
 
 You can download the MAZI recorder app for Android from this link:
 https://github.com/lutzer/MaziRecorderAndroid/raw/master/MaziRecorder.apk
@@ -10,14 +10,14 @@ https://github.com/lutzer/MaziRecorderAndroid/raw/master/MaziRecorder.apk
 The app for iPhone and more detailed documentation coming soon ...
 
 
-### Guestbook
+## Guestbook
 
 Detailed documentation for the MAZI Guestbook application is available here: https://github.com/mazi-project/guestbook/wiki/
 
-### Etherpad
+## Etherpad
 
 Etherpad is a collaborative writing tool. Several MAZI users can log in to the same document (either individually, or at the same time) and write into the same document (known as a 'pad'). The basic installed etherpad comes with a number of formatting tools like many word processors. You can add further functionality by downloading additional plug-ins.
-## Etherpad tips
+### Etherpad tips
 
 **Standard usage:**
 
@@ -41,7 +41,7 @@ Etherpad works well when there is someone that "cleans" the text from time to ti
 
 
 
-### Nextcloud tips
+## Nextcloud tips
 
 **Standard usage:**
 
@@ -66,12 +66,12 @@ If you need to use the content uploaded to your shared nextcloud folder in other
 
 In order to **create new users** in Nextcloud, you have to be connected to the Internet or manually synchronize the time and date between the Raspberry and the Nextcloud application.
 
-### Framadate
+## Framadate
 
 Framadate, https://framadate.org/, is an open-source alternative to Doodle from Framasoft: https://framasoft.org/, and it is very straightforward to use.
 
 
-### Admin access to applications
+## Admin access to applications
 
 Etherpad: http://local.mazizone.eu:9001/admin/
 user: admin password: mazizone
