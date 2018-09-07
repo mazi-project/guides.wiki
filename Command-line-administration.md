@@ -73,7 +73,7 @@ After saving the file you should do:
 
 **Making a copy of the Raspberry Pi image**
 
-If you have done changes in your MAZI Zone and want to create an image out of it, follow the following instructions:
+If you have done changes in your MAZI Zone and want to create an image out of it, take out the SD card from your Raspberry Pi, connect it with your computer, and follow the following instructions:
 
 (In this example the SD card is located at /dev/mmcblk0 and linux (Debian Stretch) is used)
 
