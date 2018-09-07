@@ -15,24 +15,20 @@ First, remote login to your MAZIzone.
 
  The splash page is located at:
 
-`/etc/nodogsplash/htdocs/splash.html`
+`/root/portal/views/splash.erb`
 
-Any photos or images to be included in the splash page should be placed in: 
-
-`/etc/nodogsplash/htdocs/images/`
-
-The command to copy the splash.html file from/to your computer to/from the Raspberry Pi is the following:
+The command to copy the splash.erb file from/to your computer to/from the Raspberry Pi is the following:
 - from the Raspberry Pi to your computer: 
 
-`scp pi@10.0.0.1:/etc/nodogsplash/htdocs/splash.html ./`
+`scp pi@10.0.0.1:/root/portal/views/splash.erb ./`
 
 - from your computer back to the Raspberry Pi (when in the folder where the file is located):
 
-`scp ./splash.html pi@10.0.0.1:/home/pi/`
+`scp ./splash.erb pi@10.0.0.1:/home/pi/`
 
 **Note:** You can only copy files to the /home/pi directory, not to the final destination. Once you have copied over the files to the /home/pi directory, you should connect with ssh and move files, with root permissions, to the right directory.
 
-**Note:** When you update your MAZI Zone, the splash.html is replaced by the default one, so make sure to have a local copy before the update.
+**Note:** When you update your MAZI Zone, the splash.erb is replaced by the default one, so make sure to have a local copy before the update.
 
 ## Web based guide
 
