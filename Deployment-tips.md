@@ -20,13 +20,13 @@ For example, a typical question is "**Why is this MAZI Zone useful if Internet a
 
 So, if in the place where it will be deployed there is already Internet connectivity of good quality, one is faced with the decision whether the MAZI Zone should allow those connected to it to stay online (through the local Internet connection) or get them "off" the Internet when connected to the local network. 
 
-This is one of the first important decision of a MAZI Zone's admin: **Offline or dual mode**? 
+This is one of the first important decision of a MAZI Zone's admin: **Offline or online mode**? 
 
-**Offline mode** has the advantage that it does not require from users to type any URL in their browsers and it also highlights the power of the MAZI Zone to operate independently from the Internet. On the other hand, many people need to stay online and being disconnected when joining the MAZI Zone can be a strong disincentive to engage (and could feel "deceived" if this situation was not well communicated beforehand).
+**Offline mode**: many people need to stay online and being disconnected when joining the MAZI Zone can be a strong disincentive to engage (and could feel "deceived" if this situation was not well communicated beforehand).
 
-**Dual mode** has the advantage that it poses no restrictions and sometimes could offer even easier access to the Internet (e.g., without or with an easier password than the original one and better connectivity in locations that are far from the Internet source, in which case the MAZI Zone acts also as a "repeater"). Local applications are offered then as complementary, almost one click-away from the normal Internet services. However, this means that a suitable URL should be communicated in order for people to connect voluntarily to the MAZI Zone. In this case, it helps if this URL is a non-typical Internet URL, ideally one that resonates with the interests of the target audience.
+**Dual mode**: Local applications are offered as complementary, but it is important to communicate clearly the URL because after leaving the MAZI home page, users will not be automatically redirected to it and would need to type the URL to have access to the MAZI Zone. In this case, it helps if this URL is a non-typical Internet URL, ideally one that resonates with the interests of the target audience.
 
-In both offline and dual modes, a splash screen can be set so the first web page the user sees is an introduction to the MAZI zone and its purpose. This is similar to the kind of splash screen internet users see if they connect via a cafe or hotel's free wifi: they will often see some promotional material about the service, and click on an 'I agree' button (agreeing to terms of service) before connecting to the internet. The MAZI splash screen replicates this function, and allows you as an administrator to customise your introduction.
+In both offline and online modes, a splash screen can be set so the first web page the user sees is an introduction to the MAZI zone and its purpose. This is similar to the kind of splash screen internet users see if they connect via a cafe or hotel's free wifi: they will often see some promotional material about the service, and click on an 'I agree' button (agreeing to terms of service) before connecting to the internet. The MAZI splash screen replicates this function, and allows you as an administrator to customise your introduction.
 
 
 ### Visibility
