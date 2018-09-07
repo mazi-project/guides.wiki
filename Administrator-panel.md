@@ -23,7 +23,7 @@ When you connect for the first time to your MAZI Zone, and open a browser, you w
 
 * **Max upload size**: Your web server allows a maximum size of files to be uploaded, e.g., photos in wordpress blogs. You might need to increase the default size (2M) to fit your needs and available storage capacity.
 
-* **Internet Access**: Note that your MAZI Zone is initially configured at the offline mode. So, if there is **Internet access available** and you have already plugged in your Raspberry Pi an additional USB WiFi adaptor or an ethernet cable, you will need to go to the "Networking" menu and change the mode to "dual" (meaning both offline and Internet access) as described in more detail below.
+* **Internet Access**: Note that your MAZI Zone is initially configured at the offline mode. So, if there is **Internet access available** and you have already plugged in your Raspberry Pi an additional USB WiFi adaptor or an ethernet cable, you will need to go to the "Networking" menu and change the mode to "online" (meaning both offline and Internet access) as described in more detail below.
 
 
 
@@ -72,15 +72,13 @@ If you don't wish to have an application consuming unnecessarily resources you c
 
 ### Networking
 
-![](http://www.mazizone.eu/wp-content/uploads/2018/06/admin-networking-offline-dual-1024x575.jpg)
-
 The administrator can easily edit the settings of the access network, namely its name, or SSID, the channel and the password (if any) by clicking on the button "Edit".
 
 Additionally, can decide on the network mode:
 
 **offline** means that the Raspberry Pi does not offer Internet access. Only the MAZI portal is accessible and users will be automatically redirected to this page no matter which web site they try to access.
 
-**dual** means that the local MAZI portal is available as always (http://portal.mazizone.eu), but at the same time users have also normal access to the Internet. For this mode to work properly the Raspberry Pi should be connected to the Internet either through an Internet cable or through a USB WiFi adaptor. In the latter case a "**Connect to WiFi Network**" option will be made visible through which one can choose the corresponding Internet access point. Note that in this mode, users will not be redirected to the portal page and for this it is important to communicate its existence either on the SSID itself or through posters and other physical elements.
+**online** means that the local MAZI portal is available as always (http://portal.mazizone.eu), but at the same time users have also normal access to the Internet. For this mode to work properly the Raspberry Pi should be connected to the Internet either through an Internet cable or through a USB WiFi adaptor. In the latter case a "**Connect to WiFi Network**" option will be made visible through which one can choose the corresponding Internet access point. 
 
 **restricted** (not yet available): this option is similar to the dual one, but provides access to the Internet under conditions explained in a splash page, similarly to captive portals in airports, cafes, etc. 
 
