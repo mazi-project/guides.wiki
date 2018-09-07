@@ -71,3 +71,41 @@ After saving the file you should do:
 `service dnsmasq restart`
 
 
+**Making a copy of the Raspberry Pi image**
+
+If you have done changes in your MAZI Zone and want to create an image out of it, follow the following instructions:
+
+(In this example the SD card is located at /dev/mmcblk0 and linux (Debian Stretch) is used)
+
+1. Find the memory addresses of the partitions on the SD card:
+As root (or sudo) run:
+
+<pre>
+fdisk -l /dev/mmcblk0   (where "-l" stays for "list"). This will give somethink like:
+</pre>
+
+<pre>
+Disk /dev/mmcblk0: 14.9 GiB, 15931539456 bytes, 31116288 sectors
+Units: sectors of 1 * 512 = 512 bytes
+Sector size (logical/physical): 512 bytes / 512 bytes
+I/O size (minimum/optimal): 512 bytes / 512 bytes
+Disklabel type: dos
+Disk identifier: 0xb40738ab
+
+Device         Boot  Start      End  Sectors  Size Id Type
+/dev/mmcblk0p1        8192   137215   129024   63M  c W95 FAT32 (LBA)
+/dev/mmcblk0p2      137216 15564799 15427584  7.4G 83 Linux
+</pre>
+
+Important things to notice are the sector size which here is 512 byte, and the end sector of the last image, here is 15564799.
+
+2. copy the SD to the disk by typing:
+
+<pre>    
+dd if=/dev/mmcblk0 of=my_output_file.img bs=512 count=15564799
+</pre>
+
+This command reads "data duplicate (dd) input file (if) to output file (of) with block size (bs) of 512 byte and copy a number of blocks equal to "count"
+
+
+
