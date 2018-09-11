@@ -17,10 +17,10 @@ First, remote login to your MAZIzone.
 
 `/root/portal/views/splash.erb`
 
-The images or videos should be placed in the following directory:
+If you wish to include images or videos on the splash page, they should be placed in the following directory:
 `/home/pi/content/splash/images/`
 
-And referenced in the splash.erb file as:
+These images or videos should be referenced in the splash.erb file as (e.g.):
 `images/filename.jpg`
 
 The command to copy the splash.erb file from/to your computer to/from the Raspberry Pi is the following:
