@@ -14,11 +14,12 @@
   * [Deployment Tips][deployment]
   * [Stories][stories]
   * [Framings][framings]
-* [The MAZI Applications][apps]
+* [Applications][apps]
   * NextCloud [nextcloud]
   * Etherpad [etherpad]
   * Guestbook [guestbook]
   * Interview tool [interview]
+  * Manually installation [manual]
 * Hardware
   * [External OpenWRT Router][openwrt]
   * [Suggested Products][products]
@@ -61,4 +62,5 @@
 [etherpad]: https://github.com/mazi-project/guides/wiki/etherpad
 [guestbook]: https://github.com/mazi-project/guides/wiki/guestbook
 [interview]: https://github.com/mazi-project/guides/wiki/interview
+[manual]: https://github.com/mazi-project/guides/wiki/manual-apps
 
