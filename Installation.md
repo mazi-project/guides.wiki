@@ -10,11 +10,9 @@ It is really easy to install and deploy a MAZI Zone:
 
 4) Visit the admin page at **http://portal.mazizone.eu/admin** and configure your MAZI Zone as described here: https://github.com/mazi-project/guides/wiki/Administrator-panel
 
-5) Visit http://portal.mazizone.eu to check the local web page to which the people connected to your MAZI Zone will be automatically redirected, when in **"offline"** mode. In **"dual"** mode your users will be automatically connected to the Internet and have to type themselves the address, URL, of the local network (it would help to put a poster to inform them about the existence of a local network). The default URL is "portal.mazizone.eu", but you can change this in the "Networking" page of the admin panel.
+5) Visit http://portal.mazizone.eu to check the local web page to which the people connected to your MAZI Zone will be automatically redirected after you click "Enter" in the splash page of the captive portal. By default the MAZI Zone is set to "offline" mode but if you connect your Raspberry Pi to the Internet (either with the ethernet cable or a second WiFi dongle) you can choose also to offer Internet access by setting the MAZI Zone to "online" model. The default URL is "portal.mazizone.eu", but you can change this in the "Networking" page of the admin panel.
 
-6) Perform two important administration actions (i.e., change of password and memory expansion) through a terminal or direct access to the Raspberry Pi as described here: https://github.com/mazi-project/guides/wiki/Command-line-administration
-
-More detailed guidelines of the installation and configuration process are available also here: 
+Simple guidelines for the installation and configuration process are available also here: 
 http://www.mazizone.eu/toolkit_guidelines/
 
 ### Online version
