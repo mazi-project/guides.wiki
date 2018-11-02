@@ -25,6 +25,7 @@
   * [Suggested Products][products]
 * Software updates
   * [Updating a MAZIzone][path]
+  * [From v2.6 to v3][v26tov3]
   * [Version History][version]
 * [Troubleshooting][trouble]
 * [Contributing][contributing]
@@ -63,4 +64,5 @@
 [guestbook]: https://github.com/mazi-project/guides/wiki/guestbook
 [interview]: https://github.com/mazi-project/guides/wiki/interview
 [manual]: https://github.com/mazi-project/guides/wiki/Manual-installation-of-applications
+[v26tov3]: 
 
