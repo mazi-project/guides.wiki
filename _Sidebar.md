@@ -64,5 +64,5 @@
 [guestbook]: https://github.com/mazi-project/guides/wiki/guestbook
 [interview]: https://github.com/mazi-project/guides/wiki/interview
 [manual]: https://github.com/mazi-project/guides/wiki/Manual-installation-of-applications
-[v26tov3]: 
+[v26tov3]: https://github.com/mazi-project/guides/wiki/From-v2.6-to-v.3
 
