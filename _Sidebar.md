@@ -72,4 +72,6 @@
 [engagement]: https://github.com/mazi-project/guides/wiki/engagement
 [learning]: https://github.com/mazi-project/guides/wiki/learning
 [facilitation]: https://github.com/mazi-project/guides/wiki/facilitation
+[governance]: https://github.com/mazi-project/guides/wiki/governance
+[sustainability]: https://github.com/mazi-project/guides/wiki/sustainability
 
