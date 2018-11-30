@@ -14,6 +14,10 @@
   * [Deployment Tips][deployment]
   * [Stories][stories]
   * [Framings][framings]
+* [Processes][processes]
+  * [Engagement] [engagement]
+  * [Learnind] [learning]
+  * [Facilitation] [facilitation]
 * [Applications][apps]
   * NextCloud [nextcloud]
   * Etherpad [etherpad]
@@ -30,7 +34,6 @@
 * [Troubleshooting][trouble]
 * [Contributing][contributing]
 * [MAZI Glossary][glossary]
-* [Processes][processes]
 * [Funding][funding]
 * [FAQ][faq]
 * [Material][material]
@@ -65,4 +68,7 @@
 [interview]: https://github.com/mazi-project/guides/wiki/interview
 [manual]: https://github.com/mazi-project/guides/wiki/Manual-installation-of-applications
 [v26tov3]: https://github.com/mazi-project/guides/wiki/From-v2.6-to-v.3
+[engagement]: https://github.com/mazi-project/guides/wiki/engagement
+[learning]: https://github.com/mazi-project/guides/wiki/learning
+[facilitation]: https://github.com/mazi-project/guides/wiki/facilitation
 
