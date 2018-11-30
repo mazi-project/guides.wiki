@@ -16,7 +16,7 @@
   * [Framings][framings]
 * [Processes][processes]
   * [Engagement] [engagement]
-  * [Learnind] [learning]
+  * [Learning] [learning]
   * [Facilitation] [facilitation]
 * [Applications][apps]
   * NextCloud [nextcloud]
