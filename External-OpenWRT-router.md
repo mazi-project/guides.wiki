@@ -1,6 +1,6 @@
 Since v.2 it is very easy to connect your MAZI Zone to an external router running OpenWRT with an ethernet cable and use this router as the Access Point (AP) of your MAZI Zone instead of the Raspberry Pi's internal WiFi antenna. This will allow you to increase the performance of your access network, and also expand its coverage.
 
-For this you will need [this OpenWRT backup file](http://www.mazizone.eu/wp-content/uploads/2017/11/OpenWrt-mr3020.tar.gz), which will transform an OpenWRT Router (this is tried fow now with the TP-link mr-3020) to an Access Point (AP) for a raspberry pi board.
+For this you will need [this OpenWRT backup file](http://www.mazizone.eu/wp-content/uploads/2017/11/OpenWrt-mr3020.tar.gz), which will transform an OpenWRT Router (this is **tried for now only with the TP-link mr-3020**) to an Access Point (AP) for a raspberry pi board.
 
 **ATTENTION: the latest model of TP-link MR3020 V3 is not compatible with OpenWRT! Please check the OpenWRT page for compatible routers and be patient until we update this page with more information on how the different models are supported by the MAZI toolkit.**
 
