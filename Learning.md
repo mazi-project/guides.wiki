@@ -7,4 +7,4 @@ Remember that learning about technology might not be the primary motivation for 
 
 ## Work together to generate customised guides
 
-The MAZI community guides are a good starting point but you may need to work with a community group to help generate a guide that is personalised for their context or expertise. Consider creating these in alternative formats (e.g. as paper guides), and where possible ensure these are copied onto their MAZIzone so available offline.
+The MAZI community guides are a good starting point but you may need to work with a community group to help generate a guide that is personalised for their context or expertise. Consider creating these in alternative formats (e.g. as paper guides), and where possible ensure these are copied onto their MAZIzone so available offline. For example, in Creeknet, we created a paper guide for a musician to help him to step therough the stages of uploading his own content (http://www.soulchip.co.uk/training-mr-luck/)
