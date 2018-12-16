@@ -5,7 +5,6 @@
   * [Quick Installation Guide][install]
 * Administration
   * [Admin Panel][adminpanel]
-  * [Changing numbers of users][change_users]
   * [Command Line Administration][cmd_line]
   * [Fact Sheet][fact_sheet]
   * [Changing App Icons][admin_icons]
