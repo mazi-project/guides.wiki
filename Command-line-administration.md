@@ -102,14 +102,17 @@ By default, 190 users can be enabled to connect to the MAZIzone: DHCP issues thi
 
 There are two ways to overcome this problem
 
-    Extend number of leases so more people can connect: you can extend the number to 240
-    Reduce the time period of the leases so some are released and can be reused (e.g. to 2 hours)
+1. Extend number of leases so more people can connect: you can extend the number to 240
+1. Reduce the time period of the leases so some are released and can be reused (e.g. to 2 hours)
 
-To make these changes, you need to SSH into the command line of the MAZIzone using a program like putty. Default settings: login in to 10.0.0.1, username pi, password mazizone
+To make these changes, you need to SSH into the command line of the MAZIzone using a program like putty. 
+Default settings: login in to 10.0.0.1, username pi, password mazizone
 
-Change directory to the configuration file directory cd /etc/
+Change directory to the configuration file directory
+cd /etc/
 
-Open the configuration file (dnsmasq.conf) and make the changes sudo nano dnsmasq.conf
+Open the configuration file (dnsmasq.conf) and make the changes
+sudo nano dnsmasq.conf
 
 Line 15 notes: dhcp-range=10.0.0.10,10.0.0.200,255.255.255.0,12h
 
@@ -117,8 +120,6 @@ Line 15 notes: dhcp-range=10.0.0.10,10.0.0.200,255.255.255.0,12h
 
 (2) To change the lease time length, in Line 15, change "12h" (12 hours) to the number of hours you wish the leases to be held for. If you think people will only engage with the MAZIzone for a short period of time, you could change this to "2h" for example. Change this number, and save the file (Ctrl O to write the change, Ctrl X to exit the file).
 
-To change the max. number of clients that can connect in a certain duration you can change the file:
-`/etc/dnsmasq.conf`
 
 
 After saving the file you should do: 
