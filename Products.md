@@ -8,6 +8,8 @@ _Figure 1: A typical shopping list for your first MAZI Zone_
 
 ### Raspberry Pi
 
+Raspberry Pi 3 B+: https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/
+
 Raspberry Pi 3: https://www.raspberrypi.org/products/raspberry-pi-3-model-b/
 
 Raspberry Pi Zero : https://www.raspberrypi.org/products/pi-zero/
