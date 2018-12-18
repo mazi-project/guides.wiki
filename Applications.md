@@ -9,7 +9,7 @@ Following the links below you can read some tips for users and administrators [a
 And these are two custom applications made by UdK's Design Research Lab:
 
 * [Guestbook](guestbook)
-* [Interview Archive] (interview)
+* [Interview Archive](interview)
 
 But perhaps the best way to explore these applications is to try them out on our [Online demo server](http://demo.mazizone.eu:4567/index)
 
