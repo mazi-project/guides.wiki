@@ -22,7 +22,8 @@
   * [Nextcloud]
   * [Etherpad]
   * [Guestbook]
-  * [Interview tool][interview]
+  * [Interview archive][interview]
+  * [Framadate]
   * [Manual installation][manual]
 * Hardware
   * [External OpenWRT Router][openwrt]
