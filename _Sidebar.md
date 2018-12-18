@@ -65,7 +65,7 @@
 [etherpad]: https://github.com/mazi-project/guides/wiki/etherpad
 [guestbook]: https://github.com/mazi-project/guides/wiki/guestbook
 [framadate]: https://github.com/mazi-project/guides/wiki/framadate
-[interview]: https://github.com/mazi-project/guides/wiki/interview
+[interview]: https://github.com/mazi-project/guides/wiki/interview-archive
 [manual]: https://github.com/mazi-project/guides/wiki/Manual-installation-of-applications
 [v26tov3]: https://github.com/mazi-project/guides/wiki/From-v2.6-to-v.3
 [engagement]: https://github.com/mazi-project/guides/wiki/engagement
