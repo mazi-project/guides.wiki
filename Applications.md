@@ -13,7 +13,7 @@ And these are two custom applications made by UdK's Design Research Lab:
 
 But perhaps the best way to explore these applications is to try them out on our [Online demo server](http://demo.mazizone.eu:4567/index)
 
-You can also explore a wide variety of free software applications that you can manually install, repositories like [Framasoft](http://framasoft.org) or [Yunohost](http://yunohost.org)
+You can also explore a wide variety of free software applications that [you can manually install](Manual-installation-of-applications), repositories like [Framasoft](http://framasoft.org) or [Yunohost](http://yunohost.org)
 
 
 ## Admin access to applications
