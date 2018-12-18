@@ -3,15 +3,17 @@ The MAZI toolkit comes with a set of pre-installed applications, chosen for thei
 Following the links below you can read some tips for users and administrators [and feel free to add your own]:
 
 * [NextCloud](nextcloud)
-* [Etherpad]
-* [Framadate]
+* [Etherpad](etherpad)
+* [Framadate](framadate)
 
 And these are two custom applications made by UdK's Design Research Lab:
 
-* [Guestbook]
-* [Interview Archive] [Interview]
+* [Guestbook](guestbook)
+* [Interview Archive] (interview)
 
 But perhaps the best way to explore these applications is to try them out on our [Online demo server](http://demo.mazizone.eu:4567/index)
+
+You can also explore a wide variety of free software applications that you can manually install, repositories like [Framasoft](http://framasoft.org) or [Yunohost](http://yunohost.org)
 
 
 ## Admin access to applications
