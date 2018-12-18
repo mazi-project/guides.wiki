@@ -2,7 +2,7 @@ The MAZI toolkit comes with a set of pre-installed applications, chosen for thei
 
 Following the links below you can read some tips for users and administrators [and feel free to add your own]:
 
-* [NextCloud]
+* [NextCloud](nextcloud)
 * [Etherpad]
 * [Framadate]
 
