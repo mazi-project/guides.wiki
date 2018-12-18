@@ -1,4 +1,17 @@
-In the following we include some additional tips from our experience using the pre-installed applications on the MAZI toolkit image. You can try these on our online demo version here: http://demo.mazizone.eu:4567/index
+The MAZI toolkit comes with a set of pre-installed applications, chosen for their wide usage and good level of usability.
+
+Following the links below you can read some tips for users and administrators [and feel free to add your own]:
+
+* [NextCloud]
+* [Etherpad]
+* [Framadate]
+
+And these are two custom applications made by UdK's Design Research Lab:
+
+* [Guestbook]
+* [Interview Archive] [Interview]
+
+But perhaps the best way to explore these applications is to try them out on our [Online demo server](http://demo.mazizone.eu:4567/index)
 
 
 ## Admin access to applications
