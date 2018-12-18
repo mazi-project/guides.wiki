@@ -1,0 +1,1 @@
+Framadate, https://framadate.org/, is an open-source alternative to Doodle from Framasoft: https://framasoft.org/, and it is very straightforward to use.
