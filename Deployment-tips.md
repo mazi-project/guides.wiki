@@ -24,7 +24,7 @@ This is one of the first important decision of a MAZI Zone's admin: **Offline or
 
 **Offline mode**: many people need to stay online and being disconnected when joining the MAZI Zone can be a strong disincentive to engage (and could feel "deceived" if this situation was not well communicated beforehand).
 
-**Dual mode**: Local applications are offered as complementary, but it is important to communicate clearly the URL because after leaving the MAZI home page, users will not be automatically redirected to it and would need to type the URL to have access to the MAZI Zone. In this case, it helps if this URL is a non-typical Internet URL, ideally one that resonates with the interests of the target audience.
+**Online mode**: Local applications are offered as complementary, but it is important to communicate clearly the URL because after leaving the MAZI home page, users will not be automatically redirected to it and would need to type the URL to have access to the MAZI Zone. In this case, it helps if this URL is a non-typical Internet URL, ideally one that resonates with the interests of the target audience.
 
 In both offline and online modes, a splash screen can be set so the first web page the user sees is an introduction to the MAZI zone and its purpose. This is similar to the kind of splash screen internet users see if they connect via a cafe or hotel's free wifi: they will often see some promotional material about the service, and click on an 'I agree' button (agreeing to terms of service) before connecting to the internet. The MAZI splash screen replicates this function, and allows you as an administrator to customise your introduction.
 
