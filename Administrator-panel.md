@@ -13,6 +13,7 @@ When you connect for the first time to your MAZI Zone, and open a browser, you w
 * Set the administrator password (Note: **"current password"** is **"1234"**)
 * Set the correct date/time
 * Set the network name (SSID) of your MAZI zone
+* Set (optional) basic info for your MAZI Zone (to be used by the [Monitoring](Monitoring) feature)
 
 
 ### First tasks
