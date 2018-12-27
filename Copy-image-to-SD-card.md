@@ -37,11 +37,8 @@ Replacing sdd1 with whatever your SD card's device name is (including the partit
 
 5.In the terminal, write the image to the card with the command below, making sure you replace the input file **if=** argument with the path to your .img file, and the /dev/sdd in the output file **of=** argument with the right device name. This is very important, as you will lose all data on the hard drive if you provide the wrong device name. Make sure the device name is the name of the whole SD card as described above, not just a partition of it. For example, **sdd**, not **sdds1** or **sddp1**, and **mmcblk0**, not **mmcblk0p1**
    
-> sudo dd bs=4M if=2016-05-27-raspbian-jessie.img of=/dev/sdd
+> sudo dd bs=4M if=2016-05-27-raspbian-jessie.img of=/dev/sdd status=progress
 
-6.The **dd** command does not give any information of its progress and so may appear to have frozen.To see the progress of the copy operation you can run in another terminal
-
-> sudo pkill -USR1 -n -x dd
 
 
 **For Windows**
