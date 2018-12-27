@@ -9,6 +9,7 @@
   * [Fact Sheet][fact_sheet]
   * [Changing App Icons][admin_icons]
   * [Splash Page][splash_page]
+  * [Passwords][passwords]
 * Deployment
   * [Deployment Tips][deployment]
   * [Stories][stories]
@@ -73,4 +74,4 @@
 [facilitation]: https://github.com/mazi-project/guides/wiki/facilitation
 [governance]: https://github.com/mazi-project/guides/wiki/governance
 [sustainability]: https://github.com/mazi-project/guides/wiki/sustainability
-
+[passwords]: https://github.com/mazi-project/guides/wiki/passwords
