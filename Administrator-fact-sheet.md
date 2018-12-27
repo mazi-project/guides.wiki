@@ -10,7 +10,7 @@ This is some important information that an admin of a MAZI Zone needs to keep in
 **Note:** In addition to the above **custom URLs** of your MAZI Zone, which you can change at the "Networking" menu of the admin panel, there is a fixed URL, http://local.mazizone.eu, that is always available and can be used to access your services if you forget the custom URL. There is only one difference in the case of the admin panel for which the fixed URL is http://local.mazizone.eu:4567/admin
 
 ### Important passwords
-* Admin portal username/password: mazi_admin/mazizone (to change: admin panel menu "Admin->Settings")
+* Admin portal username/password: mazi_admin/mazizone (to change: admin panel menu "**Admin->Password**")
 * ssh password for "pi" user: mazizone (to change: command "passwd")
 * wifi password: (no password by default)
 * etherpad: admin/mazizone (to change: http://portal.mazizone.eu:9001/admin/settings)
