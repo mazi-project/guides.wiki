@@ -1,12 +1,11 @@
-In this wiki, you can find the main documentation and guidelines for different parts of the toolkit (and more are available on the menu on the right):
+In this wiki, you can find the main documentation and guidelines for different parts of the MAZI toolkit (and more are available on the menu on the right):
 
-The github repository also includes the code for the detailed technical guides for installing the MAZI toolkit from scratch, starting from a Raspbian image. The **guide for experts** is available online here: http://nitlab.inf.uth.gr/mazi-guides/
+The github repository also includes the code for the detailed technical guides for installing the MAZI toolkit from scratch, starting from a Raspbian image. The **guide for experts** is available online here: http://nitlab.inf.uth.gr/mazi-guides/ 
 
-_Latest version of MAZI toolkit: [v3.0](https://github.com/mazi-project/guides/wiki/Version-History)_
+_Latest version of MAZI toolkit: [v3.01](https://github.com/mazi-project/guides/wiki/Version-History)_
 
 * [Quick installation guidelines](https://github.com/mazi-project/guides/wiki/Installation)
 * [Administrator panel](https://github.com/mazi-project/guides/wiki/Administrator-panel)
-* [Version History](https://github.com/mazi-project/guides/wiki/Version-History)
 * [List of suggested (or tried) products](https://github.com/mazi-project/guides/wiki/Products)
 * [General deployment tips](https://github.com/mazi-project/guides/wiki/Deployment-tips)
 * [Tips for pre-installed applications](https://github.com/mazi-project/guides/wiki/Applications)
