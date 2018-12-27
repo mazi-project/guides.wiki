@@ -15,6 +15,9 @@
 As soon as the process is finished mount the SD card on the Raspberry Pi and turn it on.
 
 
+***
+
+
 **For Linux**
 
 Please note that the use of the dd tool can overwrite any partition of your machine. If you specify the wrong device in the instructions below, you could delete your primary Linux partition. Please be careful.
@@ -40,6 +43,8 @@ Replacing sdd1 with whatever your SD card's device name is (including the partit
 > sudo dd bs=4M if=2016-05-27-raspbian-jessie.img of=/dev/sdd status=progress
 
 
+
+***
 
 **For Windows**
 
