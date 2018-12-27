@@ -6,9 +6,9 @@ It is really easy to install and deploy a MAZI Zone:
 
 2) **[Download](http://nitlab.inf.uth.gr/mazi-img/mazizone-latest.zip)** the latest MAZI toolkit image (**ATTENTION**: MAZI toolkit [versions](Version-history) **earlier than v3** are not compatible with the B+ model) and unzip it, and [copy it to your MicroSD card](https://github.com/mazi-project/guides/wiki/Copy-image-to-SD-card).
 
-3) Put the MicroSD card (and optionally the USB WiFi adaptor) in your Raspberry Pi, plug it, connect with your device to the network name or SSID, **"mazizone"**, open any browser, go to http://portal.mazizone.eu/ if not automatically redirected, and follow the initialization steps (setting of the administrator's, mazi_admin, password; the WiFi name, SSID; and correct time).
+3) Put the MicroSD card (and optionally the USB WiFi adaptor) in your Raspberry Pi, plug it, connect with your device to the network name or SSID, **"mazizone"**, open any browser, go to http://portal.mazizone.eu/ if not automatically redirected, and follow the initialization steps (setting of the administrator's, **mazi_admin**, password; the WiFi name; correct time; and optionally some basic info of your MAZIZone).
 
-4) Visit the admin page at **http://portal.mazizone.eu/admin** and configure your MAZI Zone as described here: https://github.com/mazi-project/guides/wiki/Administrator-panel
+4) Visit the admin page at **http://portal.mazizone.eu/admin** and configure your MAZIZone as described here: https://github.com/mazi-project/guides/wiki/Administrator-panel
 
 5) Visit http://portal.mazizone.eu to check the local web page to which the people connected to your MAZI Zone will be automatically redirected after you click "Enter" in the splash page of the captive portal. By default the MAZI Zone is set to "offline" mode but if you connect your Raspberry Pi to the Internet (either with the ethernet cable or a second WiFi dongle) you can choose also to offer Internet access by setting the MAZI Zone to "online" model. The default URL is "portal.mazizone.eu", but you can change this in the "Networking" page of the admin panel.
 
