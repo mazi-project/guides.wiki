@@ -111,6 +111,7 @@ This is a new feature of the MAZI toolkit (v.2) which enables you to store data 
 
 If you activate the monitoring of data (see below), the data will be sent to the selected server. If you have not installed your own server (see here how to do this), you can send your monitoring data to MAZI's demo server: http://demo.mazizone.eu. You can see a map with all MAZI zones that send their data to a specific server in the following URL: http://demo.mazizone.eu:4567/index_devices_map (if you replace demo.mazizone.eu with the URL of that server you will see the set of MAZI Zones that send monitoring data to the corresponding server).
 
+![Monitoring panel](http://www.mazizone.eu/wp-content/uploads/2018/12/mazi-admin-monitoring-1024x534.png)
 
 ### Notifications
 
