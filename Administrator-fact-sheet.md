@@ -19,7 +19,7 @@ This is some important information that an admin of a MAZI Zone needs to keep in
 * guestbook: admin/mazizone
 * interview archive: admin/mazizone
 
-More detailed guidelines for password management are [here](passwords)
+More detailed guidelines for password management are [here](Changing-system-and-applications'-passwords)
 
 ### System architecture
 
