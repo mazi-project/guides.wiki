@@ -22,7 +22,7 @@ For this scenario, again NextCloud and Etherpad are the most appropriate applica
 
 
 
-### Guest book
+### Guestbook
 
 A MAZI zone could be permanently attached to a specific place and play the role of a digital guestbook, which could be even complemented with a physical one (a real guestbook). You could also print out a few previous postings from the „digital space“ for stimulating participation. This will allow your guests to share their impressions from visiting the place and collectively build its digital identity.
 
@@ -30,7 +30,7 @@ You can install a guestbook at your house, your restaurant, or your museum, if y
 
 For such a framing you could enable only the MAZI's Guestbook application, http://demo.mazizone.eu:8081/, and make this the main page of your portal.
 
-
+![A Guestbook MAZI Zone at Zurich's Parkplatz](http://www.mazizone.eu/wp-content/uploads/2018/12/20180908_193740_2.jpg)
 
 ### Contact
 
@@ -40,4 +40,13 @@ The "contact" framing refers to people that live next to each other for years, t
 A MAZI Zone accessible only from people in close distance can help bridge this gap without strong commitments. For example, a simple etherpad document could be used as a fully anonymous communication channel allowing for free expression and playful interactions.
 
 You can become the facilitator of such communications in your block of apartments by preparing a nice poster placed in the entrance of the building inviting everyone to join and share small parts of their private life, the language they speak, the food they eat, thoughts and feelings. If you are a new resident this might be a nice way to introduce yourself!
+
+
+### Hybrid space
+
+A very interesting framing that 
+
+
+
+### Digital graffiti 
 
