@@ -5,8 +5,7 @@ Different ways to conceptualize and present your MAZI Zone (feel free to share y
 
 In a conference or a workshop, people that would select an appropriately chosen SSID of the local MAZI Zone would be immediately part of a hybrid community whose members are de facto in the same place. Using applications such as NextCloud and Etherpad they can carry out collaborative tasks with high speeds and easy access.        
 
-Note that Internet-based platforms, like Dropbox, have certain “objective” drawbacks for this scenario. First, everyone should have registered, or register ad-hoc, to the selected service, which excludes those that do not wish to do so; certain platforms have undesirable privacy, copyright or pricing policies for some, and others are reluctant to create yet another account on their colleague's favorite platform just to share a few files. Such people might need to be unnecessarily excluded or forced to subscribe to a service they do not approve. Moreover, the network connectivity offered by a local WiFi network is always faster in both directions (download and upload) and more        
-private than the corresponding Internet connection, which might be a rather important feature for large, and/or private, files.        
+Note that Internet-based platforms, like Dropbox, have certain “objective” drawbacks for this scenario. First, everyone should have registered, or register ad-hoc, to the selected service, which excludes those that do not wish to do so; certain platforms have undesirable privacy, copyright or pricing policies for some, and others are reluctant to create yet another account on their colleague's favorite platform just to share a few files. Such people might need to be unnecessarily excluded or forced to subscribe to a service they do not approve. Moreover, the network connectivity offered by a local WiFi network is always faster in both directions (download and upload) and more private than the corresponding Internet connection, which might be a rather important feature for large, and/or private, files.        
 
 And even if the common assumption is that Internet connectivity is not generally an issue, in reality, most of us have experienced connectivity problems in the most unexpected situations (e.g., visiting an institution with strict access policy, or a crowded place with a saturated Internet connection) that have forced us to share our
 slides through passing USB sticks over the table, eventually failing to leave the room with all the relevant content in our computers.        
@@ -14,7 +13,7 @@ slides through passing USB sticks over the table, eventually failing to leave th
 
 ### Party zone
 
-The "party zone" or any gathering with friends at home is a very simple and very useful framing that could be used as an "entry point" to the idea of a MAZI zone. Here is an example of a typical scenario: You organize a gathering in your place (or there is one at your friend's house). Since there is a password for your WiFi connection you should either let your guests know about the password (some will not see the signs, will ask you, they will not type it correctly,         etc.) Instead, you could just plug in your "dual mode" Raspberry Pi, which is already configured to be connected to your (or your friend's) WiFi router, offering your Internet connection without the need for a password. 
+The "party zone" or any gathering with friends at home is a very simple and very useful framing that could be used as an "entry point" to the idea of a MAZI zone. Here is an example of a typical scenario: You organize a gathering in your place (or there is one at your friend's house). Since there is a password for your WiFi connection you should either let your guests know about the password (some will not see the signs, will ask you, they will not type it correctly, etc.) Instead, you could just plug in your "online mode" Raspberry Pi, which is already configured to be connected to your (or your friend's) WiFi router, offering your Internet connection without the need for a password. 
 
 In addition, your guests can type the URL of the local network, e.g., http://party.zone, (ideally part of the SSID to make it easy to memorize). There they can share photos taken during the event but also older photos with the people in the room. You could even have a projector showing all these photos on the wall in real time.
 
@@ -44,9 +43,10 @@ You can become the facilitator of such communications in your block of apartment
 
 ### Hybrid space
 
-A very interesting framing that 
+One of the most important limitations but also novelties of a MAZIZone is that it is constrained in space. So, when it makes sense a MAZIZone could be framed as a digital space overlaying a physical one. In other words, the emphasis could be on the space that a MAZIZone is installed.
 
 
 
 ### Digital graffiti 
 
+A MAZIZone could be imagined as a way to bring attention to a specific "message", a piece of digital information. For example, activist groups have used the MAZI toolkit to support campaigns of different sorts. Using a clever SSID or complementing your MAZIZone with a physical object is critical in this case.
