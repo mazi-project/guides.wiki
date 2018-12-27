@@ -117,3 +117,4 @@ If you activate the monitoring of data (see below), the data will be sent to the
 
 As administrator of a MAZI Zone you have the option to send notifications to all connected people. You can even create templates of different types of notifications and activate/deactivate them.
 
+![Notifications panel](http://www.mazizone.eu/wp-content/uploads/2018/12/mazi-admin-notifications.png)
