@@ -40,6 +40,14 @@ The command to copy the splash.erb file from/to your computer to/from the Raspbe
 
 We are preparing a page that will allow administrators to customize this splash page, and you can follow the link above to the nodogsplash project for further information.
 
-## * Exceptions where some devices don't pick up the splash page
-- in MAC laptops the splash page appears in a limited browser that needs to be closed. See https://github.com/mazi-project/portal/issues/90
-- when offline, some android phones do not pick up automatically the splash page
+
+## Splash page behaviour in different devices
+
+Unfortunately, different devices behave differently in treating a captive portal's splash page, and this behaviour changes over time through updates of both the devices software but also of the nodogsplash (and other) frameworks.
+
+Here are some tips that could help you make the best administrative decisions and communicate best the expected behaviour to your users:
+- Many operating systems are using a special, limited, browser to show the splash page, which needs to be closed for a good user experience. Then a proper browser needs to be opened and the local URL to be manually entered. We are working to communicate this better in future versions of the toolkit. See https://github.com/mazi-project/portal/issues/158
+
+- The splash page behaviour is in most cases much better when the MAZI Zone is online. 
+
+- The worst behaviour appears when you have set a MAZIZone to "online" mode without it being actually connected to the Internet. For this, you are not allowed to set the online mode when your MAZIZone is not connected, but if this happens afterwards you could enter this undesirable mode of operation. See https://github.com/mazi-project/portal/issues/150
