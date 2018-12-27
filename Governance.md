@@ -11,8 +11,22 @@ This is not at all obvious and it is a process that can start only after the Eng
 
 Share with your users the data collected by the MAZI Zone to make them aware of what type of knowledge is created. This will help form an idea and eventually an opinion about the management of their data.
 
+Various types of warnings and messages, both online and offline, could be also used to slowly train the users of your MAZIZone to be curious and informed about what happens "behind the scenes" when they use a digital platform. However, this needs to be done with measure in order not to interfere with the standard operation of the system.
+
 ## Decision making processes
 
-Organize workshops that will allow the users of a toolkit to raise their opinion regarding important choices, like the "Monitoring" feature. Do they agree that this type of information should be stored and/or shared with an external servier?
+Organize workshops that will allow the users of a toolkit to raise their opinion regarding important choices, like the "Monitoring" feature. Do they agree that this type of information should be stored and/or shared with an external service?
 
+More specifically, these are some important aspects of a MAZIZone's configuration and operation that could be subject to decision making:
 
+### Data collection
+
+What type of private information is stored and how it is treated.
+
+### Data exposure
+
+Who has access and under which conditions to the different parts of information stored (or could be inferred)
+
+### Appearance
+
+In many cases visual elements of your MAZIZone will contribute to the collective identity of the space where it is installed. It will help to ask those represented about their opinion about such choices.
