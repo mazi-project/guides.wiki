@@ -79,9 +79,9 @@ D-Link DWA-171 802.11a/b/g/n/ac: http://www.dlink.com/uk/en/products/dwa-171-wir
 
 TP Link TL-MR3020: http://www.tp-link.com/sa/products/details/cat-14_TL-MR3020.html
 
-(Any router with [OpenWRT](https://wiki.openwrt.org/toh/start) installed should work. Please add models that you have tried successfully in this list)
+Note: OpenWRT does not work with TL-MR3020 V3! See https://github.com/mazi-project/guides/issues/17
 
-(See [here](https://github.com/mazi-project/guides/wiki/External-OpenWRT-router) on how to connect an external wireless router to your Raspberry Pi and use it as the Access Point of your MAZI zone)
+This feature is still under development. See [here](https://github.com/mazi-project/guides/wiki/External-OpenWRT-router) on how to connect an external wireless router to your Raspberry Pi and use it as the Access Point of your MAZI zone.
 
 ### External Battery
 
