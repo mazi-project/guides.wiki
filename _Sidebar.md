@@ -35,6 +35,7 @@
   * [Version History][version]
 * [Troubleshooting][trouble]
 * [Contributing][contributing]
+  * [Translation][translation]
 * [MAZI Glossary][glossary]
 * [FAQ][faq]
 * [Material][material]
@@ -75,3 +76,4 @@
 [governance]: https://github.com/mazi-project/guides/wiki/governance
 [sustainability]: https://github.com/mazi-project/guides/wiki/sustainability
 [passwords]: https://github.com/mazi-project/guides/wiki/Changing-system-and-applications'-passwords
+[translation]: https://github.com/mazi-project/guides/wiki/Translation
