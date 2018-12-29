@@ -2,6 +2,8 @@ If you would like to use free software applications that are not pre-installed i
 
 In the "Applications" menu, at the end of the page there is a "+" button that allows you to add in the interface a manually (through ssh) installed up. Then you can add one or more instances of this application, as with the pre-installed ones (your new application's name will appear in the list of applications available for adding an instance).
 
+## Useful applications
+
 Examples of useful applications that you could consider manually installing:
 
 - H5AI (a light folder browser as an alternative to NextCloud): https://github.com/lrsjng/h5ai & https://larsjung.de/h5ai/demo/
@@ -11,3 +13,15 @@ Examples of useful applications that you could consider manually installing:
 - Monitoring: http://www.webalizer.org/
 
 [Feel free to add your own suggested application]
+
+
+## Advanced features
+
+If you have the appropriate technical skills you can think of creating appropriate "frameworks" in which the different applications are presented.
+
+A very flexible tool that you can use to improve the user experience in your MAZI Zone is the so-called "iframe". An iframe allows to place a whole application inside a wider page. This helps to provide "context". For example, in the Figure below an etherpad application was placed on the top of a background image to pass the message that people should type in the Etherpad what they imagine that people in the depicted demonstration wanted to say.
+
+
+![Etherpad in an iframe](http://www.mazizone.eu/wp-content/uploads/2018/12/talk-belgrade-splash-page.png)
+
+Figure: An Etherpad application with a background image as the splash page
