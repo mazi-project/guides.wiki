@@ -8,3 +8,7 @@ Remember that learning about technology might not be the primary motivation for 
 ## Work together to generate customised guides
 
 The MAZI community guides are a good starting point but you may need to work with a community group to help generate a guide that is personalised for their context or expertise. Consider creating these in alternative formats (e.g. as paper guides), and where possible ensure these are copied onto their MAZIzone so available offline. For example, in Creeknet, we created a paper guide for a musician to help him to step therough the stages of uploading his own content (http://www.soulchip.co.uk/training-mr-luck/)
+
+## Creating participatory learning processes
+
+The best way to learn is to contribute to the learning process itself. The [Openki platform][http://about.openki.net] is an example of a platform that facilitates grassroots learning processes. A course on the MAZI toolkit has been already [running in Zurich](https://openki.net/course/uEGBuQRvcGq25w7ep/the-organic-internet-build-your-own-local-network). 
