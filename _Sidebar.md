@@ -7,7 +7,6 @@
   * [Admin Panel][adminpanel]
   * [Command Line Administration][cmd_line]
   * [Fact Sheet][fact_sheet]
-  * [Changing App Icons][admin_icons]
   * [Splash Page][splash_page]
   * [Passwords][passwords]
   * [Monitoring][monitoring]
