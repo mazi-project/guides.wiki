@@ -11,4 +11,4 @@ The MAZI community guides are a good starting point but you may need to work wit
 
 ## Creating participatory learning processes
 
-The best way to learn is to contribute to the learning process itself. The [Openki platform][http://about.openki.net] is an example of a platform that facilitates grassroots learning processes. A course on the MAZI toolkit has been already [running in Zurich](https://openki.net/course/uEGBuQRvcGq25w7ep/the-organic-internet-build-your-own-local-network). 
+The best way to learn is to contribute to the learning process itself. The [Openki platform](http://about.openki.net) is an example of a platform that facilitates grassroots learning processes. A course on the MAZI toolkit has been already [running in Zurich](https://openki.net/course/uEGBuQRvcGq25w7ep/the-organic-internet-build-your-own-local-network). Check if Openki is already running in your region and start a new course!
