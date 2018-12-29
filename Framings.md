@@ -31,6 +31,9 @@ For such a framing you could enable only the MAZI's Guestbook application, http:
 
 ![A Guestbook MAZI Zone at Zurich's Parkplatz](http://www.mazizone.eu/wp-content/uploads/2018/12/20180908_193740_2.jpg)
 
+_Figure: A hybrid Guestbook installation, including playful messages for announcing the local network and a display to show the contents of the Guestbook, after a half-day Openki course on the "Organic Internet" in Zurich's Parkplatz_
+
+
 ### Contact
 
 The most challenging form of communication that a MAZI Zone can facilitate is between strangers residing in physical proximity for short or long durations. 
@@ -46,7 +49,21 @@ You can become the facilitator of such communications in your block of apartment
 One of the most important limitations but also novelties of a MAZIZone is that it is constrained in space. So, when it makes sense a MAZIZone could be framed as a digital space overlaying a physical one. In other words, the emphasis could be on the space that a MAZIZone is installed.
 
 
+### Hybrid object
+
+Similar to the hybrid space, a digital layer could be added also to a specific object, a photo exhibition, an art or historical piece, even a tree, as in Unmonastery pilot. Again, passers by can learn more about the object by connecting to its MAZI Zone, and even contribute comments and complementary content.
+
+![The Kunstwerk1 hybrid photo exhibition](http://www.mazizone.eu/wp-content/uploads/2018/12/kunstwerk1.jpg)
+
+_Figure: A hybrid photo exhibition installed in Kraftwerk1's community space_
+
+
+
 
 ### Digital graffiti 
 
-A MAZIZone could be imagined as a way to bring attention to a specific "message", a piece of digital information. For example, activist groups have used the MAZI toolkit to support campaigns of different sorts. Using a clever SSID or complementing your MAZIZone with a physical object is critical in this case.
+A MAZIZone could be imagined as a way to bring attention to a specific "message", a piece of digital information. For example, activist groups have used the MAZI toolkit to support campaigns of different sorts. Using a clever SSID and/or complementing your MAZIZone with a physical object is critical in this case.
+
+![MAZI Zone installation at the "Fuck off Google" campaign in Berlin](http://www.mazizone.eu/wp-content/uploads/2018/12/11_MAZImobile_Lause10.jpg)
+
+_Figure: A MAZI Zone was installed during the "Fuck off Google" campaign in Berlin to advocate in favour of alternatives to Google_
