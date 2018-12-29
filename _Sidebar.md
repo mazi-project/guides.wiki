@@ -10,6 +10,8 @@
   * [Changing App Icons][admin_icons]
   * [Splash Page][splash_page]
   * [Passwords][passwords]
+  * [Monitoring][monitoring]
+  * [Devices][devices]
 * Deployment
   * [Deployment Tips][deployment]
   * [Stories][stories]
@@ -77,3 +79,5 @@
 [sustainability]: https://github.com/mazi-project/guides/wiki/sustainability
 [passwords]: https://github.com/mazi-project/guides/wiki/Changing-system-and-applications'-passwords
 [translation]: https://github.com/mazi-project/guides/wiki/Translation
+[monitoring]: https://github.com/mazi-project/guides/wiki/Monitoring
+[devices]: https://github.com/mazi-project/guides/wiki/Devices
