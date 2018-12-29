@@ -41,7 +41,7 @@ Figure 1: A MAZI Zone called "Bio-internet", which was installed during a full-d
 
 Figure 2: The sign for a MAZI Zone installed at the Berlin's Prinzessinnengarten.
 
-We will be preparing templates for such signs (and bigger posters), which will be made available soon (both online and inside the default toolkit installation) and feel free to share also yours!
+We have prepared [a few templates for such signs and posters](http://www.mazizone.eu/wp-content/uploads/2017/10/Posters080717_print.pdf), but these really need to adapted to the specific context, so don't hesitate to create your own, and feel free to share them also!
 
 In addition to the visual elements, it is also important the selection of an appropriate SSID, especially if there is not a common space where everybody is present. Ideally, it must be informative of what your MAZI Zone is about and generate both curiosity and trust. It should also remind, or even include, the local URL to make it easier for people to type it.
 
@@ -67,6 +67,8 @@ Clearly, the attractiveness and clarity of the portal's main page will determine
 **Since version 2.0**, you have the option to replace the default MAZI portal page with one that you will design yourself using **Wordpress**. This is a very powerful option that practically poses no limits on how the entry page of your MAZI Zone will look like. 
 
 As the MAZI toolkit is including more and more applications and more experience is gained in different environments we will further develop our initial set of [framings](https://github.com/mazi-project/guides/wiki/Framings/) describing concrete scenarios and including the corresponding "snapshots" that you can easily import in your MAZI zone. These could serve as a starting point for the customization process of the framing that is closer to your scenario.
+
+To stimulate engagement it will be also very helpful if you allow people to view part of the content or activity in your MAZI Zone through displays or printouts. A well placed display with an appropriate scenario for interactivity can be a game changer regarding engagement in your MAZI Zone. Applications like the Guestbook and the Interview archive are particularly suit for such presentations since people can instantly see the outcome of their contributions.
 
 
 
