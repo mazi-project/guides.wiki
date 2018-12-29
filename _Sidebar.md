@@ -39,7 +39,6 @@
   * [Translation][translation]
 * [MAZI Glossary][glossary]
 * [FAQ][faq]
-* [Material][material]
 
 [home]: https://github.com/mazi-project/guides/wiki/
 [adminpanel]: https://github.com/mazi-project/guides/wiki/Administrator-panel
