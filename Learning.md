@@ -15,4 +15,4 @@ The best way to learn is to contribute to the learning process itself. The [Open
 
 ## Develop learning material and examples of workshops or seminars
 
-As you engage in learning practices around the MAZI toolkit, it would help to document your experience and produce related material. Here is an example of how NetHood is documenting its experience with a related Openki course: http://nethood.org/mazi/openki-course/
+As you engage in learning practices around the MAZI toolkit, it would help to document your experience and produce related material. It is also important to take into account the fact that different emphasis should be given according to the target audience. Here is an example of how NetHood is documenting its experience with a related Openki course: http://nethood.org/mazi/openki-course/
