@@ -24,4 +24,4 @@ A very flexible tool that you can use to improve the user experience in your MAZ
 
 ![Etherpad in an iframe](http://www.mazizone.eu/wp-content/uploads/2018/12/talk-belgrade-splash-page.png)
 
-Figure: An Etherpad application with a background image as the splash page
+_Figure: An Etherpad application with a background image as the splash page_
