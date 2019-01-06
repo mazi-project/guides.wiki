@@ -30,6 +30,7 @@
 * Hardware
   * [External OpenWRT Router][openwrt]
   * [Suggested Products][products]
+  * [Integrate custom sensors][sensors]
 * Software updates
   * [Updating a MAZIzone][path]
   * [From v2.6 to v3][v26tov3]
@@ -79,3 +80,4 @@
 [translation]: https://github.com/mazi-project/guides/wiki/Translation
 [monitoring]: https://github.com/mazi-project/guides/wiki/Monitoring
 [devices]: https://github.com/mazi-project/guides/wiki/Devices
+[sensors]: https://github.com/mazi-project/guides/wiki/Integrate-custom-sensors
