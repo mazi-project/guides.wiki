@@ -29,4 +29,4 @@ _For example_
 
 * ### 	Detect function 
 ***
-This function is necessary to know if the sensor is properly integrated into the Raspberry Pi. Thus, the script must accept the **--detect** argument as input and display the status of the sensor. More specifically, this function will print the name of the sensor when the sensor is connected to the Raspberry Pi, otherwise it will print an empty string.
+This function is necessary to know if the sensor is properly integrated into the Raspberry Pi. Thus, your python script must accept the **--detect** argument as input and display the status of the sensor. More specifically, this function will print the name of the sensor when the sensor is properly connected to the Raspberry Pi and ready for use, otherwise it will print an empty string.
