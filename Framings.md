@@ -28,14 +28,7 @@ For such a framing you could enable only the MAZI's Guestbook application, http:
 _Figure: A hybrid Guestbook installation, including playful messages for announcing the local network and a display to show the contents of the Guestbook, after a half-day Openki course on the "Organic Internet" in Zurich's Parkplatz_
 
 
-### Contact
 
-The most challenging form of communication that a MAZI Zone can facilitate is between strangers residing in physical proximity for short or long durations. 
-The "contact" framing refers to people that live next to each other for years, they are neighbors, but have never talked between them and have no idea of each other's background, culture, even language. If you live in a big city like Paris, London, or New York this situation might sound familiar.
-
-A MAZI Zone accessible only from people in close distance can help bridge this gap without strong commitments. For example, a simple etherpad document could be used as a fully anonymous communication channel allowing for free expression and playful interactions.
-
-You can become the facilitator of such communications in your block of apartments by preparing a nice poster placed in the entrance of the building inviting everyone to join and share small parts of their private life, the language they speak, the food they eat, thoughts and feelings. If you are a new resident this might be a nice way to introduce yourself!
 
 
 ### Hybrid space
@@ -74,3 +67,11 @@ For this scenario, again NextCloud and Etherpad are the most appropriate applica
 _Tips for this framing:_
 
 
+### Contact
+
+The most challenging form of communication that a MAZI Zone can facilitate is between strangers residing in physical proximity for short or long durations. 
+The "contact" framing refers to people that live next to each other for years, they are neighbors, but have never talked between them and have no idea of each other's background, culture, even language. If you live in a big city like Paris, London, or New York this situation might sound familiar.
+
+A MAZI Zone accessible only from people in close distance can help bridge this gap without strong commitments. For example, a simple etherpad document could be used as a fully anonymous communication channel allowing for free expression and playful interactions.
+
+You can become the facilitator of such communications in your block of apartments by preparing a nice poster placed in the entrance of the building inviting everyone to join and share small parts of their private life, the language they speak, the food they eat, thoughts and feelings. If you are a new resident this might be a nice way to introduce yourself!
