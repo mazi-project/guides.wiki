@@ -3,14 +3,21 @@ Different ways to conceptualize and present your MAZI Zone (feel free to share y
 
 ### Collaborative work
 
-In a conference or a workshop, people that would select an appropriately chosen SSID of the local MAZI Zone would be immediately part of a hybrid community whose members are de facto in the same place. Using applications such as NextCloud and Etherpad they can carry out collaborative tasks with high speeds and easy access.        
+The most straightforward use of a MAZI Zone is for online collaboration between **trusted and by default engaged people in the same room**.
 
-Note that Internet-based platforms, like Dropbox, have certain “objective” drawbacks for this scenario. First, everyone should have registered, or register ad-hoc, to the selected service, which excludes those that do not wish to do so; certain platforms have undesirable privacy, copyright or pricing policies for some, and others are reluctant to create yet another account on their colleague's favorite platform just to share a few files. Such people might need to be unnecessarily excluded or forced to subscribe to a service they do not approve. Moreover, the network connectivity offered by a local WiFi network is always faster in both directions (download and upload) and more private than the corresponding Internet connection, which might be a rather important feature for large, and/or private, files.        
+In a conference or a workshop, people would connect to the local MAZI Zone if invited by the organizer and using applications such as NextCloud and Etherpad they can carry out collaborative tasks with high speeds and easy access. This can especially useful in cases when Internet connectivity is not available (see Figure below).
+
+Note that Internet-based platforms, like Dropbox and google drive & docs, have certain “objective” drawbacks for this scenario, even if Internet is available. First, everyone should have registered, or register ad-hoc, to the selected service, which excludes those that do not wish to do so; certain platforms have undesirable privacy, copyright or pricing policies for some, and others are reluctant to create yet another account on their colleague's favorite platform just to share a few files. Such people might need to be unnecessarily excluded or forced to subscribe to a service they do not approve. Moreover, the network connectivity offered by a local WiFi network can be faster in both directions (download and upload) and more "private" than the corresponding Internet connection, which might be a rather important feature for large, and/or private, files.        
 
 And even if the common assumption is that Internet connectivity is not generally an issue, in reality, most of us have experienced connectivity problems in the most unexpected situations (e.g., visiting an institution with strict access policy, or a crowded place with a saturated Internet connection) that have forced us to share our
-slides through passing USB sticks over the table, eventually failing to leave the room with all the relevant content in our computers.        
+slides through passing USB sticks over the table, eventually failing to leave the room with all the relevant content in our computers.      
 
-Tips for this framing:
+![INURA cuba MAZI Zone](http://www.mazizone.eu/wp-content/uploads/2019/01/mazi-guidelines-workshop.png)  
+
+_Figure: During the [INURA](http://inura.org) conference in Havana, Cuba the deployed MAZI Zone was extremely useful due to the lack of Internet connectivity, both for sharing photos from the various activities during the conference, but also for collaborative editing during some of the sessions._
+
+
+_Tips for this framing:_
 
 
 
