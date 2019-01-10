@@ -1,47 +1,14 @@
-
-
-
-
 **C:** 
 
 **Community engagement practices:** Co-designing (infra-)structures versus designing solutions (Berlin Univ of the Arts - UdK); Participatory action research (The Open Univ); Interdisciplinary structures for information sharing (NetHood); Speculative design: participatory creation and dialogue (Napier Univ)
 
 **Conviviality:** a **location specific condition**, “to live in geographic proximity (neighbourhood, shared house/flat)”; a **set of shared values** such as trust, respect, reliability, tolerance, care about others, which have to “be refreshed regularly”; a **temporal element** that determines opportunities “to refresh and build relationships” and to manifest “active communities where skills and knowledge are shared in informal, non-institutionalised ways, where problems are addressed and solved with multiple viewpoints in mind, with an open process, and with shared responsibility for the outcome”.
 
-**D:** 
+**Captive Portal:** The web page that appears when someone connects to a local WiFi network, also called the "splash page".
 
-DIY networking (D3.2; D3.11)
-
-**F:** 
-
-**FLOSS:** free, libre, open source software (see here each definition)
-
-**Free:** as **free of charge**. yet there is a cost of production + responsibility, as “there is no freedom without responsibility”; “It should be more about “cost-based” and “fairly shared” 
-
-**K:** 
-
-**Knowledge sharing:** an expression of [a] democratic attitude; one of the main elements of social cohesion; one of the main characteristic activities of conviviality – in a broad sense, including not only teaching, but also gossiping, telling tales, helping out, giving a hand; knowledge may be considered also “the collection of life experiences which can be shared in the sense of ‘exposure’ (i.e., "exposing ourselves, our thoughts, desires, concerns, to each other is a form of knowledge sharing process that can be instrumental for conviviality and social cohesion. But also for interdisciplinary work”); “to empower individuals, support their personal development and support relationships between individuals and groups”; “a concern for sustainability of human practices”, as we may understand “collective awareness as being ingrained in the process of sustaining life”.
-
-**L:** 
-
-**Libre:** **free as in freedom**, and a sense of rights to be understood and protected, “free from”, as in free from control or restriction, having liberty, without limitations, without oppression etc. Libre software makes possible the concept of scaling through replication (and appropriation) instead of growth and it is a fundamental requirement for sovereignty and sustainability.
-
-**O:** 
-
-**Open/ openness:** transparency and about “visibility of the underlying computer code”, of the “way things are implemented through software and the corresponding logic, which is more about proper documentation than accessibility to code”
-
-
-
-
-**C:** 
-
-Captive Portal 
-
-Command Line 
+**Command Line:** 
 
 Community Needs 
-
-Contact 
 
 Customization 
 
@@ -57,7 +24,20 @@ Digital identity
 
 Digital sovereignty
 
+DIY networking (D3.2; D3.11)
+
+
+
+
+
+
+
 **F:** 
+
+**FLOSS:** free, libre, open source software (see here each definition)
+
+**Free:** as **free of charge**. yet there is a cost of production + responsibility, as “there is no freedom without responsibility”; “It should be more about “cost-based” and “fairly shared” 
+
 
 Facilitation 
 
@@ -80,6 +60,14 @@ Intranet
 Interaction Design 
 
 Interface Design 
+
+**K:** 
+
+**Knowledge sharing:** an expression of [a] democratic attitude; one of the main elements of social cohesion; one of the main characteristic activities of conviviality – in a broad sense, including not only teaching, but also gossiping, telling tales, helping out, giving a hand; knowledge may be considered also “the collection of life experiences which can be shared in the sense of ‘exposure’ (i.e., "exposing ourselves, our thoughts, desires, concerns, to each other is a form of knowledge sharing process that can be instrumental for conviviality and social cohesion. But also for interdisciplinary work”); “to empower individuals, support their personal development and support relationships between individuals and groups”; “a concern for sustainability of human practices”, as we may understand “collective awareness as being ingrained in the process of sustaining life”.
+
+**L:** 
+
+**Libre:** **free as in freedom**, and a sense of rights to be understood and protected, “free from”, as in free from control or restriction, having liberty, without limitations, without oppression etc. Libre software makes possible the concept of scaling through replication (and appropriation) instead of growth and it is a fundamental requirement for sovereignty and sustainability.
 
 **M:** 
 
@@ -105,6 +93,8 @@ The back-end scripts between the Portal and the hardware. A lower level interfac
 Networks
 
 **O:** 
+
+**Open/ openness:** transparency and about “visibility of the underlying computer code”, of the “way things are implemented through software and the corresponding logic, which is more about proper documentation than accessibility to code”
 
 Offline 
 
