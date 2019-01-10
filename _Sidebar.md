@@ -40,7 +40,6 @@
 * [Contributing][contributing]
   * [Translation][translation]
 * [MAZI Glossary][glossary]
-* [FAQ][faq]
 
 [home]: https://github.com/mazi-project/guides/wiki/
 [adminpanel]: https://github.com/mazi-project/guides/wiki/Administrator-panel
