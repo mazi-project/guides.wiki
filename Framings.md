@@ -10,14 +10,8 @@ Note that Internet-based platforms, like Dropbox, have certain “objective” d
 And even if the common assumption is that Internet connectivity is not generally an issue, in reality, most of us have experienced connectivity problems in the most unexpected situations (e.g., visiting an institution with strict access policy, or a crowded place with a saturated Internet connection) that have forced us to share our
 slides through passing USB sticks over the table, eventually failing to leave the room with all the relevant content in our computers.        
 
+Tips for this framing:
 
-### Party zone
-
-The "party zone" or any gathering with friends at home is a very simple and very useful framing that could be used as an "entry point" to the idea of a MAZI zone. Here is an example of a typical scenario: You organize a gathering in your place (or there is one at your friend's house). Since there is a password for your WiFi connection you should either let your guests know about the password (some will not see the signs, will ask you, they will not type it correctly, etc.) Instead, you could just plug in your "online mode" Raspberry Pi, which is already configured to be connected to your (or your friend's) WiFi router, offering your Internet connection without the need for a password. 
-
-In addition, your guests can type the URL of the local network, e.g., http://party.zone, (ideally part of the SSID to make it easy to memorize). There they can share photos taken during the event but also older photos with the people in the room. You could even have a projector showing all these photos on the wall in real time.
-
-For this scenario, again NextCloud and Etherpad are the most appropriate applications.
 
 
 
@@ -67,3 +61,16 @@ A MAZIZone could be imagined as a way to bring attention to a specific "message"
 ![MAZI Zone installation at the "Fuck off Google" campaign in Berlin](http://www.mazizone.eu/wp-content/uploads/2018/12/11_MAZImobile_Lause10.jpg)
 
 _Figure: A MAZI Zone was installed during the "Fuck off Google" campaign in Berlin to advocate in favour of alternatives to Google_
+
+
+### Party zone
+
+The "party zone" or any gathering with friends at home is a very simple and very useful framing that could be used as an "entry point" to the idea of a MAZI zone. Here is an example of a typical scenario: You organize a gathering in your place (or there is one at your friend's house). Since there is a password for your WiFi connection you should either let your guests know about the password (some will not see the signs, will ask you, they will not type it correctly, etc.) Instead, you could just plug in your "online mode" Raspberry Pi, which is already configured to be connected to your (or your friend's) WiFi router, offering your Internet connection without the need for a password. 
+
+In addition, your guests can type the URL of the local network, e.g., http://party.zone, (ideally part of the SSID to make it easy to memorize). There they can share photos taken during the event but also older photos with the people in the room. You could even have a projector showing all these photos on the wall in real time.
+
+For this scenario, again NextCloud and Etherpad are the most appropriate applications.
+
+_Tips for this framing:_
+
+
