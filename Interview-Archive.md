@@ -8,4 +8,4 @@ The interface is rather straightforward. Keep in mind only the following:
 - Be prepared to take a photo of the interviewee and for this it is better to have asked permission before.
 - The maximum time allowed for a reply is 5min.
 
-After you submit the interview it will appear immediately on the Interview Archive web page, which makes it a nice candidate for live demos. 
+After you submit the interview it will appear immediately on the Interview Archive web page, which makes it a nice candidate for live demos of the MAZI toolkit but also for permanent displays installed in your MAZI Zone. 
