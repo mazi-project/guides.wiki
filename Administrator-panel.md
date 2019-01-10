@@ -1,7 +1,7 @@
 
 ### Introduction
 
-The Mazizone Administration Panel allows the initiator of a MAZI Zone to customize the appearance of the portal that a user sees when connecting to the MAZI Zone but also important networking parameters, such as the network name, or SSID.
+The Mazi toolkit Administration Panel offers customisation options for the Portal presentation as well as essential networking, application and sensor configurations.
 
 The best way to get an idea of the functionality offered is to visit the corresponding demo page: http://demo.mazizone.eu:4567/admin noting that many of the administrative actions are restricted in the demo version.
 
@@ -46,7 +46,7 @@ More specifically, networking parameters (the number of online users, and the cu
 
 Since the Raspberry Pi cannot synchronize its clock when offline, it is important to **check the Time/Date** and update it if it is not correct by pressing at the "settings" icon on the right.
 
-The initial configuration of a MAZIzone only uses 8Gb of the SD Card, and you can't access the rest of the space on the card. [Follow these instructions](https://github.com/mazi-project/guides/wiki/Expanding-storage-to-use-the-whole-SD-Card)  to make use of all of your card.
+The initial installation of a MAZI toolkit uses 8Gb of the available SD card and needs to be extended to make full use of the remaining space on the card. [Follow these instructions](https://github.com/mazi-project/guides/wiki/Expanding-storage-to-use-the-whole-SD-Card).
 
 Clicking on the same icon in the other tabs leads to the corresponding configuration pages, available also in the left menu, described in detail below.
 
