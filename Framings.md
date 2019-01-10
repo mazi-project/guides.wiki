@@ -42,6 +42,9 @@ _Figure: A hybrid Guestbook installation, including playful messages for announc
 
 One of the most important limitations but also novelties of a MAZIZone is that it is constrained in space. So, when it makes sense a MAZIZone could be framed as a digital space overlaying a physical one. In other words, the emphasis could be on the space that a MAZIZone is installed.
 
+![L200, a hybrid space in Zurich](http://www.mazizone.eu/wp-content/uploads/2019/01/mazi-guidelines-hybrid-space.png)
+
+_Figure: A MAZI Zone can help the dissemination of the identity of a space, like L200 in Zurich which is in a very central location and thus can engage people interacting with each local network through displays in its windows._
 
 ### Hybrid object
 
@@ -50,7 +53,6 @@ Similar to the hybrid space, a digital layer could be added also to a specific o
 ![The Kunstwerk1 hybrid photo exhibition](http://www.mazizone.eu/wp-content/uploads/2018/12/kunstwerk1.jpg)
 
 _Figure: A hybrid photo exhibition installed in Kraftwerk1's community space_
-
 
 
 
@@ -71,12 +73,11 @@ In addition, your guests can type the URL of the local network, e.g., http://par
 
 For this scenario, again NextCloud and Etherpad are the most appropriate applications.
 
-_Tips for this framing:_
-
 
 ### Contact
 
-The most challenging form of communication that a MAZI Zone can facilitate is between strangers residing in physical proximity for short or long durations. 
+The most challenging form of communication that a MAZI Zone can facilitate is between strangers residing in physical proximity for short or long duration.
+ 
 The "contact" framing refers to people that live next to each other for years, they are neighbors, but have never talked between them and have no idea of each other's background, culture, even language. If you live in a big city like Paris, London, or New York this situation might sound familiar.
 
 A MAZI Zone accessible only from people in close distance can help bridge this gap without strong commitments. For example, a simple etherpad document could be used as a fully anonymous communication channel allowing for free expression and playful interactions.
