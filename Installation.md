@@ -4,7 +4,7 @@ It is really easy to install the Mazi Toolkit and activate a MAZI Zone:
 
 2) **[Download](http://nitlab.inf.uth.gr/mazi-img/mazizone-latest.zip)** the latest MAZI toolkit image to your PC (**ATTENTION**: The PI B+ requires [versions](Version-history) **v3**) unzip it and [flash it to your MicroSD card](https://github.com/mazi-project/guides/wiki/Copy-image-to-SD-card).
 
-3) Insert the MicroSD card (and optionally the USB WLAN adaptor) into your Raspberry Pi and power up. Scan and connect your device to the network, (SSID) **"mazizone"**, visit http://portal.mazizone.eu/ in any web browser and follow the initialization steps offered to set the administrator's, **mazi_admin**, password; SSID; date/time; and context info (optional).
+3) Insert the MicroSD card (and optionally the USB WLAN adaptor) into your Raspberry Pi and power up. Scan and connect your device to the network, (SSID) **"mazizone"**. Visit http://portal.mazizone.eu/ in any web browser and follow the initialization steps offered to set the administrator's, **mazi_admin**, password; SSID; date/time; and context info (optional).
 
 4) Visit the admin page at **http://portal.mazizone.eu/admin** and configure your MAZI Zone as described here: https://github.com/mazi-project/guides/wiki/Administrator-panel
 
