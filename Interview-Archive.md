@@ -1,4 +1,4 @@
-You can download the MAZI recorder app for Android from this link: https://github.com/lutzer/MaziRecorderAndroid/raw/master/MaziRecorder.apk (you will need to allow the installation of apps from third parties)
+You can download the MAZI recorder app for Android from this link: **https://github.com/lutzer/MaziRecorderAndroid/raw/master/MaziRecorder.apk** (you will need to allow the installation of apps from third parties)
 
 When connected to a MAZI Zone (it does not work as a stand-alone application), you can then start creating questions and new interviews.
 
