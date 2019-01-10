@@ -1,5 +1,9 @@
 NextCloud is one of the most advanced self-hosted application used more and more as a mainstream cloud service with a wide range of integrated add-on applications, like Photo Gallery, Calendar, Collective Editing, and more, under development.
 
+Check also the up-to-date documentation provided by NextCloud here: https://docs.nextcloud.com/server/stable/user_manual/index.html
+
+In the following some tips based on our experience with the NextCloud as part of the MAZI toolkit are provided:
+
 **Standard usage:**
 
 Many people get confused by the fact that when you click on the folder icon, this is only "selected" but to "enter" you have to click on the folder name (as it works with Dropbox).
