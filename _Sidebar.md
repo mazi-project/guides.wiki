@@ -23,6 +23,7 @@
 * [Applications][apps]
   * [Nextcloud]
   * [Etherpad]
+  * [Wordpress]
   * [Guestbook]
   * [Interview archive][interview]
   * [Framadate]
@@ -66,6 +67,7 @@
 [material]: https://github.com/mazi-project/guides/wiki/material-to-print
 [nextcloud]: https://github.com/mazi-project/guides/wiki/nextcloud
 [etherpad]: https://github.com/mazi-project/guides/wiki/etherpad
+[wordpress]: https://github.com/mazi-project/guides/wiki/wordpress
 [guestbook]: https://github.com/mazi-project/guides/wiki/guestbook
 [framadate]: https://github.com/mazi-project/guides/wiki/framadate
 [interview]: https://github.com/mazi-project/guides/wiki/interview-archive
