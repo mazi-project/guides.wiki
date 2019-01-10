@@ -28,7 +28,7 @@ This is one of the first important decision of a MAZI Zone's admin: **Offline or
 
 In both offline and online modes, it is important to provide appropriate information in the [Splash Page](Administrator-splash-page), appearing automatically the first time a user connects to your network, similar to the kind of splash page internet users see if they connect via a cafe or hotel's free wifi: they will often see some promotional material about the service, and click on an 'I agree' button (agreeing to terms of service) before connecting to the internet. 
 
-But note that in the offline mode, the splash page might not appear automatically for certain devices and in general the overall behaviour differ from device to device. Since version 2, the MAZI Toolkit has integrated the nodogsplash platform, and so stays update to the latest updates of the most advanced free software in this space.
+But note that in the offline mode, the splash page might not appear automatically for certain devices and in general the overall behaviour differ from device to device. Since version 2, the MAZI Toolkit has integrated the [nodogsplash platform](https://openwrt.org/docs/guide-user/services/captive-portal/wireless.hotspot.nodogsplash), and so stays tuned to the latest updates of the most advanced free software in this space.
 
 
 ### Visibility
