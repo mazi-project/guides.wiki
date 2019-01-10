@@ -99,11 +99,21 @@ Alternatively, you could use Wordpress as the main editor for your splash page, 
 
 ### Import/Export
 
-![](http://www.mazizone.eu/wp-content/uploads/2018/06/admin-snapshots-1024x694.jpg)
+![Import-Export panel](http://www.mazizone.eu/wp-content/uploads/2019/01/mazi-import-export.png)
 
 Since you might use your MAZI Zone in different situations, the administrator panel allows you to export and import a specific configuration and make it easy to shift between different contexts but also share configurations with other people.
 
 Such configuration templates are the best way to describe specific framings (like the ones described here), and provide the background of MAZI Zone stories.
+
+Since v2.6 it is also possible to export your whole MAZI Zone to a USB stick and import it again in a different (fresh) MAZI toolkit installation. This is particularly important for those moving from the Raspberry Pi B model to Raspberry Pi B+.
+
+![No USB Device](http://www.mazizone.eu/wp-content/uploads/2019/01/mazi-zone-snapshot-no-USB.png)
+
+Figure: Before placing a USB drive on your Raspberry Pi
+
+![USB drive detected](http://www.mazizone.eu/wp-content/uploads/2019/01/mazi-zone-snapshot.png)
+
+Figure: After placing a USB drive on your Raspberry Pi
 
 ### Monitoring
 
