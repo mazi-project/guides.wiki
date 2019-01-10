@@ -1,7 +1,7 @@
 
 Etherpad is a collaborative writing tool. Several MAZI users can log in to the same document (either individually, or at the same time) and write into the same document (known as a 'pad'). The basic installed etherpad comes with a number of formatting tools like many word processors. You can add further functionality by downloading additional plug-ins.
 
-Note that Etherpad is really easy and straightforward for those using it already, but it can be challenging for first-time users. This means that you might need to guide users through appropriate text messages in a public pad or even add the Etherpad as an iframe (for advanced users).
+Note that Etherpad is really easy and straightforward for those using it already, but it can be challenging for first-time users. This means that you might need to guide users through appropriate text messages in a public pad or even [add the Etherpad as an iframe (for advanced users)](https://github.com/mazi-project/guides/wiki/Manual-installation-of-applications).
 
 
 ### Etherpad tips
