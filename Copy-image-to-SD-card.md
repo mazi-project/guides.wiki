@@ -1,6 +1,5 @@
 
-
-**For OS X**
+**For OS X and Linux**
 
 1. Download and Install Etcher from  <a href="https://etcher.io/" target="_blank">https://etcher.io</a>
 
@@ -12,13 +11,11 @@
 
 4. Click *Flash!*
 
-As soon as the process is finished mount the SD card on the Raspberry Pi and turn it on.
-
+When the process is finished, eject and insert the SD card into the Raspberry Pi and power up.
 
 ***
 
-
-**For Linux**
+**For Linux - commandline**
 
 Please note that the use of the dd tool can overwrite any partition of your machine. If you specify the wrong device in the instructions below, you could delete your primary Linux partition. Please be careful.
 
@@ -40,18 +37,15 @@ Replacing sdd1 with whatever your SD card's device name is (including the partit
 
 5.In the terminal, write the image to the card with the command below, making sure you replace the input file **if=** argument with the path to your .img file, and the /dev/sdd in the output file **of=** argument with the right device name. This is very important, as you will lose all data on the hard drive if you provide the wrong device name. Make sure the device name is the name of the whole SD card as described above, not just a partition of it. For example, **sdd**, not **sdds1** or **sddp1**, and **mmcblk0**, not **mmcblk0p1**
    
-> sudo dd bs=4M if=2016-05-27-raspbian-jessie.img of=/dev/sdd status=progress
-
+> sudo dd bs=4M if=2019-01-10-raspbian-jessie.img of=/dev/sdd status=progress
 
 
 ***
 
 **For Windows**
 
-
 Download the <a href="http://sourceforge.net/projects/win32diskimager" target="_blank">Win32</a> application for flashing the SD card
    
-
 1. Select your device (SD card)
 
 ![](http://nethood.org/mazi/photos/photo1.png)
