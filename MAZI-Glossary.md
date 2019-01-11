@@ -51,15 +51,15 @@ Hybrid identity
 
 Hybrid space 
 
-Human Computer Interaction (HCI)
+**Human Computer Interaction (HCI):** is an interdisciplinary field of study of the design and evaluation of computer technologies and systems with a focus on the interaction between systems and people.
 
 **I:** 
 
 Intranet 
 
-Interaction Design 
+**Interaction Design:**  Similar to Human Computer Interaction, (HCI), Interaction Design (IxD) is concerned with the relationships between computer systems and people. Interaction Design takes a more applied approach, with the goal of creating the best interactive products and services.  
 
-Interface Design 
+**Interface Design:** The design of the interface to the particular system or service, which could be visual, aural, haptic etc. This is a sub section of HCI and IxD, with a narrower focus.
 
 **K:** 
 
@@ -126,7 +126,7 @@ Raspberry Pi
 
 Reboot/Booting 
 
-Requirements 
+**Requirements:** A document, usually in list form, of the features and functions that a designed system should include, often categorised in terms of importance. The requirements should be written in such a way that their implementation can be measured or assessed in some way, either qualitatively or quantitatively. 
 
 Router
 
