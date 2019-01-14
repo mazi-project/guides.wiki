@@ -124,7 +124,7 @@ Processor
 
 Raspberry Pi 
 
-Reboot/Booting 
+**Reboot/Booting:**
 
 **Requirements:** A document, usually in list form, of the features and functions that a designed system should include, often categorised in terms of importance. The requirements should be written in such a way that their implementation can be measured or assessed in some way, either qualitatively or quantitatively. 
 
@@ -144,7 +144,7 @@ siga siga (slowly slowly)
 
 Splash Page 
 
-SSH
+**SSH:** is a network protocol which provides strong authentication and encrypted data communications between two computers connecting over an open network. It is used by administrators for encrypting the connection to a MAZI node for administrative purposes.
 
 **T:** 
 
