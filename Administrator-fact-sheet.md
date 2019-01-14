@@ -23,9 +23,9 @@ More detailed guidelines for password management are [here](Changing-system-and-
 
 ### System architecture
 
-With the MAZI toolkit you can transform a Raspberry Pi to a wireless access router with an integrated local web server. The following figure depicts the different URLs and system access interfaces in a visual form, for a better understanding of the system architecture and most important components.
+With the MAZI toolkit you can transform a Raspberry Pi to a wireless access router with an integrated local web server. The following figure depicts the different wireless networks active in the "online" mode, for a better understanding of the system architecture and most important components.
 
-[Figure]
+![Wireless networks active in the online mode](http://www.mazizone.eu/wp-content/uploads/2019/01/wireless-figure.jpg)
 
 **Wireless access**: the Raspberry has an integrated wireless antenna that is used by default as the wireless access point, and it corresponds to the selected wireless network name or SSID (default name: mazizone).
 
