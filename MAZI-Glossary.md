@@ -112,7 +112,7 @@ Offline / independent networking
  
 **Power relations in participatory processes / interdisciplinary projects:** Power relations are of interest in the MAZI project, as often in participatory processes they may be uneven, whether that is actual or only so perceived. They reflect the ability to act, to influence collective processes, turning effective personal perspectives, intentions, goals etc (e.g., in the answers Latour’s description is been cited, “power is present where an actor affects the way of being of another actor”). Moreover, if the structures and relationships are unclear or ambiguous, and if expectations are not well understood and accepted, power relations can cause strong emotions and stressful situations. As a particular example for the MAZI consortium, “the ‘community’ partners have power as gatekeepers to access to the pilot study communities; the technical partners have power as they build the tools we wish to try out; some partners have more resources allocated so might have a greater ability to define the direction of a piece of work.” “The very framing of a process or an interdisciplinary project is an exercise of power” and a potential solution is “to alternate and give the chance to different actors to take the positions of power.”
 
-Power Bank 
+**Power Bank:** A power bank is a mobile storage of energy, like a rechargeable battery. You have to charge the power bank (store the energy) and then use it to charge any other mobile device.
 
 Pre-tech modelling (pretotyping) 
 
