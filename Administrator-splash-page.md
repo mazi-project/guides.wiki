@@ -51,4 +51,4 @@ Here are some tips that could help you make the best administrative decisions an
 
 - The splash page behaviour is in most cases much better when the MAZI Zone is online. 
 
-- The worst behaviour appears when you have set a MAZIZone to "online" mode without it being actually connected to the Internet. For this, you are not allowed to set the online mode when your MAZIZone is not connected, but if this happens afterwards you could enter this undesirable mode of operation. See https://github.com/mazi-project/portal/issues/150
+- The worst behaviour appears when you have set a MAZIZone to "online" mode without it being actually connected to the Internet. For this, there is a check of this situation and the portal shifts automatically to offline mode when there is no Internet detected. See [issue 150](https://github.com/mazi-project/portal/issues/150)
