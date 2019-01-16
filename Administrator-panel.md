@@ -81,8 +81,9 @@ Additionally, can decide on the network mode:
 
 **online** means that the local MAZI portal is available as always (http://portal.mazizone.eu), but at the same time users have also normal access to the Internet. For this mode to work properly the Raspberry Pi should be connected to the Internet either through an Internet cable or through a USB WiFi adaptor. In the latter case a "**Connect to WiFi Network**" option will be made visible through which one can choose the corresponding Internet access point. 
 
-**restricted** (not yet available): this option is similar to the dual one, but provides access to the Internet under conditions explained in a splash page, similarly to captive portals in airports, cafes, etc. 
+**managed** (not yet available): this option is similar to the dual one, but provides access to the Internet under conditions explained in a splash page, similarly to captive portals in airports, cafes, etc. 
 
+**Note**: Since the splash page functionality does not work properly when the MAZI Zone is set to online mode, while actually offline, there is a check of this situation and the portal shifts automatically to offline mode when there is no Internet detected. See [issue 150](https://github.com/mazi-project/portal/issues/150)
 
 ### Appearance
 
