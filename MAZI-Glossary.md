@@ -5,7 +5,7 @@
 
 **B:**
 
-**Boundary Object:** Boundary objects are objects which are plastic enough to adapt to local needs and constraints of those employing them, yet robust enough to sustain common identity. They are weakly structured in common use, and become strongly structured in individual-site use. They may be abstract or concrete. They have different meanings in different social worlds but their structure is common enough to more than one world to make them recognizable, a means of translation. The creation and management of boundary objects is key in developing and maintaining coherence across intersecting social worlds.
+**Boundary Object:** Boundary objects are objects that structure, facilitate or other wisely enable communication between different individuals or parties. As objects, they are plastic enough to adapt to local needs and constraints of those employing them, yet robust enough to sustain common identity. They are weakly structured in common use, and become strongly structured in individual-site use. They may be abstract or concrete. They have different meanings in different social worlds but their structure is common enough to more than one world to make them recognizable, a means of translation. The creation and management of boundary objects is key in developing and maintaining coherence across intersecting social worlds.
 
 **C:** 
 
@@ -26,9 +26,9 @@
 
 **Data:** Digital information ranging from personal data submitted to various organizations and companies to detailed online activity,recorded through the interactions of humans with machines. Recently the term "big data" expresses the fact that the amount of such information is today huge, unimaginable a decade ago.
  
-**Design:** There are many definitions of design, but the most important point is that it does not just refer to the visual look or aesthetic style of a system or technology. Instead it is a process of identifying problems and opportunities, and developing ways to address and respond to those needs and desires. The process of designing involves a whole cycle of activities, from understanding the intended purpose of the system and all the contexts that it has to work within, through to planning, articulating requirements, making decisions about the compromises that have to be made. Design is a planned and iterative (cyclical) process with several stages including; scoping out the problem, carrying out background research, developing possible concepts, pretotyping and prototyping, refining concepts in response to research and feedback, developing final working versions.
+**Design:** There are many definitions of design, but the most important point is that it does not just refer to the visual look or aesthetic style of a system or technology. Instead it is a process of identifying problems and opportunities, and developing ways to address and respond to those needs and desires. The process of designing involves a whole cycle of activities, from understanding the intended purpose of the system and all the contexts that it has to work within, through to planning, articulating requirements, making decisions about the compromises that have to be made. Design is a planned and iterative (cyclical) process with several stages including; scoping out the problem and its stakeholders, carrying out background research, developing possible concepts, enabling others to partake in the creation process, pretotyping and prototyping, refining concepts in response to research and feedback, developing final working versions.
 
-**Digital sovereignty:** refers to the power (or right) of people to own and control the digital infrastructures that mediate their everyday life.
+**Digital sovereignty:** can be interpreted very differently, e.g. as the ability to choose between different possibilities and to make informed decisions with regards to one‘s online behavior, or even as the independence of a national infrastructure from that of another state. In the MAZI context, digital sovereignty refers to the power (or right) of people to own and control the digital infrastructures that mediate their everyday life.
 
 **DIY networking:** is an umbrella term for different types of grassroots networking, such as wireless community network, mesh network, ad-hoc network, stressing on the possibility that Wireless technology offers to create "offline" or "off-the-cloud" local area networks (LAN), which can operate outside the Internet. See https://en.wikipedia.org/wiki/DiY_networking
 
@@ -57,11 +57,13 @@ Filtering
 
 **I:** 
 
+**Infrastructuring:** refers to a design approach central to some of the MAZI pilots. Instead of trying to design concrete solutions for the problems of others, design as infrastructuring refers to the creation of tools, spaces and (infra-)structures for others to come up with their own solution.
+
 **Intranet:**  is a private network presenting a range of information and services that are isolated from the public Internet.
 
-**Interaction Design:** A cooperative learning and problem solving process
+**Interaction Design:** is an umbrella term for different ways of designing interactions between communicators. Interactions to be designed could happen between humans and humans, humans and systems (e.g. a way finding system in an airport), humans and machines (e.g. the interface shown on a device‘s screen) or any other "designable" constellation.
 
-**Interface Design:** composition of interaction options and esthetic treaments that condition the user experience.  
+**Interface Design:** composition of interaction options, information architecture and esthetic treaments that shape the experience of a user interacting with a system.  
 
 
 **K:** 
