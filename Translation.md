@@ -18,4 +18,4 @@ If you can't see the language you added in the dropdown menu that means that the
 
 For example in this particualler case :zh-hans is converted to zh.
 
-**Important!!** This procedure will break the update system since you will changing code, the update mechanism won't be able to pull code from github.
+**Important!!** This procedure will break the update system since you will be changing the code, so the update mechanism won't be able to pull code from github.
