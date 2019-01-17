@@ -15,6 +15,7 @@ special characters in your filename you must use the .to_sym method, as you can 
 If you can't see the language you added in the dropdown menu that means that the name of the language is different in the css used to show the language name ([Languages for Bootstrap 3](http://usrz.github.io/bootstrap-languages/)). In that case you will need to identify the specific language class for that css and then make a special case on the files bellow:
 * [views/admin_main_menu.erb](https://github.com/mazi-project/portal/blob/stretchDev/views/admin_main_menu.erb): lines 20 and 144
 * [views/index_main_menu.erb](https://github.com/mazi-project/portal/blob/stretchDev/views/index_main_menu.erb): lines 54 and 102
+
 For example in this particualler case :zh-hans is converted to zh.
 
 **Important!!** This procedure will break the update system since you will changing code, the update mechanism won't be able to pull code from github.
