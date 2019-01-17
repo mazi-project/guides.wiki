@@ -40,9 +40,9 @@
 
 **Free:** as **free of charge**. yet there is a cost of production + responsibility, as “there is no freedom without responsibility”; “It should be more about “cost-based” and “fairly shared” 
 
-**Facilitation:**  
+**Facilitation:** is a key element needed for successful participatory processes when the goal is to let all voices heard and respected.  
 
-Filtering 
+**Filtering:** refers to the process of reducing the size of an information stream according to the needs of the recipient, which although necessary to manage the huge amount of information made available today online, it is a process that grants big power to the party that is responsible for the actual filtering decisions, like the order of search results provided by Google, or the selection of posts that appear in one's Facebook newsfeed.
 
 **Functionality:** The capability of a technical design or system, or a particular action that it can do. Functionality may be useful or not to the user, it refers only to the technical possibilities within the system.
 
