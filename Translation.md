@@ -6,7 +6,8 @@ https://translatewiki.net/wiki/Translating:MAZI_Toolkit
 
 # How to manually add a language
 
-For each language there is a .yml file in folder locales inside the portal ([folder](https://github.com/mazi-project/portal/tree/master/locales))
+For each language there is a .yml file in folder locales inside the portal ([folder](https://github.com/mazi-project/portal/tree/master/locales)).
+
 For example, for German the file is [de.yml](https://github.com/mazi-project/portal/blob/master/locales/de.yml).
 In order to add this file you need to edit the code inside this ruby file [lib/helpers/mazi_locales.rb](https://github.com/mazi-project/portal/blob/stretchDev/lib/helpers/mazi_locales.rb). On line 6 you need to add your language file (without the .yml) in the array. For example, for German you will nee to add :de . If there are
 special characters in your filename you must use the .to_sym method, as you can see on the existing array zh-hans has been added as 'zh-hans'.to_sym. 
