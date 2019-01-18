@@ -41,7 +41,7 @@
   * [Translation][translation]
 * [MAZI Glossary][glossary]
 
-[home]: https://github.com/mazi-project/guides/wiki/
+[home]: /
 [adminpanel]: https://github.com/mazi-project/guides/wiki/Administrator-panel
 [apps]: https://github.com/mazi-project/guides/wiki/Applications
 [install]: https://github.com/mazi-project/guides/wiki/Installation
