@@ -78,7 +78,7 @@
 [governance]: wiki/governance
 [sustainability]: wiki/sustainability
 [passwords]: wiki/Changing-system-and-applications'-passwords
-[translation]: wiki/Translation
+[translation]: Translation
 [monitoring]: wiki/Monitoring
 [devices]: wiki/Devices
 [sensors]: Integrate-custom-sensors
