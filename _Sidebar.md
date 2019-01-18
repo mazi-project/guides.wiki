@@ -81,4 +81,4 @@
 [translation]: https://github.com/mazi-project/guides/wiki/Translation
 [monitoring]: https://github.com/mazi-project/guides/wiki/Monitoring
 [devices]: https://github.com/mazi-project/guides/wiki/Devices
-[sensors]: Integrate-custom-sensors.md
+[sensors]: wiki/Integrate-custom-sensors
