@@ -34,7 +34,7 @@ Before any of the commands above make sure to login as "root" with the following
 
 **Update to newest version**
 
-(needs access to the Internet)
+(to do this, you need your MAZI zone connected to the Internet)
 
 `cd /root/back-end`
 
