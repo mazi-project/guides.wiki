@@ -11,7 +11,7 @@ and then go to Monitoring section on the left side menu. There you will find
 the Details table of your toolkit which you need to edit it in order to enable 
 the monitoring feature. 
 
-![](https://drive.google.com/open?id=17nRof1pjYeZdg2sWbfkuU4AgWsdQioo-)
+![](file:///home/mavridis/snap/skype/common/inactive.PNG)
 
 Thereafter, two new tables will appear on the Monitoring tab, the Monitoring Data and Sensors.
 On the first one, you can gather information from the System activity and Application statistics 
