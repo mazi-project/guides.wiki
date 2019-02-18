@@ -5,6 +5,7 @@ using the Data Collection Framework that was developed. Through
 this framework, the administration of the toolkit is able to collect data 
 from three different layers namely system actively,  sensor measurements 
 and application statistics.
+
 For this, you will need to  execute the following procedure;
 Browse the Admin Panel of the MAZI Zone toolkit  (portal.mazizone.eu/admin), 
 and then go to Monitoring section on the left side menu. There you will find 
@@ -24,7 +25,7 @@ the monitoring procedure and with the red one button, you are able to delete all
 [[/images/activeMonitoring.PNG]]
 
 On the sensor table, you can gather information from the supported sensors that are integrated to 
-the toolkit (Sensehat, sht11). In order to start the monitoring procedure, you will click the green start button, and then on the popup window, you need to specify the destination of the database (localhost or remote) as long as the duration and interval time of the monitoring procedure. Finally, click the start button to begin the monitoring method. Using the red one button, you can delete all the saved measurements in the localhost database.  
+the toolkit (Sensehat, sht11). In order to start the monitoring procedure, you will click the green start button, and then on the popup window, you need to specify the destination of the database (localhost or remote) as well as the duration and interval time of the monitoring procedure. Finally, click the start button to begin the monitoring method. Using the red one button, you can delete all the saved measurements in the localhost database.  
 
 
 ## Detailed guidelines for setting up your own Monitoring server
