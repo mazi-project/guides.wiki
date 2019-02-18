@@ -1,5 +1,5 @@
 
-### Configuring the data collection process
+## Configuring the data collection process
 Since v2.4.4 it is extremely easy to gather data from your local community, 
 using the Data Collection Framework that was developed. Through 
 this framework, the administration of the toolkit is able to collect data 
@@ -27,7 +27,37 @@ On the sensor table, you can gather information from the supported sensors that 
 the toolkit (Sensehat, sht11). In order to start the monitoring procedure, you will click the green start button, and then on the popup window, you need to specify the destination of the database (localhost or remote) as long as the duration and interval time of the monitoring procedure. Finally, click the start button to begin the monitoring method. Using the red one button, you can delete all the saved measurements in the localhost database.  
 
 
-### Detailed guidelines for setting up your own Monitoring server
+## Detailed guidelines for setting up your own Monitoring server
 
+The Data Collection Framework that was developed for the MAZI Zone toolkit, can be installed 
+in any server as a standalone software component.   By creating a collective server that it will 
+gather data from several MAZI Zones deployed all over the world.
 
+For this, you will need to  perform the following procedure on your own server;
 
+* Clone the repository
+```
+sudo su
+cd /root
+git clone https://github.com/mazi-project/portal.git
+```
+* Prepare the database
+```
+cd portal
+rake init
+rake db:migrate
+```
+* Create and enable the service for the data collection framework
+```
+cp init/mazi-rest /etc/init.d/mazi-rest
+chmod +x /etc/init.d/mazi-rest
+update-rc.d mazi-rest enable
+```
+* Execution
+```
+service mazi-rest start
+```
+### Usage
+You can access the web interface of the data collection service in the following URL:
+
+http://portal.mazizone.eu:7654/maps/monitoring_map
