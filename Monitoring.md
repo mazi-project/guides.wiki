@@ -11,7 +11,7 @@ and then go to Monitoring section on the left side menu. There you will find
 the Details table of your toolkit which you need to edit it in order to enable 
 the monitoring feature. 
 
-
+![](https://drive.google.com/open?id=17nRof1pjYeZdg2sWbfkuU4AgWsdQioo-)
 
 Thereafter, two new tables will appear on the Monitoring tab, the Monitoring Data and Sensors.
 On the first one, you can gather information from the System activity and Application statistics 
@@ -20,6 +20,8 @@ the blue one start button. On the popup window, you should specify the destinati
 (localhost or remote) as well as the appropriate metrics that you want to monitor. Thereafter, click 
 the start button to activate the monitoring method. With the yellow one button, you can terminate 
 the monitoring procedure and with the red one button, you are able to delete all the saved metrics from the localhost database. 
+
+![](https://drive.google.com/open?id=1cqQe--iVbxUAKm1JMj2NSd8psrI7HWkn)
 
 On the sensor table, you can gather information from the supported sensors that are integrated to 
 the toolkit (Sensehat, sht11). In order to start the monitoring procedure, you will click the green start button, and then on the popup window, you need to specify the destination of the database (localhost or remote) as long as the duration and interval time of the monitoring procedure. Finally, click the start button to begin the monitoring method. Using the red one button, you can delete all the saved measurements in the localhost database.  
