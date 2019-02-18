@@ -7,6 +7,7 @@ from three different layers namely system actively,  sensor measurements
 and application statistics.
 
 For this, you will need to  execute the following procedure;
+
 Browse the Admin Panel of the MAZI Zone toolkit  (portal.mazizone.eu/admin), 
 and then go to Monitoring section on the left side menu. There you will find 
 the Details table of your toolkit which you need to edit it in order to enable 
