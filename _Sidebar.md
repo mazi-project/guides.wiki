@@ -11,6 +11,7 @@
   * [Passwords][passwords]
   * [Monitoring][monitoring]
   * [Devices][devices]
+  * [Terms][terms]
 * Deployment
   * [Deployment Tips][deployment]
   * [Stories][stories]
@@ -82,3 +83,4 @@
 [monitoring]: Monitoring
 [devices]: Devices
 [sensors]: Integrate-custom-sensors
+[terms]: Terms
