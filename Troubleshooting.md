@@ -48,5 +48,13 @@ If you update directly from older versions of the toolkit there is a chance that
 
 To avoid losing information, it is recommended to make a back-up of your MAZI Zone before updating, especially if the update skips more than one versions of the toolkit.
 
+** I cannot enter my MAZI Zone and I want to recover my files **
+
+In case you have tried everything and you cannot connect to your MAZI Zone, you can take out the SD card and recover some important files, which you can find in these directories:
+
+- NextCloud: /var/www/html/nextcloud/data/admin/files/
+- Interview archive:  /var/www/html/mazi-princess/src/server/nodes/files/
+- Guestbook: /var/www/html/mazi-board/src/files/
+
 
 
