@@ -1,6 +1,8 @@
 If you would like to use free software applications that are not pre-installed in the MAZI toolkit, the process is rather straightforward:
 
-In the "Applications" menu, at the end of the page there is a "+" button that allows you to add in the interface a manually (through ssh) installed application (e.g., it could be as simple as an html page, better place in a separate folder). 
+In the "Applications" menu, at the end of the page there is a "+" button that allows you to add in the interface a manually (through ssh) installed application (e.g., it could be as simple as an html page, better place in a separate folder).
+
+Note that application should be installed as root user at the /var/www/html/ directory, e.g., /var/www/html/myapp/. And the URL entry of the input form for adding an application (when clicking "+"), should be http://local.mazizone.eu/my-app/.
 
 Then you can add one or more instances of this application, as with the pre-installed ones (your new application's name will appear in the list of applications available for adding an instance).
 
