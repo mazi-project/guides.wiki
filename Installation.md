@@ -1,6 +1,6 @@
 It is really easy to install the Mazi Toolkit and activate a MAZI Zone:
 
-1) Get a Raspberry Pi 3 B or B+, MicroSD card (16GB or larger, class 10 speed or higher) and a [**compatible** USB WLAN adapter](https://github.com/mazi-project/guides/wiki/Products) (activate online mode for internet access). See: https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/
+1) Get a Raspberry Pi 3 B or B+, MicroSD card (16GB or larger, class 10 speed or higher) and a [**compatible** USB WLAN adapter](https://github.com/mazi-project/guides/wiki/Products) (needed for online mode w/ internet access if ethernet access is not possible). See: https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/
 
 2) **[Download](http://nitlab.inf.uth.gr/mazi-img/mazizone-latest.zip)** the latest MAZI toolkit image to your PC unzip it and [flash it to your MicroSD card](https://github.com/mazi-project/guides/wiki/Copy-image-to-SD-card). (**ATTENTION**: The PI B+ requires [V 3.*](Version-history) ) 
 
